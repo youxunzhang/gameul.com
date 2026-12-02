@@ -81,7 +81,8 @@
           card.dataset.tags,
           card.textContent
         ].filter(Boolean).join(' '));
-        const categoryMatch = category === 'all' || cardCategory === category;
+        const categoryMatch = category === 'all' ||
+          (category === 'popular' ? card.dataset.popular === 'true' : cardCategory === category);
         const queryMatch = !query || haystack.includes(query);
         const show = categoryMatch && queryMatch;
         card.hidden = !show;

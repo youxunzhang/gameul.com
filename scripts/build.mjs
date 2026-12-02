@@ -5,7 +5,11 @@ import { fileURLToPath } from 'node:url';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const games = JSON.parse(fs.readFileSync(path.join(root, 'data', 'games.json'), 'utf8'))
   .filter(game => game.status === 'published');
-const today = '2026-11-22';
+const popularCollection = JSON.parse(fs.readFileSync(path.join(root, 'data', 'collections.json'), 'utf8')).popular;
+const popularGames = popularCollection.slugs.map(slug => games.find(game => game.slug === slug)).filter(Boolean);
+const popularSlugs = new Set(popularGames.map(game => game.slug));
+const categories = [...new Set(games.map(game => game.category))];
+const today = '2026-12-02';
 const siteUrl = 'https://gameul.com';
 
 const escapeHtml = value => String(value).replace(/[&<>"']/g, char => ({
@@ -18,7 +22,7 @@ const write = (relativePath, content) => {
   fs.writeFileSync(target, content.trimStart(), 'utf8');
 };
 
-function head({ title, description, canonical, image = '/img-classic/2048.jpg', robots = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1', schemas = [] }) {
+function head({ title, description, canonical, image = '/assets/images/games/minesweeper.svg', robots = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1', schemas = [] }) {
   const canonicalUrl = `${siteUrl}${canonical}`;
   const imageUrl = image.startsWith('http') ? image : `${siteUrl}${image}`;
   return `
@@ -63,6 +67,7 @@ function header(current = '') {
     <a class="brand" href="/" aria-label="gameul.com home"><span class="brand-mark" aria-hidden="true">G</span><span>gameul.com</span></a>
 ${homeSearch}    <nav class="primary-nav${current === 'home' ? ' portal-primary-nav' : ''}" data-primary-nav aria-label="Main navigation">
       ${navItem('home', '/', 'Home')}
+      ${navItem('popular', '/categories/popular-games/', 'Popular')}
       ${navItem('puzzle', '/categories/puzzle-games/', 'Puzzle')}
       ${navItem('word', '/categories/word-games/', 'Word')}
       ${navItem('parkour', '/categories/parkour-games/', 'Parkour')}
@@ -81,18 +86,18 @@ function footer() {
   <div class="container">
     <div class="footer-grid">
       <div><h2>Gameul</h2><p>Play a Little, Every Day. Free browser games with no downloads and no sign-up required.</p></div>
-      <div><h3>Play</h3><ul class="footer-links"><li><a href="/games.html">All Games</a></li><li><a href="/categories/puzzle-games/">Puzzle Games</a></li><li><a href="/categories/word-games/">Word Games</a></li><li><a href="/categories/parkour-games/">Parkour Games</a></li></ul></div>
+      <div><h3>Play</h3><ul class="footer-links"><li><a href="/games.html">All Games</a></li><li><a href="/categories/popular-games/">Popular Games</a></li><li><a href="/categories/puzzle-games/">Puzzle Games</a></li><li><a href="/categories/word-games/">Word Games</a></li><li><a href="/categories/parkour-games/">Parkour Games</a></li></ul></div>
       <div><h3>Gameul</h3><ul class="footer-links"><li><a href="/about-us.html">About Us</a></li><li><a href="/contact.html">Contact</a></li></ul></div>
       <div><h3>Legal</h3><ul class="footer-links"><li><a href="/privacy-policy.html">Privacy Policy</a></li><li><a href="/terms-of-use.html">Terms of Use</a></li></ul></div>
     </div>
     <div class="footer-bottom"><span>© <span data-current-year>2026</span> Gameul. All rights reserved.</span><span>Games run directly in your browser.</span></div>
   </div>
 </footer>
-<script defer src="/assets/js/site.js?v=20261018-3"></script>`;
+<script defer src="/assets/js/site.js?v=20261201-1"></script>`;
 }
 
 function card(game) {
-  return `<a class="game-card" href="${game.gameUrl}" data-game-card data-title="${escapeHtml(game.title)}" data-category="${escapeHtml(game.category)}" data-tags="${escapeHtml(game.tags.join(' '))}">
+  return `<a class="game-card" href="${game.gameUrl}" data-game-card data-title="${escapeHtml(game.title)}" data-category="${escapeHtml(game.category)}" data-popular="${popularSlugs.has(game.slug)}" data-tags="${escapeHtml(game.tags.join(' '))}">
     <div class="game-card-media"><img src="${game.thumbnail}" alt="${escapeHtml(game.title)} game preview" width="640" height="400" loading="lazy"></div>
     <div class="game-card-body"><span class="game-card-category">${escapeHtml(game.category)}</span><h3>${escapeHtml(game.title)}</h3><p>${escapeHtml(game.description)}</p><span class="game-card-cta">Play now →</span></div>
   </a>`;
@@ -147,9 +152,10 @@ const puzzleGames = games.filter(game => game.category === 'Puzzle');
 const wordGames = games.filter(game => game.category === 'Word');
 const parkourGames = games.filter(game => game.category === 'Parkour');
 const gameBySlug = slug => games.find(game => game.slug === slug);
-const puzzleShowcase = ['2048', 'minesweeper', 'sudoku', 'sliding-puzzle'].map(gameBySlug).filter(Boolean);
+const puzzleShowcase = ['minesweeper', 'sudoku', 'sliding-puzzle', 'memory-match'].map(gameBySlug).filter(Boolean);
 const bloxdShowcase = ['bloxd-survival', 'bloxd-one-block', 'bloxd-bedwars', 'bloxd-skyblock'].map(gameBySlug).filter(Boolean);
 const quickShowcase = ['crazy-motorcycle', 'panda-bubble-shooter', 'onet-master', 'ellie-and-friends-pre-fall-outfit'].map(gameBySlug).filter(Boolean);
+const popularSourceNote = `<p class="collection-source">Selected from <a href="${escapeHtml(popularCollection.sourceUrl)}" target="_blank" rel="noopener noreferrer external">${escapeHtml(popularCollection.sourceLabel)}</a> · Checked <time datetime="${popularCollection.checkedOn}">${popularCollection.checkedOn}</time>.</p>`;
 
 write('index.html', documentPage({
   title: 'Free Online Games – Play Instantly | Gameul',
@@ -163,10 +169,18 @@ write('index.html', documentPage({
         <a href="/games.html">View all ${games.length} games <span aria-hidden="true">→</span></a>
       </header>
 
+      <section class="home-collection home-collection-popular" id="popular-online-games" aria-labelledby="popular-collection-title">
+        <a class="collection-lead collection-popular" href="/categories/popular-games/">
+          <div><span>${popularGames.length} picks · Ready for your next break</span><h2 id="popular-collection-title">Popular Online Games</h2><strong>Explore all ${popularGames.length} games</strong></div>
+          <img src="/assets/images/games/subway-surfers.jpg" alt="" width="640" height="400">
+        </a>
+        ${popularGames.map(game => portalCard(game)).join('')}
+      </section>
+
       <section class="home-collection" aria-labelledby="puzzle-collection-title">
         <a class="collection-lead collection-puzzle" href="/categories/puzzle-games/">
           <div><span>${puzzleGames.length} games</span><h2 id="puzzle-collection-title">Puzzle &amp;<br>Brain Games</h2><strong>Explore category <span aria-hidden="true">→</span></strong></div>
-          <img src="/assets/images/games/2048.svg" alt="" width="640" height="400">
+          <img src="/assets/images/games/minesweeper.svg" alt="" width="640" height="400">
         </a>
         ${puzzleShowcase.map((game, index) => portalCard(game, index === 0 ? 'is-priority' : '')).join('')}
       </section>
@@ -206,7 +220,7 @@ write('index.html', documentPage({
 
 write('games.html', documentPage({
   title: 'All Free Online Games – Play in Your Browser | Gameul',
-  description: 'Browse every free online game at Gameul. Play 2048, Minesweeper, Sudoku, Word Search and more instantly with no download or sign-up.',
+  description: 'Browse every free online game at Gameul. Play Minesweeper, Sudoku, Word Search and more instantly with no download or sign-up.',
   canonical: '/games.html', current: 'games', schemas: [itemListSchema],
   body: `
   <div class="container">
@@ -214,7 +228,7 @@ write('games.html', documentPage({
     <section class="section compact" aria-labelledby="library-title" data-game-library>
       <h2 id="library-title" class="visually-hidden">Search and filter the game library</h2>
       <form class="search-form" id="game-search" data-game-search-form role="search"><input data-library-search type="search" name="q" aria-label="Search the game library" placeholder="Search by game, category or tag"><button type="submit">Search</button></form>
-      <div class="filter-bar" style="margin-top:1rem"><button class="filter-button" type="button" data-category-filter="all" aria-pressed="true">All</button><button class="filter-button" type="button" data-category-filter="puzzle" aria-pressed="false">Puzzle</button><button class="filter-button" type="button" data-category-filter="word" aria-pressed="false">Word</button><button class="filter-button" type="button" data-category-filter="parkour" aria-pressed="false">Parkour</button><button class="filter-button" type="button" data-category-filter="adventure" aria-pressed="false">Adventure</button><button class="filter-button" type="button" data-category-filter="action" aria-pressed="false">Action</button><button class="filter-button" type="button" data-category-filter="party" aria-pressed="false">Party</button><button class="filter-button" type="button" data-category-filter="dress up" aria-pressed="false">Dress Up</button><span class="chip" data-results-count>${games.length} games</span></div>
+      <div class="filter-bar" style="margin-top:1rem"><button class="filter-button" type="button" data-category-filter="all" aria-pressed="true">All</button><button class="filter-button" type="button" data-category-filter="popular" aria-pressed="false">Popular ${popularGames.length}</button>${categories.map(category => `<button class="filter-button" type="button" data-category-filter="${escapeHtml(category.toLowerCase())}" aria-pressed="false">${escapeHtml(category)}</button>`).join('')}<span class="chip" data-results-count>${games.length} games</span></div>
       <div class="game-grid" style="margin-top:1.2rem">${games.map(card).join('')}</div>
       <div class="empty-state" data-empty-state hidden><strong>No games found.</strong><br>Try a shorter title or choose another category.</div>
     </section>
@@ -243,6 +257,20 @@ function categoryPage(category, slug, title, intro, current) {
 write('categories/puzzle-games/index.html', categoryPage('Puzzle', 'puzzle-games', 'Free Online Puzzle Games', 'Play number, logic, memory and classic board puzzles designed for quick thinking and satisfying progress.', 'puzzle'));
 write('categories/word-games/index.html', categoryPage('Word', 'word-games', 'Free Online Word Games', 'Find hidden words, scan letter grids and enjoy relaxed vocabulary challenges on desktop or mobile.', 'word'));
 write('categories/parkour-games/index.html', categoryPage('Parkour', 'parkour-games', 'Free Online Parkour Games', 'Race across rooftops, leap between platforms and dodge obstacles in parkour races and endless runners.', 'parkour'));
+
+write('categories/popular-games/index.html', documentPage({
+  title: `${popularGames.length} Popular Online Games – Browser Game Picks | Gameul`,
+  description: `Discover ${popularGames.length} popular online games including Level Devil, Drive Mad, Subway Surfers and Monkey Mart. Find guides and play links to Poki.`,
+  canonical: '/categories/popular-games/', current: 'popular', image: '/assets/images/games/subway-surfers.jpg',
+  schemas: [{
+    '@context': 'https://schema.org', '@type': 'ItemList', name: popularCollection.title,
+    numberOfItems: popularGames.length,
+    itemListElement: popularGames.map((game, index) => ({
+      '@type': 'ListItem', position: index + 1, name: game.title, url: `${siteUrl}${game.gameUrl}`
+    }))
+  }],
+  body: `<div class="container"><header class="page-hero"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / Popular Games</nav><p class="eyebrow">${popularGames.length} browser game picks</p><h1>Popular Online Games</h1><p>Find your next favorite, from running and racing to team adventures and a busy monkey supermarket. Choose a game for controls, tips and a play button that opens Poki.</p>${popularSourceNote}</header><section class="section compact" aria-labelledby="popular-games-title"><div class="section-header"><div><h2 id="popular-games-title">Choose your next game</h2><p>${popularGames.length} popular games, ready to explore.</p></div></div><div class="game-grid">${popularGames.map(card).join('')}</div></section></div>`
+}));
 
 function gamePage(game) {
   const isExternal = game.gameType === 'external-iframe';
@@ -338,7 +366,7 @@ const redirectFiles = {
   'Browser.html': '/', 'IFRAMGAME.html': '/', 'brain-teasers.html': '/categories/puzzle-games/', 'classicgames.html': '/games.html',
   'company-ranking.html': '/', 'extremepamplona.html': '/', 'featured-games.html': '/games.html', 'game-development.html': '/',
   'gamedistribution-embed-urls.html': '/', 'gamedistribution-example-urls.html': '/', 'geometry-dash.html': '/', 'index-copy.html': '/',
-  'marketing-hub.html': '/', 'new-game.html': '/games.html', 'share-component.html': '/', 'snakes.html': '/', 'top-games.html': '/games.html',
+  'marketing-hub.html': '/', 'new-game.html': '/games.html', 'share-component.html': '/', 'snakes.html': '/', 'top-games.html': '/categories/popular-games/',
   'games/Mancala/index.html': '/'
 };
 
@@ -364,6 +392,7 @@ const sitemapPaths = [
   ['/', '1.0', 'weekly'], ['/games.html', '0.9', 'weekly'],
   ['/categories/puzzle-games/', '0.8', 'weekly'], ['/categories/word-games/', '0.7', 'weekly'],
   ['/categories/parkour-games/', '0.8', 'weekly'],
+  ['/categories/popular-games/', '0.9', 'weekly'],
   ...games.map(game => [game.gameUrl, '0.8', 'monthly']),
   ['/about-us.html', '0.4', 'yearly'], ['/contact.html', '0.3', 'yearly'],
   ['/privacy-policy.html', '0.2', 'yearly'], ['/terms-of-use.html', '0.2', 'yearly']

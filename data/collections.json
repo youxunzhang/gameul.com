@@ -1,0 +1,30 @@
+{
+  "popular": {
+    "title": "Popular Online Games",
+    "sourceLabel": "Poki · Popular Games",
+    "sourceUrl": "https://poki.com/en/popular",
+    "checkedOn": "2026-12-01",
+    "slugs": [
+      "level-devil",
+      "blocky-blast-puzzle",
+      "drive-mad",
+      "slice-master",
+      "paperio-2",
+      "hole-io",
+      "plonky",
+      "ragdoll-hit",
+      "voxel-wreck",
+      "my-perfect-hotel",
+      "subway-surfers",
+      "minefun-io",
+      "master-chess",
+      "theft-city",
+      "gobattle-2",
+      "aquapark-io",
+      "drift-boss",
+      "retro-bowl",
+      "stickman-hook",
+      "monkey-mart"
+    ]
+  }
+}

@@ -14,5 +14,5 @@
 /new-game.html /games.html 301
 /share-component.html / 301
 /snakes.html / 301
-/top-games.html /games.html 301
+/top-games.html /categories/popular-games/ 301
 /games/Mancala/ / 301

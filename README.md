@@ -39,6 +39,13 @@ Parkour games also appear in the homepage collection and at
 `/categories/parkour-games/`. Add them with `category: "Parkour"`; use
 `gameType: "external-link"` and a clean `externalUrl` for provider game pages.
 
+`data/collections.json` records the popular-game picks, their source and
+the date checked. The selection combines entries from Poki's "Popular this week"
+strip and Popular Games page, checked on December 1, 2026. It is a curated
+collection, not a global popularity ranking. It powers the homepage section,
+Popular filter and `/categories/popular-games/`. Game records keep their
+gameplay categories. New additions appear first in the collection.
+
 ## Advertising and privacy
 
 The AdSense publisher record is stored in `ads.txt`. The shared page template

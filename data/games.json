@@ -1,31 +1,5 @@
 [
   {
-    "id": "gameul-2048",
-    "slug": "2048",
-    "title": "2048",
-    "description": "Slide and combine matching number tiles to build the 2048 tile in this clean, responsive version of the classic number puzzle.",
-    "category": "Puzzle",
-    "tags": ["numbers", "merge", "logic", "classic"],
-    "thumbnail": "/assets/images/games/2048.svg",
-    "gameType": "self-hosted",
-    "gameUrl": "/games/2048/",
-    "controls": ["Arrow keys or WASD on desktop", "Swipe on touch screens", "Use New Game to restart"],
-    "mobileSupported": true,
-    "sourceProvider": "Gameul",
-    "licenseStatus": "owned",
-    "featured": true,
-    "status": "published",
-    "seoTitle": "Play 2048 Online Free – Number Puzzle | Gameul",
-    "seoDescription": "Play 2048 online for free at Gameul. Merge matching number tiles, save your best score and play instantly with no download or sign-up.",
-    "about": "2048 is a calm but challenging number-merging puzzle. Every move shifts the entire board, so successful games depend on planning ahead and protecting open space.",
-    "howToPlay": ["Move all tiles in one direction.", "Tiles with the same value merge when they meet.", "Create the 2048 tile before the board fills up."],
-    "tips": ["Keep your largest tile in one corner.", "Avoid moving in all four directions without a plan.", "Preserve at least one open row or column for recovery."],
-    "faqs": [
-      {"question": "Is Gameul 2048 free?", "answer": "Yes. It is free to play in your browser and does not require an account or download."},
-      {"question": "Does the game save my best score?", "answer": "Yes. Your best score is stored locally on the device and browser you use."}
-    ]
-  },
-  {
     "id": "gameul-minesweeper",
     "slug": "minesweeper",
     "title": "Minesweeper",
@@ -628,6 +602,1223 @@
     "faqs": [
       {"question": "Who created Temple Run 2?", "answer": "Temple Run 2 is developed by Imangi Studios."},
       {"question": "Where can I play this version?", "answer": "Use Play on Poki to open the browser version on Poki in a new tab."}
+    ]
+  },
+  {
+    "id": "external-poki-subway-surfers",
+    "slug": "subway-surfers",
+    "title": "Subway Surfers",
+    "category": "Parkour",
+    "developer": "SYBO",
+    "description": "Dash along railway tracks, dodge trains and barriers, collect coins and keep your endless run alive with hoverboards and power-ups.",
+    "tags": [
+      "running",
+      "endless runner",
+      "trains",
+      "hoverboard",
+      "地铁跑酷",
+      "跑酷",
+      "popular",
+      "online",
+      "热门"
+    ],
+    "controls": [
+      "Use left and right arrows to change lanes, up to jump and down to roll",
+      "Press Space to activate a hoverboard",
+      "On mobile, swipe to move and double-tap for a hoverboard"
+    ],
+    "about": "Subway Surfers is a railway runner by SYBO. Quick lane changes and well-timed jumps help you avoid traffic while collecting coins. This page links to the browser version on Poki.",
+    "howToPlay": [
+      "Open the game on Poki.",
+      "Dodge trains, jump barriers and roll under low obstacles.",
+      "Collect coins and use power-ups to extend your run."
+    ],
+    "tips": [
+      "Watch the next obstacle before changing lanes.",
+      "Keep a hoverboard ready for a difficult stretch."
+    ],
+    "thumbnail": "/assets/images/games/subway-surfers.jpg",
+    "thumbnailSource": "https://poki.com/en/g/subway-surfers",
+    "gameType": "external-link",
+    "gameUrl": "/games/subway-surfers/",
+    "externalUrl": "https://poki.com/en/g/subway-surfers",
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "sourcePage": "https://poki.com/en/g/subway-surfers",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Subway Surfers on Poki",
+    "outboundDescription": "Open Subway Surfers on Poki to start playing. The game opens in a new tab.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Subway Surfers – Play on Poki | Gameul",
+    "seoDescription": "Dash along railway tracks, dodge trains and barriers, collect coins and keep your endless run alive with hoverboards and power-ups. Find controls and tips at Gameul, then play on Poki.",
+    "faqs": [
+      {
+        "question": "Does Subway Surfers have a finish line?",
+        "answer": "No. Keep running until an obstacle ends your attempt."
+      },
+      {
+        "question": "Where can I play Subway Surfers?",
+        "answer": "Use Play on Poki to open the game in a new tab. Gameul provides this guide and a link to the provider."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-minefun-io",
+    "slug": "minefun-io",
+    "title": "MineFun.io",
+    "category": "Adventure",
+    "developer": "Vectaria",
+    "playMode": "MultiPlayer",
+    "description": "Explore multiplayer block worlds, tackle parkour courses and try team battles with friends in a variety of game rooms.",
+    "tags": [
+      "multiplayer",
+      "blocks",
+      "obby",
+      "parkour",
+      "building",
+      "方块世界",
+      "多人",
+      "popular",
+      "online",
+      "热门"
+    ],
+    "controls": [
+      "Move with WASD or the arrow keys",
+      "Press Space to jump and C to crouch",
+      "On mobile, use the on-screen controls"
+    ],
+    "about": "MineFun.io is a multiplayer block-world game by Vectaria. Choose parkour or battle rooms and join friends through a room code. The game runs on Poki through the play link.",
+    "howToPlay": [
+      "Open MineFun.io on Poki and choose a room.",
+      "Use movement and jumping to explore the selected map.",
+      "Follow the room objective, or share a room code with friends."
+    ],
+    "tips": [
+      "Learn the map before attempting fast shortcuts.",
+      "Coordinate with teammates in team-based rooms."
+    ],
+    "thumbnail": "/assets/images/games/minefun-io.jpg",
+    "thumbnailSource": "https://poki.com/en/g/minefun-io",
+    "gameType": "external-link",
+    "gameUrl": "/games/minefun-io/",
+    "externalUrl": "https://poki.com/en/g/minefun-io",
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "sourcePage": "https://poki.com/en/g/minefun-io",
+    "licenseStatus": "external-link",
+    "outboundHeading": "Play MineFun.io on Poki",
+    "outboundDescription": "Open MineFun.io on Poki to start playing. The game opens in a new tab.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "MineFun.io – Play on Poki | Gameul",
+    "seoDescription": "Explore multiplayer block worlds, tackle parkour courses and try team battles with friends in a variety of game rooms. Find controls and tips at Gameul, then play on Poki.",
+    "faqs": [
+      {
+        "question": "Can I play with friends?",
+        "answer": "Yes. Join a private room or share the room code with your friends."
+      },
+      {
+        "question": "Where can I play MineFun.io?",
+        "answer": "Use Play on Poki to open the game in a new tab. Gameul provides this guide and a link to the provider."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-master-chess",
+    "slug": "master-chess",
+    "title": "Master Chess",
+    "category": "Puzzle",
+    "developer": "Codethislab",
+    "playMode": [
+      "SinglePlayer",
+      "MultiPlayer"
+    ],
+    "description": "Play classic chess against the computer or a friend on the same device, with difficulty choices for solo matches.",
+    "tags": [
+      "chess",
+      "board",
+      "strategy",
+      "two-player",
+      "logic",
+      "国际象棋",
+      "双人",
+      "popular",
+      "online",
+      "热门"
+    ],
+    "controls": [
+      "Click or tap a piece to select it",
+      "Choose a legal destination square to move",
+      "Select a solo or same-device two-player match"
+    ],
+    "about": "Master Chess is a browser chess game by Codethislab. Practice against the computer or take turns with a friend on one device. Use the play button to continue to Poki.",
+    "howToPlay": [
+      "Choose a computer opponent or two-player mode on Poki.",
+      "Move your pieces according to chess rules.",
+      "Protect your king while working toward checkmate."
+    ],
+    "tips": [
+      "Develop pieces and contest the center early.",
+      "Check for attacks on your king before every move."
+    ],
+    "thumbnail": "/assets/images/games/master-chess.jpg",
+    "thumbnailSource": "https://poki.com/en/g/master-chess",
+    "gameType": "external-link",
+    "gameUrl": "/games/master-chess/",
+    "externalUrl": "https://poki.com/en/g/master-chess",
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "sourcePage": "https://poki.com/en/g/master-chess",
+    "licenseStatus": "external-link",
+    "outboundHeading": "Play Master Chess on Poki",
+    "outboundDescription": "Open Master Chess on Poki to start playing. The game opens in a new tab.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Master Chess – Play on Poki | Gameul",
+    "seoDescription": "Play classic chess against the computer or a friend on the same device, with difficulty choices for solo matches. Find controls and tips at Gameul, then play on Poki.",
+    "faqs": [
+      {
+        "question": "Does the two-player mode use one device?",
+        "answer": "Yes. Two players can share the same computer, phone or tablet."
+      },
+      {
+        "question": "Where can I play Master Chess?",
+        "answer": "Use Play on Poki to open the game in a new tab. Gameul provides this guide and a link to the provider."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-theft-city",
+    "slug": "theft-city",
+    "title": "Theft City",
+    "category": "Action",
+    "developer": "Boop Games",
+    "description": "Explore a chaotic city, battle zombie inhabitants, collect cash and unlock equipment while staying ahead of the police.",
+    "tags": [
+      "shooting",
+      "city",
+      "zombies",
+      "action",
+      "upgrades",
+      "城市",
+      "射击",
+      "popular",
+      "online",
+      "热门"
+    ],
+    "controls": [
+      "Use WASD or the arrow keys to walk",
+      "Left-click to shoot",
+      "On mobile, use the joystick and action controls"
+    ],
+    "about": "Theft City is an action game by Boop Games. Roam a city, collect money and upgrade equipment while dealing with enemies and pursuing police. The play link opens Poki.",
+    "howToPlay": [
+      "Open Theft City on Poki.",
+      "Move through the city and respond to nearby threats.",
+      "Gather cash and unlock equipment while avoiding capture."
+    ],
+    "tips": [
+      "Keep an escape route open when moving through crowded streets.",
+      "Upgrade equipment as tougher encounters appear."
+    ],
+    "thumbnail": "/assets/images/games/theft-city.jpg",
+    "thumbnailSource": "https://poki.com/en/g/theft-city",
+    "gameType": "external-link",
+    "gameUrl": "/games/theft-city/",
+    "externalUrl": "https://poki.com/en/g/theft-city",
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "sourcePage": "https://poki.com/en/g/theft-city",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Theft City on Poki",
+    "outboundDescription": "Open Theft City on Poki to start playing. The game opens in a new tab.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Theft City – Play on Poki | Gameul",
+    "seoDescription": "Explore a chaotic city, battle zombie inhabitants, collect cash and unlock equipment while staying ahead of the police. Find controls and tips at Gameul, then play on Poki.",
+    "faqs": [
+      {
+        "question": "Can I play on a phone?",
+        "answer": "Yes. Poki lists support for desktop, phones and tablets."
+      },
+      {
+        "question": "Where can I play Theft City?",
+        "answer": "Use Play on Poki to open the game in a new tab. Gameul provides this guide and a link to the provider."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-gobattle-2",
+    "slug": "gobattle-2",
+    "title": "GoBattle 2",
+    "category": "Party",
+    "developer": "YouDevice!",
+    "playMode": "MultiPlayer",
+    "description": "Challenge friends on one device in quick mini games built around simple controls, fast reactions and friendly competition.",
+    "tags": [
+      "party",
+      "local multiplayer",
+      "mini games",
+      "reflexes",
+      "双人",
+      "派对",
+      "popular",
+      "online",
+      "热门"
+    ],
+    "controls": [
+      "Read the control prompt before each mini game",
+      "Use the button or key assigned to your player",
+      "On touch screens, use the displayed player controls"
+    ],
+    "about": "GoBattle 2 is a local multiplayer mini-game collection by YouDevice!. Friends compete on the same screen in short rounds with changing objectives. Open the game on Poki to play.",
+    "howToPlay": [
+      "Open GoBattle 2 on Poki with a friend.",
+      "Check the objective and controls for the next mini game.",
+      "React quickly and outlast or outscore the other players."
+    ],
+    "tips": [
+      "Read each new prompt because the rules can change between rounds.",
+      "Leave enough room for everyone to reach their controls."
+    ],
+    "thumbnail": "/assets/images/games/gobattle-2.jpg",
+    "thumbnailSource": "https://poki.com/en/g/gobattle2",
+    "gameType": "external-link",
+    "gameUrl": "/games/gobattle-2/",
+    "externalUrl": "https://poki.com/en/g/gobattle2",
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "sourcePage": "https://poki.com/en/g/gobattle2",
+    "licenseStatus": "external-link",
+    "outboundHeading": "Play GoBattle 2 on Poki",
+    "outboundDescription": "Open GoBattle 2 on Poki to start playing. The game opens in a new tab.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "GoBattle 2 – Play on Poki | Gameul",
+    "seoDescription": "Challenge friends on one device in quick mini games built around simple controls, fast reactions and friendly competition. Find controls and tips at Gameul, then play on Poki.",
+    "faqs": [
+      {
+        "question": "Is GoBattle 2 local multiplayer?",
+        "answer": "Yes. Friends compete together on the same device."
+      },
+      {
+        "question": "Where can I play GoBattle 2?",
+        "answer": "Use Play on Poki to open the game in a new tab. Gameul provides this guide and a link to the provider."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-aquapark-io",
+    "slug": "aquapark-io",
+    "title": "Aquapark.io",
+    "category": "Racing",
+    "developer": "Voodoo",
+    "description": "Race down twisting water slides, steer past other racers and look for daring shortcuts to reach the pool first.",
+    "tags": [
+      "racing",
+      "water slide",
+      "arcade",
+      "summer",
+      "水上乐园",
+      "竞速",
+      "popular",
+      "online",
+      "热门"
+    ],
+    "controls": [
+      "Steer with the mouse, WASD or the arrow keys",
+      "On mobile, use the touch joystick",
+      "Keep your racer lined up with the slide when landing"
+    ],
+    "about": "Aquapark.io is a water-slide racing game by Voodoo. Move around rivals and try to land ahead after taking a shortcut. This guide links to the browser game on Poki.",
+    "howToPlay": [
+      "Start a race on the Poki game page.",
+      "Steer along the water slide and overtake other racers.",
+      "Reach the finish pool before the rest of the pack."
+    ],
+    "tips": [
+      "Look for a safe landing before leaving the slide.",
+      "Use small steering adjustments around tight bends."
+    ],
+    "thumbnail": "/assets/images/games/aquapark-io.jpg",
+    "thumbnailSource": "https://poki.com/en/g/aquaparkio",
+    "gameType": "external-link",
+    "gameUrl": "/games/aquapark-io/",
+    "externalUrl": "https://poki.com/en/g/aquaparkio",
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "sourcePage": "https://poki.com/en/g/aquaparkio",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Aquapark.io on Poki",
+    "outboundDescription": "Open Aquapark.io on Poki to start playing. The game opens in a new tab.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Aquapark.io – Play on Poki | Gameul",
+    "seoDescription": "Race down twisting water slides, steer past other racers and look for daring shortcuts to reach the pool first. Find controls and tips at Gameul, then play on Poki.",
+    "faqs": [
+      {
+        "question": "What is the goal of Aquapark.io?",
+        "answer": "Reach the bottom of the water slide ahead of the other racers."
+      },
+      {
+        "question": "Where can I play Aquapark.io?",
+        "answer": "Use Play on Poki to open the game in a new tab. Gameul provides this guide and a link to the provider."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-drift-boss",
+    "slug": "drift-boss",
+    "title": "Drift Boss",
+    "category": "Racing",
+    "developer": "MarketJS",
+    "description": "Time each drift on a narrow floating road, collect coins and stay on the track for the longest run you can manage.",
+    "tags": [
+      "drifting",
+      "driving",
+      "one button",
+      "arcade",
+      "漂移",
+      "赛车",
+      "popular",
+      "online",
+      "热门"
+    ],
+    "controls": [
+      "Hold Space to drift and release to straighten",
+      "On mobile, hold the screen to drift and lift to straighten",
+      "Watch the next corner while the car moves automatically"
+    ],
+    "about": "Drift Boss is a one-button driving game by MarketJS. The car moves automatically, leaving drift timing as your main tool for staying on the road. Open Poki to play.",
+    "howToPlay": [
+      "Start Drift Boss on Poki.",
+      "Hold and release the control to follow the bends.",
+      "Stay on the road and collect coins while chasing a longer distance."
+    ],
+    "tips": [
+      "Prepare for a bend before the car reaches it.",
+      "Release early enough to line up with the next straight."
+    ],
+    "thumbnail": "/assets/images/games/drift-boss.jpg",
+    "thumbnailSource": "https://poki.com/en/g/drift-boss",
+    "gameType": "external-link",
+    "gameUrl": "/games/drift-boss/",
+    "externalUrl": "https://poki.com/en/g/drift-boss",
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "sourcePage": "https://poki.com/en/g/drift-boss",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Drift Boss on Poki",
+    "outboundDescription": "Open Drift Boss on Poki to start playing. The game opens in a new tab.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Drift Boss – Play on Poki | Gameul",
+    "seoDescription": "Time each drift on a narrow floating road, collect coins and stay on the track for the longest run you can manage. Find controls and tips at Gameul, then play on Poki.",
+    "faqs": [
+      {
+        "question": "Do I control the accelerator?",
+        "answer": "No. The car moves forward automatically; you control when it drifts."
+      },
+      {
+        "question": "Where can I play Drift Boss?",
+        "answer": "Use Play on Poki to open the game in a new tab. Gameul provides this guide and a link to the provider."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-retro-bowl",
+    "slug": "retro-bowl",
+    "title": "Retro Bowl",
+    "category": "Sports",
+    "developer": "New Star Games",
+    "description": "Coach a retro football team, aim passes, drive for touchdowns and improve your roster between games.",
+    "tags": [
+      "football",
+      "american football",
+      "retro",
+      "team management",
+      "橄榄球",
+      "体育",
+      "popular",
+      "online",
+      "热门"
+    ],
+    "controls": [
+      "Drag with the mouse to aim a pass, then release to throw",
+      "Use W and S to dodge, A to dive and D to slow down",
+      "On mobile, drag to aim and swipe for running actions"
+    ],
+    "about": "Retro Bowl combines American football with team management in a game by New Star Games. Play offensive drives and improve the squad between matches. Continue to the Poki web version with the play button.",
+    "howToPlay": [
+      "Choose your team on Poki.",
+      "Aim passes and move the ball toward the end zone.",
+      "Use results and resources to develop your roster for the next game."
+    ],
+    "tips": [
+      "Choose an open receiver instead of forcing a long pass.",
+      "Balance roster improvements with your available resources."
+    ],
+    "thumbnail": "/assets/images/games/retro-bowl.jpg",
+    "thumbnailSource": "https://poki.com/en/g/retro-bowl",
+    "gameType": "external-link",
+    "gameUrl": "/games/retro-bowl/",
+    "externalUrl": "https://poki.com/en/g/retro-bowl",
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "sourcePage": "https://poki.com/en/g/retro-bowl",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Retro Bowl on Poki",
+    "outboundDescription": "Open Retro Bowl on Poki to start playing. The game opens in a new tab.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Retro Bowl – Play on Poki | Gameul",
+    "seoDescription": "Coach a retro football team, aim passes, drive for touchdowns and improve your roster between games. Find controls and tips at Gameul, then play on Poki.",
+    "faqs": [
+      {
+        "question": "Is this American football?",
+        "answer": "Yes. Retro Bowl focuses on offensive football plays and building a team."
+      },
+      {
+        "question": "Where can I play Retro Bowl?",
+        "answer": "Use Play on Poki to open the game in a new tab. Gameul provides this guide and a link to the provider."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-stickman-hook",
+    "slug": "stickman-hook",
+    "title": "Stickman Hook",
+    "category": "Action",
+    "developer": "Madbox",
+    "description": "Swing a stickman between hook points, release at the right moment and carry your momentum across each obstacle course.",
+    "tags": [
+      "swinging",
+      "grapple",
+      "stickman",
+      "physics",
+      "skill",
+      "火柴人",
+      "钩索",
+      "popular",
+      "online",
+      "热门"
+    ],
+    "controls": [
+      "Hold the mouse button or Space to attach to a hook",
+      "Release to launch forward",
+      "On mobile, hold the screen to hook and lift to let go"
+    ],
+    "about": "Stickman Hook is a swinging skill game by Madbox. Build momentum from anchor points and bouncing pads, then release toward the finish. The play button opens the game on Poki.",
+    "howToPlay": [
+      "Open Stickman Hook on Poki.",
+      "Attach to nearby hook points and build a useful swing.",
+      "Release toward the next platform and cross the finish line."
+    ],
+    "tips": [
+      "Release with forward momentum rather than hanging too long.",
+      "Skip an anchor if your current trajectory already clears the gap."
+    ],
+    "thumbnail": "/assets/images/games/stickman-hook.jpg",
+    "thumbnailSource": "https://poki.com/en/g/stickman-hook",
+    "gameType": "external-link",
+    "gameUrl": "/games/stickman-hook/",
+    "externalUrl": "https://poki.com/en/g/stickman-hook",
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "sourcePage": "https://poki.com/en/g/stickman-hook",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Stickman Hook on Poki",
+    "outboundDescription": "Open Stickman Hook on Poki to start playing. The game opens in a new tab.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Stickman Hook – Play on Poki | Gameul",
+    "seoDescription": "Swing a stickman between hook points, release at the right moment and carry your momentum across each obstacle course. Find controls and tips at Gameul, then play on Poki.",
+    "faqs": [
+      {
+        "question": "Do I need to use every hook?",
+        "answer": "No. Choose hooks that help your route and use momentum to cross gaps."
+      },
+      {
+        "question": "Where can I play Stickman Hook?",
+        "answer": "Use Play on Poki to open the game in a new tab. Gameul provides this guide and a link to the provider."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-monkey-mart",
+    "slug": "monkey-mart",
+    "title": "Monkey Mart",
+    "category": "Simulation",
+    "developer": "TinyDobbins",
+    "description": "Grow produce, fill shelves and serve customers as you expand a monkey-run supermarket and hire helpers.",
+    "tags": [
+      "management",
+      "idle",
+      "shop",
+      "farming",
+      "tycoon",
+      "猴子超市",
+      "经营",
+      "popular",
+      "online",
+      "热门"
+    ],
+    "controls": [
+      "Move your monkey toward crops, shelves or the checkout",
+      "Stay near a work area to perform its task automatically",
+      "Use the movement controls shown in the game on your device"
+    ],
+    "about": "Monkey Mart is a shop-management game by TinyDobbins. Guide a monkey between growing areas, stocked shelves and the register, then expand the store with helpers. Play the browser version through Poki.",
+    "howToPlay": [
+      "Open Monkey Mart on Poki.",
+      "Harvest produce, stock shelves and collect customer payments.",
+      "Reinvest earnings in new aisles, upgrades and workers."
+    ],
+    "tips": [
+      "Keep popular shelves stocked before opening more aisles.",
+      "Hire help when the checkout or harvesting becomes a bottleneck."
+    ],
+    "thumbnail": "/assets/images/games/monkey-mart.jpg",
+    "thumbnailSource": "https://poki.com/en/g/monkey-mart",
+    "gameType": "external-link",
+    "gameUrl": "/games/monkey-mart/",
+    "externalUrl": "https://poki.com/en/g/monkey-mart",
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "sourcePage": "https://poki.com/en/g/monkey-mart",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Monkey Mart on Poki",
+    "outboundDescription": "Open Monkey Mart on Poki to start playing. The game opens in a new tab.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Monkey Mart – Play on Poki | Gameul",
+    "seoDescription": "Grow produce, fill shelves and serve customers as you expand a monkey-run supermarket and hire helpers. Find controls and tips at Gameul, then play on Poki.",
+    "faqs": [
+      {
+        "question": "Is Monkey Mart multiplayer?",
+        "answer": "No. It is a single-player store-management game."
+      },
+      {
+        "question": "Where can I play Monkey Mart?",
+        "answer": "Use Play on Poki to open the game in a new tab. Gameul provides this guide and a link to the provider."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-level-devil",
+    "slug": "level-devil",
+    "title": "Level Devil",
+    "description": "Reach the exit through platforms packed with surprise traps, disappearing floors and hazards that test your reactions.",
+    "category": "Parkour",
+    "tags": [
+      "platform",
+      "traps",
+      "skill",
+      "恶魔关卡",
+      "跑酷",
+      "popular",
+      "online",
+      "热门"
+    ],
+    "thumbnail": "/assets/images/games/level-devil.jpg",
+    "thumbnailSource": "https://poki.com/en/g/level-devil",
+    "gameType": "external-link",
+    "gameUrl": "/games/level-devil/",
+    "externalUrl": "https://poki.com/en/g/level-devil",
+    "controls": [
+      "Use A/D or left/right arrows to move",
+      "Press W, up arrow or Space to jump",
+      "On mobile, tap the movement and jump buttons"
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Unept",
+    "sourcePage": "https://poki.com/en/g/level-devil",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Level Devil on Poki",
+    "outboundDescription": "Open Level Devil on Poki to start playing. The game opens in a new tab.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Level Devil – Play on Poki | Gameul",
+    "seoDescription": "Reach the exit through platforms packed with surprise traps, disappearing floors and hazards that test your reactions. Find controls and tips at Gameul, then play on Poki.",
+    "about": "Level Devil is a browser game by Unept. Reach the exit through platforms packed with surprise traps, disappearing floors and hazards that test your reactions. Gameul provides this guide and a link to the game on Poki.",
+    "howToPlay": [
+      "Open Level Devil using the Play on Poki button.",
+      "Follow the opening tutorial and controls for your device.",
+      "Approach each new platform carefully."
+    ],
+    "tips": [
+      "Approach each new platform carefully.",
+      "Remember where hidden traps appeared on your last attempt."
+    ],
+    "faqs": [
+      {
+        "question": "Where can I play Level Devil?",
+        "answer": "The Play on Poki button opens the provider game page in a new tab."
+      },
+      {
+        "question": "Can I play on mobile?",
+        "answer": "Yes. The provider lists support for phones, tablets and desktop browsers."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-blocky-blast-puzzle",
+    "slug": "blocky-blast-puzzle",
+    "title": "Blocky Blast Puzzle",
+    "description": "Fit block shapes onto a grid and complete rows or columns to clear space before the board fills up.",
+    "category": "Puzzle",
+    "tags": [
+      "blocks",
+      "logic",
+      "matching",
+      "方块消除",
+      "益智",
+      "popular",
+      "online",
+      "热门"
+    ],
+    "thumbnail": "/assets/images/games/blocky-blast-puzzle.jpg",
+    "thumbnailSource": "https://poki.com/en/g/blocky-blast-puzzle",
+    "gameType": "external-link",
+    "gameUrl": "/games/blocky-blast-puzzle/",
+    "externalUrl": "https://poki.com/en/g/blocky-blast-puzzle",
+    "controls": [
+      "Drag blocks onto the grid with the mouse",
+      "On mobile, tap and drag each shape into position"
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "OPlay Games",
+    "sourcePage": "https://poki.com/en/g/blocky-blast-puzzle",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Blocky Blast Puzzle on Poki",
+    "outboundDescription": "Open Blocky Blast Puzzle on Poki to start playing. The game opens in a new tab.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Blocky Blast Puzzle – Play on Poki | Gameul",
+    "seoDescription": "Fit block shapes onto a grid and complete rows or columns to clear space before the board fills up. Find controls and tips at Gameul, then play on Poki.",
+    "about": "Blocky Blast Puzzle is a browser game by OPlay Games. Fit block shapes onto a grid and complete rows or columns to clear space before the board fills up. Gameul provides this guide and a link to the game on Poki.",
+    "howToPlay": [
+      "Open Blocky Blast Puzzle using the Play on Poki button.",
+      "Follow the opening tutorial and controls for your device.",
+      "Leave space for large shapes."
+    ],
+    "tips": [
+      "Leave space for large shapes.",
+      "Plan where all available pieces can fit before placing the first."
+    ],
+    "faqs": [
+      {
+        "question": "Where can I play Blocky Blast Puzzle?",
+        "answer": "The Play on Poki button opens the provider game page in a new tab."
+      },
+      {
+        "question": "Can I play on mobile?",
+        "answer": "Yes. The provider lists support for phones, tablets and desktop browsers."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-drive-mad",
+    "slug": "drive-mad",
+    "title": "Drive Mad",
+    "description": "Guide a vehicle over awkward bridges, ramps and obstacles while balancing speed against the risk of tipping over.",
+    "category": "Racing",
+    "tags": [
+      "driving",
+      "physics",
+      "car",
+      "疯狂驾驶",
+      "赛车",
+      "popular",
+      "online",
+      "热门"
+    ],
+    "thumbnail": "/assets/images/games/drive-mad.jpg",
+    "thumbnailSource": "https://poki.com/en/g/drive-mad",
+    "gameType": "external-link",
+    "gameUrl": "/games/drive-mad/",
+    "externalUrl": "https://poki.com/en/g/drive-mad",
+    "controls": [
+      "Use the right arrow to move forward and the left arrow to reverse",
+      "On mobile, hold the on-screen arrows"
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Fancade",
+    "sourcePage": "https://poki.com/en/g/drive-mad",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Drive Mad on Poki",
+    "outboundDescription": "Open Drive Mad on Poki to start playing. The game opens in a new tab.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Drive Mad – Play on Poki | Gameul",
+    "seoDescription": "Guide a vehicle over awkward bridges, ramps and obstacles while balancing speed against the risk of tipping over. Find controls and tips at Gameul, then play on Poki.",
+    "about": "Drive Mad is a browser game by Fancade. Guide a vehicle over awkward bridges, ramps and obstacles while balancing speed against the risk of tipping over. Gameul provides this guide and a link to the game on Poki.",
+    "howToPlay": [
+      "Open Drive Mad using the Play on Poki button.",
+      "Follow the opening tutorial and controls for your device.",
+      "Use gentle inputs when landing."
+    ],
+    "tips": [
+      "Use gentle inputs when landing.",
+      "Reverse a little if you need space to line up an obstacle."
+    ],
+    "faqs": [
+      {
+        "question": "Where can I play Drive Mad?",
+        "answer": "The Play on Poki button opens the provider game page in a new tab."
+      },
+      {
+        "question": "Can I play on mobile?",
+        "answer": "Yes. The provider lists support for phones, tablets and desktop browsers."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-slice-master",
+    "slug": "slice-master",
+    "title": "Slice Master",
+    "description": "Flip a flying knife through objects, build your score and avoid spikes as you aim for a clean finish.",
+    "category": "Arcade",
+    "tags": [
+      "knife",
+      "one button",
+      "skill",
+      "切切乐",
+      "切割",
+      "popular",
+      "online",
+      "热门"
+    ],
+    "thumbnail": "/assets/images/games/slice-master.jpg",
+    "thumbnailSource": "https://poki.com/en/g/slice-master",
+    "gameType": "external-link",
+    "gameUrl": "/games/slice-master/",
+    "externalUrl": "https://poki.com/en/g/slice-master",
+    "controls": [
+      "Click or tap to launch and flip the knife",
+      "Time repeated taps to guide its flight"
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "PlayCalm",
+    "sourcePage": "https://poki.com/en/g/slice-master",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Slice Master on Poki",
+    "outboundDescription": "Open Slice Master on Poki to start playing. The game opens in a new tab.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Slice Master – Play on Poki | Gameul",
+    "seoDescription": "Flip a flying knife through objects, build your score and avoid spikes as you aim for a clean finish. Find controls and tips at Gameul, then play on Poki.",
+    "about": "Slice Master is a browser game by PlayCalm. Flip a flying knife through objects, build your score and avoid spikes as you aim for a clean finish. Gameul provides this guide and a link to the game on Poki.",
+    "howToPlay": [
+      "Open Slice Master using the Play on Poki button.",
+      "Follow the opening tutorial and controls for your device.",
+      "Watch the landing area before tapping again."
+    ],
+    "tips": [
+      "Watch the landing area before tapping again.",
+      "Avoid a risky slice when spikes block the route."
+    ],
+    "faqs": [
+      {
+        "question": "Where can I play Slice Master?",
+        "answer": "The Play on Poki button opens the provider game page in a new tab."
+      },
+      {
+        "question": "Can I play on mobile?",
+        "answer": "Yes. The provider lists support for phones, tablets and desktop browsers."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-paperio-2",
+    "slug": "paperio-2",
+    "title": "Paper.io 2",
+    "description": "Draw loops to claim more territory, return to your own color and protect your exposed trail from rivals.",
+    "category": "Action",
+    "tags": [
+      "territory",
+      "io",
+      "strategy",
+      "圈地",
+      "纸片",
+      "popular",
+      "online",
+      "热门"
+    ],
+    "thumbnail": "/assets/images/games/paperio-2.jpg",
+    "thumbnailSource": "https://poki.com/en/g/paperio-2",
+    "gameType": "external-link",
+    "gameUrl": "/games/paperio-2/",
+    "externalUrl": "https://poki.com/en/g/paperio-2",
+    "controls": [
+      "Use WASD or the arrow keys to move",
+      "On mobile, use the joystick"
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Voodoo",
+    "sourcePage": "https://poki.com/en/g/paperio-2",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Paper.io 2 on Poki",
+    "outboundDescription": "Open Paper.io 2 on Poki to start playing. The game opens in a new tab.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Paper.io 2 – Play on Poki | Gameul",
+    "seoDescription": "Draw loops to claim more territory, return to your own color and protect your exposed trail from rivals. Find controls and tips at Gameul, then play on Poki.",
+    "about": "Paper.io 2 is a browser game by Voodoo. Draw loops to claim more territory, return to your own color and protect your exposed trail from rivals. Gameul provides this guide and a link to the game on Poki.",
+    "howToPlay": [
+      "Open Paper.io 2 using the Play on Poki button.",
+      "Follow the opening tutorial and controls for your device.",
+      "Close small loops before attempting a big expansion."
+    ],
+    "tips": [
+      "Close small loops before attempting a big expansion.",
+      "Return to safe territory when rivals approach your trail."
+    ],
+    "faqs": [
+      {
+        "question": "Where can I play Paper.io 2?",
+        "answer": "The Play on Poki button opens the provider game page in a new tab."
+      },
+      {
+        "question": "Can I play on mobile?",
+        "answer": "Yes. The provider lists support for phones, tablets and desktop browsers."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-hole-io",
+    "slug": "hole-io",
+    "title": "Hole.io",
+    "description": "Steer a growing hole around the city, swallow objects that fit and work your way toward larger targets.",
+    "category": "Arcade",
+    "tags": [
+      "io",
+      "city",
+      "growth",
+      "黑洞大作战",
+      "吞噬",
+      "popular",
+      "online",
+      "热门"
+    ],
+    "thumbnail": "/assets/images/games/hole-io.jpg",
+    "thumbnailSource": "https://poki.com/en/g/hole-io",
+    "gameType": "external-link",
+    "gameUrl": "/games/hole-io/",
+    "externalUrl": "https://poki.com/en/g/hole-io",
+    "controls": [
+      "Steer with the keyboard, mouse or joystick",
+      "Move beneath smaller objects to swallow them"
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Voodoo",
+    "sourcePage": "https://poki.com/en/g/hole-io",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Hole.io on Poki",
+    "outboundDescription": "Open Hole.io on Poki to start playing. The game opens in a new tab.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Hole.io – Play on Poki | Gameul",
+    "seoDescription": "Steer a growing hole around the city, swallow objects that fit and work your way toward larger targets. Find controls and tips at Gameul, then play on Poki.",
+    "about": "Hole.io is a browser game by Voodoo. Steer a growing hole around the city, swallow objects that fit and work your way toward larger targets. Gameul provides this guide and a link to the game on Poki.",
+    "howToPlay": [
+      "Open Hole.io using the Play on Poki button.",
+      "Follow the opening tutorial and controls for your device.",
+      "Start with small objects that fit easily."
+    ],
+    "tips": [
+      "Start with small objects that fit easily.",
+      "Look for dense clusters to grow without wasting travel time."
+    ],
+    "faqs": [
+      {
+        "question": "Where can I play Hole.io?",
+        "answer": "The Play on Poki button opens the provider game page in a new tab."
+      },
+      {
+        "question": "Can I play on mobile?",
+        "answer": "Yes. The provider lists support for phones, tablets and desktop browsers."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-plonky",
+    "slug": "plonky",
+    "title": "Plonky",
+    "description": "Help a floppy adventurer climb, leap and swing through a physics platform course full of traps and obstacles.",
+    "category": "Parkour",
+    "tags": [
+      "platform",
+      "physics",
+      "traps",
+      "布娃娃",
+      "跑酷",
+      "popular",
+      "online",
+      "热门"
+    ],
+    "thumbnail": "/assets/images/games/plonky.jpg",
+    "thumbnailSource": "https://poki.com/en/g/plonky",
+    "gameType": "external-link",
+    "gameUrl": "/games/plonky/",
+    "externalUrl": "https://poki.com/en/g/plonky",
+    "controls": [
+      "Move with A/D or left/right arrows",
+      "Press W, up arrow or Space to jump",
+      "Press S or down arrow to climb down"
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Gametornado",
+    "sourcePage": "https://poki.com/en/g/plonky",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Plonky on Poki",
+    "outboundDescription": "Open Plonky on Poki to start playing. The game opens in a new tab.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Plonky – Play on Poki | Gameul",
+    "seoDescription": "Help a floppy adventurer climb, leap and swing through a physics platform course full of traps and obstacles. Find controls and tips at Gameul, then play on Poki.",
+    "about": "Plonky is a browser game by Gametornado. Help a floppy adventurer climb, leap and swing through a physics platform course full of traps and obstacles. Gameul provides this guide and a link to the game on Poki.",
+    "howToPlay": [
+      "Open Plonky using the Play on Poki button.",
+      "Follow the opening tutorial and controls for your device.",
+      "Let the character settle before a precise jump."
+    ],
+    "tips": [
+      "Let the character settle before a precise jump.",
+      "Watch moving obstacles before entering their path."
+    ],
+    "faqs": [
+      {
+        "question": "Where can I play Plonky?",
+        "answer": "The Play on Poki button opens the provider game page in a new tab."
+      },
+      {
+        "question": "Can I play on mobile?",
+        "answer": "Yes. The provider lists support for phones, tablets and desktop browsers."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-ragdoll-hit",
+    "slug": "ragdoll-hit",
+    "title": "Ragdoll Hit",
+    "description": "Battle with a wobbly stickman, use weapons and kicks, and adapt to chaotic physics in solo or two-player fights.",
+    "category": "Action",
+    "tags": [
+      "fighting",
+      "physics",
+      "stickman",
+      "two-player",
+      "布娃娃格斗",
+      "双人",
+      "popular",
+      "online",
+      "热门"
+    ],
+    "thumbnail": "/assets/images/games/ragdoll-hit.jpg",
+    "thumbnailSource": "https://poki.com/en/g/ragdoll-hit",
+    "gameType": "external-link",
+    "gameUrl": "/games/ragdoll-hit/",
+    "externalUrl": "https://poki.com/en/g/ragdoll-hit",
+    "controls": [
+      "Use A/D or left/right arrows to move and hit",
+      "Press W or up arrow to jump and S or down arrow to kick",
+      "Use Space to pick up or hold items; follow the prompts in two-player mode"
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Ericetto",
+    "sourcePage": "https://poki.com/en/g/ragdoll-hit",
+    "licenseStatus": "external-link",
+    "playMode": [
+      "SinglePlayer",
+      "MultiPlayer"
+    ],
+    "outboundHeading": "Play Ragdoll Hit on Poki",
+    "outboundDescription": "Open Ragdoll Hit on Poki to start playing. The game opens in a new tab.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Ragdoll Hit – Play on Poki | Gameul",
+    "seoDescription": "Battle with a wobbly stickman, use weapons and kicks, and adapt to chaotic physics in solo or two-player fights. Find controls and tips at Gameul, then play on Poki.",
+    "about": "Ragdoll Hit is a browser game by Ericetto. Battle with a wobbly stickman, use weapons and kicks, and adapt to chaotic physics in solo or two-player fights. Gameul provides this guide and a link to the game on Poki.",
+    "howToPlay": [
+      "Open Ragdoll Hit using the Play on Poki button.",
+      "Follow the opening tutorial and controls for your device.",
+      "Keep your footing before committing to an attack."
+    ],
+    "tips": [
+      "Keep your footing before committing to an attack.",
+      "Use reach and position instead of rushing every exchange."
+    ],
+    "faqs": [
+      {
+        "question": "Where can I play Ragdoll Hit?",
+        "answer": "The Play on Poki button opens the provider game page in a new tab."
+      },
+      {
+        "question": "Can I play on mobile?",
+        "answer": "Yes. The provider lists support for phones, tablets and desktop browsers."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-voxel-wreck",
+    "slug": "voxel-wreck",
+    "title": "Voxel Wreck",
+    "description": "Break into block-built structures with different tools, smash a path through obstacles and collect the cash inside.",
+    "category": "Action",
+    "tags": [
+      "voxel",
+      "destruction",
+      "tools",
+      "方块破坏",
+      "解压",
+      "popular",
+      "online",
+      "热门"
+    ],
+    "thumbnail": "/assets/images/games/voxel-wreck.jpg",
+    "thumbnailSource": "https://poki.com/en/g/voxel-wreck",
+    "gameType": "external-link",
+    "gameUrl": "/games/voxel-wreck/",
+    "externalUrl": "https://poki.com/en/g/voxel-wreck",
+    "controls": [
+      "Move with WASD or the arrow keys",
+      "Left-click to use tools or weapons",
+      "On mobile, use the joystick and action buttons"
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "SwiftRoll",
+    "sourcePage": "https://poki.com/en/g/voxel-wreck",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Voxel Wreck on Poki",
+    "outboundDescription": "Open Voxel Wreck on Poki to start playing. The game opens in a new tab.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Voxel Wreck – Play on Poki | Gameul",
+    "seoDescription": "Break into block-built structures with different tools, smash a path through obstacles and collect the cash inside. Find controls and tips at Gameul, then play on Poki.",
+    "about": "Voxel Wreck is a browser game by SwiftRoll. Break into block-built structures with different tools, smash a path through obstacles and collect the cash inside. Gameul provides this guide and a link to the game on Poki.",
+    "howToPlay": [
+      "Open Voxel Wreck using the Play on Poki button.",
+      "Follow the opening tutorial and controls for your device.",
+      "Find a useful entry point before breaking walls at random."
+    ],
+    "tips": [
+      "Find a useful entry point before breaking walls at random.",
+      "Choose a tool that suits the obstacle in front of you."
+    ],
+    "faqs": [
+      {
+        "question": "Where can I play Voxel Wreck?",
+        "answer": "The Play on Poki button opens the provider game page in a new tab."
+      },
+      {
+        "question": "Can I play on mobile?",
+        "answer": "Yes. The provider lists support for phones, tablets and desktop browsers."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-my-perfect-hotel",
+    "slug": "my-perfect-hotel",
+    "title": "My Perfect Hotel",
+    "description": "Run a growing hotel by welcoming guests, cleaning rooms and reinvesting earnings in more space and better service.",
+    "category": "Simulation",
+    "tags": [
+      "hotel",
+      "management",
+      "idle",
+      "我的完美酒店",
+      "经营",
+      "popular",
+      "online",
+      "热门"
+    ],
+    "thumbnail": "/assets/images/games/my-perfect-hotel.jpg",
+    "thumbnailSource": "https://poki.com/en/g/my-perfect-hotel",
+    "gameType": "external-link",
+    "gameUrl": "/games/my-perfect-hotel/",
+    "externalUrl": "https://poki.com/en/g/my-perfect-hotel",
+    "controls": [
+      "Use WASD or the arrow keys to move",
+      "On mobile, swipe to guide your hotel manager",
+      "Move to the required work area to carry out its task"
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "SayGames",
+    "sourcePage": "https://poki.com/en/g/my-perfect-hotel",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play My Perfect Hotel on Poki",
+    "outboundDescription": "Open My Perfect Hotel on Poki to start playing. The game opens in a new tab.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "My Perfect Hotel – Play on Poki | Gameul",
+    "seoDescription": "Run a growing hotel by welcoming guests, cleaning rooms and reinvesting earnings in more space and better service. Find controls and tips at Gameul, then play on Poki.",
+    "about": "My Perfect Hotel is a browser game by SayGames. Run a growing hotel by welcoming guests, cleaning rooms and reinvesting earnings in more space and better service. Gameul provides this guide and a link to the game on Poki.",
+    "howToPlay": [
+      "Open My Perfect Hotel using the Play on Poki button.",
+      "Follow the opening tutorial and controls for your device.",
+      "Keep rooms ready before welcoming more guests."
+    ],
+    "tips": [
+      "Keep rooms ready before welcoming more guests.",
+      "Improve the busiest parts of the hotel first."
+    ],
+    "faqs": [
+      {
+        "question": "Where can I play My Perfect Hotel?",
+        "answer": "The Play on Poki button opens the provider game page in a new tab."
+      },
+      {
+        "question": "Can I play on mobile?",
+        "answer": "Yes. The provider lists support for phones, tablets and desktop browsers."
+      }
     ]
   }
 ]

@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const games = JSON.parse(fs.readFileSync(path.join(root, 'data', 'games.json'), 'utf8'));
+const popular = JSON.parse(fs.readFileSync(path.join(root, 'data', 'collections.json'), 'utf8')).popular;
 const failures = [];
 const requiredFields = ['id','slug','title','description','category','tags','thumbnail','gameType','gameUrl','controls','mobileSupported','sourceProvider','licenseStatus','featured','status','seoTitle','seoDescription'];
 
@@ -39,7 +40,13 @@ for (const game of games) {
   if (!fs.existsSync(image)) failures.push(`${game.slug}: missing thumbnail ${game.thumbnail}`);
 }
 
-const publicFiles = ['index.html','games.html','about-us.html','contact.html','privacy-policy.html','terms-of-use.html','404.html','categories/puzzle-games/index.html','categories/word-games/index.html','categories/parkour-games/index.html', ...games.map(game => `games/${game.slug}/index.html`)];
+if (popular.slugs.length === 0 || new Set(popular.slugs).size !== popular.slugs.length) failures.push('Popular collection must contain distinct game entries');
+for (const slug of popular.slugs) {
+  if (!games.some(game => game.slug === slug && game.status === 'published')) failures.push(`Popular collection references missing or unpublished game: ${slug}`);
+}
+if (!/^https:\/\//.test(popular.sourceUrl) || !/^\d{4}-\d{2}-\d{2}$/.test(popular.checkedOn)) failures.push('Popular collection needs an HTTPS source and date checked');
+
+const publicFiles = ['index.html','games.html','about-us.html','contact.html','privacy-policy.html','terms-of-use.html','404.html','categories/puzzle-games/index.html','categories/word-games/index.html','categories/parkour-games/index.html','categories/popular-games/index.html', ...games.map(game => `games/${game.slug}/index.html`)];
 const titles = new Map();
 for (const relative of publicFiles) {
   const file = path.join(root, relative);
