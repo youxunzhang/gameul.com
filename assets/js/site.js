@@ -66,11 +66,28 @@
     const filterButtons = Array.from(document.querySelectorAll('[data-category-filter]'));
     const countNode = document.querySelector('[data-results-count]');
     const emptyNode = document.querySelector('[data-empty-state]');
+    const deviceSelect = library.querySelector('[data-device-filter]');
+    const clearButton = library.querySelector('[data-clear-filters]');
     let category = 'all';
+    let device = 'all';
 
     const normalize = value => value.toLowerCase().trim();
 
-    const applyFilters = () => {
+    const updateButtons = () => filterButtons.forEach(button => {
+      button.setAttribute('aria-pressed', String(normalize(button.dataset.categoryFilter || 'all') === category));
+    });
+
+    const syncUrl = mode => {
+      if (mode === 'none') return;
+      const url = new URL(window.location.href);
+      const query = input ? input.value.trim() : '';
+      if (query) url.searchParams.set('q', query); else url.searchParams.delete('q');
+      if (category !== 'all') url.searchParams.set('category', category); else url.searchParams.delete('category');
+      if (device !== 'all') url.searchParams.set('device', device); else url.searchParams.delete('device');
+      if (url.href !== window.location.href) window.history[mode === 'push' ? 'pushState' : 'replaceState'](null, '', url);
+    };
+
+    const applyFilters = (historyMode = 'none') => {
       const query = normalize(input ? input.value : '');
       let visible = 0;
 
@@ -84,7 +101,8 @@
         const categoryMatch = category === 'all' ||
           (category === 'popular' ? card.dataset.popular === 'true' : cardCategory === category);
         const queryMatch = !query || haystack.includes(query);
-        const show = categoryMatch && queryMatch;
+        const deviceMatch = device === 'all' || (device === 'mobile' ? card.dataset.mobile === 'true' : card.dataset.mobile === 'false');
+        const show = categoryMatch && queryMatch && deviceMatch;
         card.hidden = !show;
         if (show) visible += 1;
       });
@@ -93,25 +111,43 @@
         countNode.textContent = `${visible} ${visible === 1 ? 'game' : 'games'}`;
       }
       if (emptyNode) emptyNode.hidden = visible !== 0;
+      updateButtons();
+      syncUrl(historyMode);
     };
 
-    if (input) {
+    const readUrl = () => {
       const params = new URLSearchParams(window.location.search);
-      input.value = params.get('q') || '';
-      input.addEventListener('input', applyFilters);
-    }
+      const requestedCategory = normalize(params.get('category') || 'all');
+      category = filterButtons.some(button => normalize(button.dataset.categoryFilter || 'all') === requestedCategory) ? requestedCategory : 'all';
+      device = ['mobile', 'desktop'].includes(params.get('device')) ? params.get('device') : 'all';
+      if (input) input.value = params.get('q') || '';
+      if (deviceSelect) deviceSelect.value = device;
+      applyFilters();
+    };
+
+    if (input) input.addEventListener('input', () => applyFilters('replace'));
 
     filterButtons.forEach(button => {
       button.addEventListener('click', () => {
         category = normalize(button.dataset.categoryFilter || 'all');
-        filterButtons.forEach(item => {
-          item.setAttribute('aria-pressed', String(item === button));
-        });
-        applyFilters();
+        applyFilters('push');
       });
     });
 
-    applyFilters();
+    if (deviceSelect) deviceSelect.addEventListener('change', () => {
+      device = deviceSelect.value;
+      applyFilters('push');
+    });
+    if (clearButton) clearButton.addEventListener('click', () => {
+      category = 'all';
+      device = 'all';
+      if (input) input.value = '';
+      if (deviceSelect) deviceSelect.value = 'all';
+      applyFilters('push');
+      if (input) input.focus();
+    });
+    window.addEventListener('popstate', readUrl);
+    readUrl();
   }
 
   const fullscreenButton = document.querySelector('[data-fullscreen]');

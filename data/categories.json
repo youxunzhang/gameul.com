@@ -1,0 +1,101 @@
+[
+  {
+    "name": "Puzzle",
+    "slug": "puzzle-games",
+    "intro": "Play logic puzzles, chess, tile matching and brain teasers in your browser.",
+    "guide": "Choose Minesweeper or Sudoku for deduction, or Brain Test for visual riddles. Master Chess and Chess Pro reward planning ahead; Chess Pro also offers chess puzzles and play against a friend on one device. Longcat asks you to cover a board without trapping yourself, while Hexellent focuses on arranging and merging colored hexagons. Check which kind of puzzle you enjoy before starting. Try Blumgi Zoo for dragging matching animals together or Jelly Fruit Merge for managing falling pieces in a container.",
+    "seoDescription": "Explore logic, chess, tile-matching and merge puzzles. Compare Sudoku, Minesweeper, Longcat and more, with controls and tips for each browser game."
+  },
+  {
+    "name": "Word",
+    "slug": "word-games",
+    "intro": "Find hidden words and explore letter-grid challenges with simple browser controls.",
+    "guide": "Word Search asks you to find a list of words hidden in a letter grid. Scan for an unusual first letter, check the possible directions and select the word’s endpoints. It is a useful choice for a quiet break when you prefer observation to fast reactions.",
+    "seoDescription": "Play Word Search in your browser. Learn letter-grid controls and scanning tips, then explore the game without downloading or creating a Gameul account."
+  },
+  {
+    "name": "Parkour",
+    "slug": "parkour-games",
+    "intro": "Explore parkour races, obstacle courses and endless runners for quick browser sessions.",
+    "guide": "Pick Temple Run 2, Subway Surfers or Talking Tom Gold Run for automatic running and quick dodges. Dreadhead Parkour and Level Devil focus on individual platform challenges. Rainbow Obby and Obby Parkour Race add shared courses with other players. Check each game’s controls before choosing a route.",
+    "seoDescription": "Find obby courses, parkour races and endless runners. Compare Level Devil, Subway Surfers and Temple Run 2, with keyboard and touch-control guides."
+  },
+  {
+    "name": "Adventure",
+    "slug": "adventure-games",
+    "intro": "Explore browser worlds, painted landscapes, cities and sandbox adventures.",
+    "guide": "Choose Starry Nightrider for cycling through a painted village, Oil paint for two atmospheric walks, or Orrow for horseback exploration. CROSSTOWN offers an early Manhattan city demo with a large initial download. MineFun.io and the Bloxd.io modes focus on block-world survival and building. Check the controls and device guidance on each page before opening its source website.",
+    "seoDescription": "Explore Starry Nightrider, Orrow, CROSSTOWN, Oil paint and block-world adventures. Compare movement controls and device guidance before choosing a world."
+  },
+  {
+    "name": "Action",
+    "slug": "action-games",
+    "intro": "Discover browser action games with combat, physics challenges and destructible worlds.",
+    "guide": "Ragdoll Hit uses awkward physics to make positioning matter, while Stickman Hook is about swing timing. Voxel Wreck lets you plan a path through destructible structures. For online shooting rounds with other players, try Blast Buddies and check its movement, weapon and ability controls before joining an arena.",
+    "seoDescription": "Browse combat, physics and destruction games, including Ragdoll Hit and Voxel Wreck. Check controls, goals and device support before you play."
+  },
+  {
+    "name": "Party",
+    "slug": "party-games",
+    "intro": "Find party mini games, local multiplayer chases and online hide-and-seek games.",
+    "guide": "Tag and GoBattle 2 let friends compete on one device. Hide and Paint is an online disguise challenge, so it uses a different kind of multiplayer setup. Check the game page to distinguish shared-keyboard play from an online room before inviting a group.",
+    "seoDescription": "Find shared-keyboard mini games and online party games. Compare Tag, GoBattle 2 and Hide and Paint, and check how each multiplayer setup works."
+  },
+  {
+    "name": "Dress Up",
+    "slug": "dress-up-games",
+    "intro": "Mix outfits and accessories in browser fashion and dress-up games.",
+    "guide": "Ellie and Friends Pre Fall Outfit focuses on combining seasonal clothes and accessories. Vortella’s Dress Up adds timed outfit themes and competing with other players. Choose Ellie for a relaxed styling session or Vortella for a social fashion challenge. Start with a consistent palette, then compare accessories one at a time.",
+    "seoDescription": "Style outfits in Ellie and Friends or compete in Vortella’s Dress Up. Compare fashion themes and mouse or touch controls before opening the game."
+  },
+  {
+    "name": "Racing",
+    "slug": "racing-games",
+    "intro": "Drive, drift and ride through free browser racing and vehicle challenges.",
+    "guide": "Drift Boss uses one-button timing, Drive Mad tests balance and Stunt Bike Extreme adds motorcycle stunts. Hill Climb Racing Lite asks you to balance acceleration, fuel and landings on uneven ground. Cars Racing Masters focuses on steering, boosts and avoiding crashes in races. Aquapark.io takes the competition onto a water slide. Uno com Escada brings a ladder-carrying Fiat Uno to a circuit with keyboard and gamepad controls.",
+    "seoDescription": "Compare drifting, obstacle driving and racing games. Find Speedway Racing, Drive Mad and Hill Climb Racing Lite, with controls and route-planning tips."
+  },
+  {
+    "name": "Sports",
+    "slug": "sports-games",
+    "intro": "Play browser basketball, football and table-tennis games with desktop and touch controls.",
+    "guide": "Retro Bowl combines American football with managing a roster. Soccer Skills 2 World Cup focuses on full soccer matches, while Penalty Shooters 2 concentrates on aiming shots and reacting as goalkeeper. Basketball Stars offers solo and two-player basketball; Ping Pong Go suits short table-tennis rallies. Pick the sport and match format before checking the controls.",
+    "seoDescription": "Choose basketball, soccer, American football or table tennis. Compare match formats, read keyboard and touch controls, and find each game’s play link."
+  },
+  {
+    "name": "Simulation",
+    "slug": "simulation-games",
+    "intro": "Run shops and hotels or explore animal survival in browser simulation games.",
+    "guide": "Monkey Mart and My Perfect Hotel ask you to divide your time between several jobs and reinvest earnings. Dino Simulator instead focuses on finding food and water in a prehistoric world. Choose a management game for planning and upgrades, or a survival game for exploration. My Super Tiny Gas Station focuses on customer tasks; Real Bus Driving instead tests steering, braking and parking a large vehicle.",
+    "seoDescription": "Run a supermarket, hotel or gas station, drive a bus or explore dinosaur survival. Compare simulation tasks and controls before choosing a browser game."
+  },
+  {
+    "name": "Arcade",
+    "slug": "arcade-games",
+    "intro": "Try quick browser arcade games built around timing, movement and simple controls.",
+    "guide": "Slice Master turns a single input into a test of timing. Hole.io rewards choosing objects that fit your current size and finding a useful route through the city. These games suit short sessions, but their controls and goals are different, so check the guide before starting.",
+    "seoDescription": "Find quick arcade challenges, from Slice Master timing to Snake vs Worms movement. Read the goals, controls and device support before playing."
+  },
+  {
+    "name": "Creative",
+    "slug": "creative-games",
+    "intro": "Relax with browser coloring and creative games that let you choose your own pace.",
+    "guide": "Anycolor lets you fill illustrations using selected palettes. Color Artist instead uses numbered pixel cells, making it easy to work through a picture a little at a time. Choose free color combinations in Anycolor or follow the numbered palette in Color Artist. Both suit a relaxed session where you set the pace. Decor Life adds room organization, Nails DIY focuses on manicures and Toy Repair Shop combines repairs with decoration.",
+    "seoDescription": "Explore coloring, nail art, room design and toy repair. Compare creative browser games with mouse and touch controls, instructions and provider links."
+  },
+  {
+    "name": "3D Experiences",
+    "slug": "3d-experiences",
+    "title": "3D Worlds & Experiences",
+    "intro": "Explore browser scenes, interactive art, architecture and experimental 3D worlds.",
+    "guide": "These projects range from walkable worlds to interactive technical studies. Open a project guide to check its original source and access status. Some entries lead to a live scene; others lead to a code repository or project description. Use a desktop browser when the creator has not documented touch controls.",
+    "seoDescription": "Discover browser 3D worlds, interactive art, architectural scenes and technical demos. Check original project links, source availability and device notes."
+  },
+  {
+    "name": "Strategy",
+    "slug": "strategy-games",
+    "intro": "Explore browser strategy projects, tower defense games and tactical experiments.",
+    "guide": "Compare projects such as Cinderwatch, The Last Lantern and Age of Epochs. Check whether the original page provides a playable build, an automatic demonstration or project information, then read its controls before choosing a mode.",
+    "seoDescription": "Browse browser strategy and tower defense projects, including Cinderwatch and The Last Lantern. Find original sources, controls and access information."
+  }
+]

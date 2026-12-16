@@ -1758,6 +1758,52 @@ a {
 .collection-popular strong { font-size: 0.875rem; }
 .collection-source { font-size: 0.875rem; }
 
+.library-options {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  margin-top: 1rem;
+}
+.library-options label { font-weight: 700; }
+.library-options select {
+  min-height: 44px;
+  max-width: 100%;
+  padding: 0.5rem 0.75rem;
+  color: var(--ink-950);
+  background-color: #fff;
+  border: 1px solid #b9c5da;
+  border-radius: var(--radius-sm);
+  font: inherit;
+}
+.game-section-links { margin-bottom: 1rem; }
+#play-game, #how-to-play, #game-controls, #game-tips { scroll-margin-top: 100px; }
+
+.category-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin: 0 0 1.25rem;
+}
+.category-links a {
+  padding: 0.6rem 0.9rem;
+  font-size: 0.875rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.category-links a:hover { color: var(--brand-700); border-color: var(--brand-600); }
+.collection-pagination a[aria-current="page"] { color: #fff; background: var(--brand-600); border-color: var(--brand-600); }
+
+.home-collection.home-collection-independent { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.independent-section { margin: 0 0 1.8rem; }
+.independent-section .section-header { margin: 0 0 1rem; }
+.home-page .independent-section h2 { color: #17202c; }
+.home-page .independent-section p { color: #5c6878; }
+
+@media (max-width: 820px) {
+  .home-collection.home-collection-independent { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
 .home-collection .portal-game-card {
   background: #fff;
   border-color: #e5e9ee;

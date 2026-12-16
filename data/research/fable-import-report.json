@@ -1,0 +1,528 @@
+{
+  "importedOn": "2026-12-16",
+  "added": 210,
+  "totalGames": 287,
+  "indexableAdded": 106,
+  "reviewNeeded": [
+    {
+      "slug": "emberwick",
+      "reason": "Detailed project information needs review",
+      "url": "https://xikhar.github.io/emberwick-demo/"
+    },
+    {
+      "slug": "small-magic",
+      "reason": "Detailed project information needs review",
+      "url": "https://patch.gg/play/blendi/small-magic"
+    },
+    {
+      "slug": "omw",
+      "reason": "Detailed project information needs review",
+      "url": "https://omw-game.kimaki.dev"
+    },
+    {
+      "slug": "mirror-earth",
+      "reason": "Detailed project information needs review",
+      "url": "https://www.spawn.co/@mattshumer/earth?room=local"
+    },
+    {
+      "slug": "8848",
+      "reason": "Detailed project information needs review",
+      "url": "https://everest.pplx.app"
+    },
+    {
+      "slug": "lanternfall",
+      "reason": "Detailed project information needs review",
+      "url": "https://loktar00.github.io/lanternfall/"
+    },
+    {
+      "slug": "guizang-game-skill",
+      "reason": "Detailed project information needs review",
+      "url": "https://op7418.github.io/guizang-game-skill/"
+    },
+    {
+      "slug": "voidlight-depths",
+      "reason": "Detailed project information needs review",
+      "url": "https://kevintngo.github.io/voidlight/"
+    },
+    {
+      "slug": "gta-shenzhen-gta",
+      "reason": "Detailed project information needs review",
+      "url": "https://gtashenzhen.com"
+    },
+    {
+      "slug": "red-clay-chase",
+      "reason": "Detailed project information needs review",
+      "url": "https://noclipepe.pages.dev/chase"
+    },
+    {
+      "slug": "solar",
+      "reason": "Detailed project information needs review",
+      "url": "https://patch.gg/play/blendi/solar"
+    },
+    {
+      "slug": "three-games",
+      "reason": "Source availability or page identity needs review",
+      "url": "https://claude.ai/artifact/MXxb36zKgN261ckbGhmNin"
+    },
+    {
+      "slug": "voxel-engine",
+      "reason": "Detailed project information needs review",
+      "url": "https://www.spawn.co/@mattshumer/voxel-engine"
+    },
+    {
+      "slug": "aphelion-station",
+      "reason": "Detailed project information needs review",
+      "url": "https://aphelion.pplx.app"
+    },
+    {
+      "slug": "siege-wing",
+      "reason": "Detailed project information needs review",
+      "url": "https://bannerfall.itch.io/siege-wing"
+    },
+    {
+      "slug": "blight",
+      "reason": "Detailed project information needs review",
+      "url": "https://xikhar.github.io/blight"
+    },
+    {
+      "slug": "dawnlings",
+      "reason": "Detailed project information needs review",
+      "url": "https://kengoworks.itch.io/dawnlings"
+    },
+    {
+      "slug": "rug",
+      "reason": "Detailed project information needs review",
+      "url": "https://noclipepe.pages.dev/rug/"
+    },
+    {
+      "slug": "crashterra",
+      "reason": "Detailed project information needs review",
+      "url": "https://crashterra.vercel.app"
+    },
+    {
+      "slug": "cloud-stunt-3d",
+      "reason": "Detailed project information needs review",
+      "url": "https://finderchangchang.github.io/cloud-stunt-3d/"
+    },
+    {
+      "slug": "hogwarts-royale",
+      "reason": "Detailed project information needs review",
+      "url": "https://www.spawn.co/@mattshumer/hogwarts-royale"
+    },
+    {
+      "slug": "voidlight-vfx",
+      "reason": "Source availability or page identity needs review",
+      "url": "https://voidlight-vfx.vercel.app"
+    },
+    {
+      "slug": "pocketling-2",
+      "reason": "Detailed project information needs review",
+      "url": "https://kevintngo.github.io/pocketling2/"
+    },
+    {
+      "slug": "worm-rider",
+      "reason": "Source is a project/article page; playable release needs review",
+      "url": "https://github.com/amirmushichge/worm-rider"
+    },
+    {
+      "slug": "xingyun-moba",
+      "reason": "Detailed project information needs review",
+      "url": "https://sanwan.ai/games/xingyun-moba/"
+    },
+    {
+      "slug": "first-crush",
+      "reason": "Detailed project information needs review",
+      "url": "https://frontier.every.to/experiments/first-crush"
+    },
+    {
+      "slug": "kickoff",
+      "reason": "Detailed project information needs review",
+      "url": "https://patch.gg/play/blendi/kickoff"
+    },
+    {
+      "slug": "turbo-tails-3d",
+      "reason": "Detailed project information needs review",
+      "url": "https://turbo-tails.vercel.app"
+    },
+    {
+      "slug": "tachyon-sprint-webgpu",
+      "reason": "Detailed project information needs review",
+      "url": "https://satyam-fp.github.io/race/v1/"
+    },
+    {
+      "slug": "lumina-zombies",
+      "reason": "Source availability or page identity needs review",
+      "url": "https://luminazombies.com/"
+    },
+    {
+      "slug": "fly-in-kit",
+      "reason": "Source is a project/article page; playable release needs review",
+      "url": "https://github.com/amirmushichge/fly-in-kit"
+    },
+    {
+      "slug": "thunder-valley",
+      "reason": "Detailed project information needs review",
+      "url": "https://loktar00.github.io/llm-test-pages/fable52-dino-chase/"
+    },
+    {
+      "slug": "feed-the-backrooms",
+      "reason": "Detailed project information needs review",
+      "url": "https://feed-backrooms.vercel.app"
+    },
+    {
+      "slug": "kuzushi",
+      "reason": "Detailed project information needs review",
+      "url": "https://goodstuff.pixijs.io/kuzushi/"
+    },
+    {
+      "slug": "age-of-epochs",
+      "reason": "Detailed project information needs review",
+      "url": "https://ageofepochs.com"
+    },
+    {
+      "slug": "ashen-vigil",
+      "reason": "Source availability or page identity needs review",
+      "url": "https://claude.ai/artifact/3o9NKKmpezAFEan5SeVaxn"
+    },
+    {
+      "slug": "leonida-springs-gta",
+      "reason": "Detailed project information needs review",
+      "url": "https://tests.jazii.dev/tests/fable-5-2-leonida-springs/"
+    },
+    {
+      "slug": "save-the-world",
+      "reason": "Detailed project information needs review",
+      "url": "https://save-the-world-fable.vercel.app/"
+    },
+    {
+      "slug": "xiyou-td-play",
+      "reason": "Detailed project information needs review",
+      "url": "https://nisen0808-web.github.io/xiyou-td-play/"
+    },
+    {
+      "slug": "kestrel-head",
+      "reason": "Detailed project information needs review",
+      "url": "https://samg-coder.github.io/solstice-racing/"
+    },
+    {
+      "slug": "hitofude",
+      "reason": "Detailed project information needs review",
+      "url": "https://shubhu121.github.io/hitdude/play/"
+    },
+    {
+      "slug": "vowlorn",
+      "reason": "Source is a project/article page; playable release needs review",
+      "url": "https://higgsfield.ai/@higgsfield.studio/blogs/fable-5-2-built-this-rpg-from-pure-code-here-s-every-step"
+    },
+    {
+      "slug": "midnight-pass",
+      "reason": "Source availability or page identity needs review",
+      "url": "https://claude.ai/artifact/UD9pGEN4QFA8F5EadRw8eL"
+    },
+    {
+      "slug": "zhiying-red-dragon",
+      "reason": "Detailed project information needs review",
+      "url": "https://zhiying-60r.pages.dev"
+    },
+    {
+      "slug": "turbo-stack",
+      "reason": "Detailed project information needs review",
+      "url": "https://turbo-stack-nine.vercel.app"
+    },
+    {
+      "slug": "4npxukjjqwnszehvnmxxct",
+      "reason": "Source availability or page identity needs review",
+      "url": "https://claude.ai/artifact/4nPXUKJjQWNsZEHVNmXXCt"
+    },
+    {
+      "slug": "lumbre",
+      "reason": "Detailed project information needs review",
+      "url": "http://lumbre-game.vercel.app"
+    },
+    {
+      "slug": "thermal",
+      "reason": "Detailed project information needs review",
+      "url": "https://loktar00.github.io/llm-test-pages/fable52-hang-glider/"
+    },
+    {
+      "slug": "play",
+      "reason": "Detailed project information needs review",
+      "url": "https://blog.silencestar.com/posts/tilt-labyrinth/play/"
+    },
+    {
+      "slug": "qvsjl7hexf3nkdup9zerr7",
+      "reason": "Source availability or page identity needs review",
+      "url": "https://claude.ai/artifact/QvSjL7Hexf3nKdUP9Zerr7"
+    },
+    {
+      "slug": "the-vast-horizon",
+      "reason": "Detailed project information needs review",
+      "url": "https://the-vast-horizon.vercel.app"
+    },
+    {
+      "slug": "fpdq81sjs1kiv1a6jcy4jj",
+      "reason": "Source availability or page identity needs review",
+      "url": "https://claude.ai/artifact/FpdQ81sJs1KiV1a6JCY4jj"
+    },
+    {
+      "slug": "irondusk-yard-7",
+      "reason": "Detailed project information needs review",
+      "url": "https://qiaomu.t5t6.com/irondusk-yard-7/"
+    },
+    {
+      "slug": "poke-dodge",
+      "reason": "Detailed project information needs review",
+      "url": "http://poke-jam.vercel.app"
+    },
+    {
+      "slug": "dead-summer",
+      "reason": "Detailed project information needs review",
+      "url": "https://tetriss22.github.io/dead-summer/"
+    },
+    {
+      "slug": "ignition",
+      "reason": "Detailed project information needs review",
+      "url": "https://fighting-game-ignition.saito-931.workers.dev"
+    },
+    {
+      "slug": "silicon-seduction",
+      "reason": "Detailed project information needs review",
+      "url": "https://silicon-seduction.vercel.app/"
+    },
+    {
+      "slug": "fable-experience-2",
+      "reason": "Detailed project information needs review",
+      "url": "https://snowrealm.yivano.com"
+    },
+    {
+      "slug": "paletterider",
+      "reason": "Detailed project information needs review",
+      "url": "https://aashishgtbit.github.io/PaletteRider/"
+    },
+    {
+      "slug": "13",
+      "reason": "Detailed project information needs review",
+      "url": "https://room13.srv1903550.hstgr.cloud"
+    },
+    {
+      "slug": "bistro-school",
+      "reason": "Detailed project information needs review",
+      "url": "https://bistroschool.app/"
+    },
+    {
+      "slug": "cratefall",
+      "reason": "Detailed project information needs review",
+      "url": "https://raynos.github.io/showcase-zone-clean-room/"
+    },
+    {
+      "slug": "roost-3d",
+      "reason": "Source availability or page identity needs review",
+      "url": "https://claude.ai/artifact/DLnFodkTwvawCNwurDmSZK?sk=5N6PtC07f1niB7h3I6clZQ"
+    },
+    {
+      "slug": "hello-jello",
+      "reason": "Detailed project information needs review",
+      "url": "https://jello.sixfingerpunch.com/"
+    },
+    {
+      "slug": "go-for-launch",
+      "reason": "Detailed project information needs review",
+      "url": "https://clockendbader.github.io/fable-builds/go-for-launch/"
+    },
+    {
+      "slug": "1qgghb68jmcjjjeektknuo",
+      "reason": "Source availability or page identity needs review",
+      "url": "https://claude.ai/artifact/1QGGhB68jMCjjjeeKtKNUo"
+    },
+    {
+      "slug": "vippi",
+      "reason": "Detailed project information needs review",
+      "url": "https://vippi.vercel.app/"
+    },
+    {
+      "slug": "blender",
+      "reason": "Source availability or page identity needs review",
+      "url": "https://claude.ai/artifact/QGWUAjRrzRzZWGcQzSMLfa"
+    },
+    {
+      "slug": "ancient-babylon",
+      "reason": "Source availability or page identity needs review",
+      "url": "https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28"
+    },
+    {
+      "slug": "rome-ad-320",
+      "reason": "Detailed project information needs review",
+      "url": "https://fable-rome.surge.sh/"
+    },
+    {
+      "slug": "room-at-dawn",
+      "reason": "Source is a project/article page; playable release needs review",
+      "url": "https://github.com/Leonxlnx/room-at-dawn"
+    },
+    {
+      "slug": "the-blue-hour",
+      "reason": "Detailed project information needs review",
+      "url": "https://patch.gg/play/blendi/the-blue-hour"
+    },
+    {
+      "slug": "fire-in-ice",
+      "reason": "Detailed project information needs review",
+      "url": "https://supernatural-ft.vercel.app/fire-in-ice"
+    },
+    {
+      "slug": "walking-block",
+      "reason": "Source is a project/article page; playable release needs review",
+      "url": "https://github.com/Leonxlnx/walking-block"
+    },
+    {
+      "slug": "fable-experience-4",
+      "reason": "Detailed project information needs review",
+      "url": "https://bay.theojaffee.net"
+    },
+    {
+      "slug": "fable-experience-5",
+      "reason": "Detailed project information needs review",
+      "url": "http://procedural-arm-rig.vercel.app"
+    },
+    {
+      "slug": "the-garden",
+      "reason": "Detailed project information needs review",
+      "url": "https://samg-coder.github.io/solstice-garden/"
+    },
+    {
+      "slug": "fable-experience-6",
+      "reason": "Detailed project information needs review",
+      "url": "http://taoistvibe.com"
+    },
+    {
+      "slug": "light-debris",
+      "reason": "Detailed project information needs review",
+      "url": "https://nkondo-ft.github.io/light-and-debris/"
+    },
+    {
+      "slug": "r6ybdkam2gjac5a65d9djx",
+      "reason": "Source availability or page identity needs review",
+      "url": "https://claude.ai/artifact/R6YBDkAm2GjAC5A65D9djx"
+    },
+    {
+      "slug": "2pbxuqanwds2npipxhnlfl",
+      "reason": "Source availability or page identity needs review",
+      "url": "https://claude.ai/artifact/2PBXuQAnWDS2NpiPXHNLfL"
+    },
+    {
+      "slug": "lanterntown",
+      "reason": "Detailed project information needs review",
+      "url": "https://zalo.github.io/LanternTown/town/"
+    },
+    {
+      "slug": "sky-islands",
+      "reason": "Detailed project information needs review",
+      "url": "https://starknightt.github.io/sky-islands"
+    },
+    {
+      "slug": "smartcore",
+      "reason": "Source is a project/article page; playable release needs review",
+      "url": "https://github.com/SamG-Coder/SmartCore"
+    },
+    {
+      "slug": "9egzperm17kh2a9q3wxw6f",
+      "reason": "Source availability or page identity needs review",
+      "url": "https://claude.ai/artifact/9EgZpErM17kH2a9Q3WXW6f"
+    },
+    {
+      "slug": "photoreal-room",
+      "reason": "Detailed project information needs review",
+      "url": "https://nkondo-ft.github.io/photoreal-room-web/"
+    },
+    {
+      "slug": "beautiful-wonderland",
+      "reason": "Source is a project/article page; playable release needs review",
+      "url": "https://github.com/Leonxlnx/beautiful-wonderland"
+    },
+    {
+      "slug": "rain-soaked-noodle-stall",
+      "reason": "Source availability or page identity needs review",
+      "url": "https://claude.ai/artifact/HCzUsvWqERjQcgJjRuUUFo"
+    },
+    {
+      "slug": "3d",
+      "reason": "Source availability or page identity needs review",
+      "url": "https://claude.ai/artifact/7ge282etTXSS4edGFTFa85"
+    },
+    {
+      "slug": "coralback-ray",
+      "reason": "Detailed project information needs review",
+      "url": "https://coralback-ray.wasmer.app/"
+    },
+    {
+      "slug": "tbm-teardown",
+      "reason": "Detailed project information needs review",
+      "url": "https://tbm-teardown.pages.dev/"
+    },
+    {
+      "slug": "vice-corner",
+      "reason": "Source availability or page identity needs review",
+      "url": "https://claude.ai/artifact/QoBRCe2QuCU81MkNpVr4hd"
+    },
+    {
+      "slug": "pine-hollow",
+      "reason": "Detailed project information needs review",
+      "url": "https://loktar00.github.io/pine-hollow/"
+    },
+    {
+      "slug": "hongdeng",
+      "reason": "Detailed project information needs review",
+      "url": "https://madebysourasith-sudo.github.io/lantern-night-v2/"
+    },
+    {
+      "slug": "hgk1wnqtgrgee8ndbkeipb",
+      "reason": "Source availability or page identity needs review",
+      "url": "https://claude.ai/artifact/HGk1WNqTgrGEE8ndBkEipB"
+    },
+    {
+      "slug": "calibre-5-2",
+      "reason": "Detailed project information needs review",
+      "url": "https://calibre-watch-snowy.vercel.app/"
+    },
+    {
+      "slug": "fable-experience-11",
+      "reason": "Detailed project information needs review",
+      "url": "https://sf-js.webly.site"
+    },
+    {
+      "slug": "7nmzhxeamcunjbkvk32ptz",
+      "reason": "Source availability or page identity needs review",
+      "url": "https://claude.ai/artifact/7nmzhxeamcunJbKVK32ptz"
+    },
+    {
+      "slug": "dafeiyu-live3d",
+      "reason": "Detailed project information needs review",
+      "url": "https://gordensun.github.io/dafeiyu-live3d/"
+    },
+    {
+      "slug": "fable-experience-12",
+      "reason": "Detailed project information needs review",
+      "url": "https://zondark.com"
+    },
+    {
+      "slug": "fetrkoitcqxpqjbqvzd79c",
+      "reason": "Source availability or page identity needs review",
+      "url": "https://claude.ai/artifact/FETrKoitcqxPQjbQvZd79C"
+    },
+    {
+      "slug": "bcdcnhrtq3y9w4px3xc4dn",
+      "reason": "Source availability or page identity needs review",
+      "url": "https://claude.ai/artifact/BCDCNHRTq3y9W4Px3xc4DN"
+    },
+    {
+      "slug": "uqu4w7jsr6pzf2mcsbyqjj",
+      "reason": "Source availability or page identity needs review",
+      "url": "https://claude.ai/artifact/UqU4w7jSr6pzF2McsbyQjJ"
+    },
+    {
+      "slug": "francis-turbine-explorer",
+      "reason": "Detailed project information needs review",
+      "url": "https://cyrilremacle-byte.github.io/francis-turbine-explorer/"
+    }
+  ]
+}

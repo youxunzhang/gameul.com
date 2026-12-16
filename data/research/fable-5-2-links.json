@@ -1,0 +1,2197 @@
+{
+  "source": "https://github.com/fengyiqicoder/awesome-fable-5.2/blob/main/README.zh-CN.md",
+  "extractedOn": "2026-12-16",
+  "sourceSections": [
+    "all/games.zh-CN.md",
+    "all/3d-worlds.zh-CN.md"
+  ],
+  "summary": {
+    "sourceEntries": 217,
+    "uniqueLinks": 217,
+    "duplicateLinks": 0,
+    "alreadyListed": 7,
+    "newCandidates": 210
+  },
+  "entries": [
+    {
+      "title": "Starry Nightrider 星夜骑行",
+      "category": "游戏",
+      "url": "https://starrynightrider.com",
+      "existingSlug": "starry-nightrider",
+      "gameulUrl": "https://gameul.com/games/starry-nightrider/",
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Saltline 第一人称射击",
+      "category": "游戏",
+      "url": "https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp",
+      "existingSlug": "saltline",
+      "gameulUrl": "https://gameul.com/games/saltline/",
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Uno com Escada 车顶绑梯子的菲亚特 Uno 赛道",
+      "category": "游戏",
+      "url": "https://viktorkav.com.br/apoio/uno-com-escada/fable/",
+      "existingSlug": "uno-com-escada",
+      "gameulUrl": "https://gameul.com/games/uno-com-escada/",
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Oil Paint 手绘油画风游戏",
+      "category": "游戏",
+      "url": "https://patch.gg/blendi/oil-paint",
+      "existingSlug": "oil-paint",
+      "gameulUrl": "https://gameul.com/games/oil-paint/",
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "CROSSTOWN 纽约开放世界（早期试玩）",
+      "category": "游戏",
+      "url": "https://nyc.somethingbig.ai/",
+      "existingSlug": "crosstown",
+      "gameulUrl": "https://gameul.com/games/crosstown/",
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Emberwick 像素银河恶魔城",
+      "category": "游戏",
+      "url": "https://xikhar.github.io/emberwick-demo/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "http_ok",
+      "statusCode": 200,
+      "finalUrl": "https://xikhar.github.io/emberwick-demo/",
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "title": "Small Magic 巫师沙盒",
+      "category": "游戏",
+      "url": "https://patch.gg/play/blendi/small-magic",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "http_ok",
+      "statusCode": 200,
+      "finalUrl": "https://patch.gg/play/blendi/small-magic",
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "title": "omw 油画笔触的城堡山谷",
+      "category": "游戏",
+      "url": "https://omw-game.kimaki.dev",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "http_ok",
+      "statusCode": 200,
+      "finalUrl": "https://omw-game.kimaki.dev/",
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "title": "Serpent's Sun 青铜时代大型网游世界",
+      "category": "游戏",
+      "url": "https://www.spawn.co/@izkimar/serpent-s-sun",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "http_ok",
+      "statusCode": 200,
+      "finalUrl": "https://www.spawn.co/@izkimar/serpent-s-sun",
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "title": "Tennis：让它放开做，结果是个 Pong",
+      "category": "游戏",
+      "url": "https://tennis.sixfingerpunch.com/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "http_ok",
+      "statusCode": 200,
+      "finalUrl": "https://tennis.sixfingerpunch.com/",
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "title": "Brushwild 程序化开放世界 RPG",
+      "category": "游戏",
+      "url": "https://kevintngo.github.io/procedural-rpg/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "http_ok",
+      "statusCode": 200,
+      "finalUrl": "https://kevintngo.github.io/procedural-rpg/",
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "title": "Cinderwatch 单文件塔防",
+      "category": "游戏",
+      "url": "https://kevintngo.github.io/cinderwatch/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "http_ok",
+      "statusCode": 200,
+      "finalUrl": "https://kevintngo.github.io/cinderwatch/",
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "title": "Mirror Earth 镜像地球",
+      "category": "游戏",
+      "url": "https://www.spawn.co/@mattshumer/earth?room=local",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "http_ok",
+      "statusCode": 200,
+      "finalUrl": "https://www.spawn.co/@mattshumer/earth?room=local",
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "title": "8848 珠峰生存游戏",
+      "category": "游戏",
+      "url": "https://everest.pplx.app",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "http_ok",
+      "statusCode": 200,
+      "finalUrl": "https://everest.pplx.app/",
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "title": "Portals 无尽传送门世界",
+      "category": "游戏",
+      "url": "https://portals-endless-worlds.netlify.app/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "http_ok",
+      "statusCode": 200,
+      "finalUrl": "https://portals-endless-worlds.netlify.app/",
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "title": "Neon Coast 海滨小镇警匪追车",
+      "category": "游戏",
+      "url": "https://meshy.land/g/neon-coast-diy57ugzvugx",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "LANTERNFALL",
+      "category": "游戏",
+      "url": "https://loktar00.github.io/lanternfall/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Goku: Four-Star Road 悟空：四星之路",
+      "category": "游戏",
+      "url": "https://app.usecrayon.ai/play/76dbd04f-0684-4486-8cc4-eae0585295e8",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "VICE '86 霓虹 1986 迈阿密开放世界驾驶",
+      "category": "游戏",
+      "url": "https://heat.pplx.app",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "雾锁山门 3D 动作游戏",
+      "category": "游戏",
+      "url": "https://op7418.github.io/guizang-game-skill/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Voidlight Depths 太空地牢探险",
+      "category": "游戏",
+      "url": "https://kevintngo.github.io/voidlight/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "HOLLOWCORE 程序化关卡的动漫弹幕射击",
+      "category": "游戏",
+      "url": "https://kevintngo.github.io/hollowcore/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Rooftop Rally 天台匹克球（Unreal 5.9）",
+      "category": "游戏",
+      "url": "https://wavedash.com/games/rooftop-rally",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Little City 手绘小城建造",
+      "category": "游戏",
+      "url": "https://littlecity.io",
+      "existingSlug": "little-city",
+      "gameulUrl": "https://gameul.com/games/little-city/",
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "GTA Shenzhen GTA 版深圳全城",
+      "category": "游戏",
+      "url": "https://gtashenzhen.com",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Ramayana: The Sacred Fires 罗摩衍那动作冒险",
+      "category": "游戏",
+      "url": "https://thaxnay.com/ramayana/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Red Clay Chase 红土路上的警匪追车",
+      "category": "游戏",
+      "url": "https://noclipepe.pages.dev/chase",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Solar 可以飞来飞去的迷你太阳系",
+      "category": "游戏",
+      "url": "https://patch.gg/play/blendi/solar",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Three Games 合集页（Saltline / 钟表匠之心 / Tidewright）",
+      "category": "游戏",
+      "url": "https://claude.ai/artifact/MXxb36zKgN261ckbGhmNin",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Coloured Pencil 彩铅风游戏",
+      "category": "游戏",
+      "url": "https://patch.gg/blendi/coloured-pencil",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "体素引擎",
+      "category": "游戏",
+      "url": "https://www.spawn.co/@mattshumer/voxel-engine",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "EBB 变形水滴物理平台解谜",
+      "category": "游戏",
+      "url": "https://tesana.com/game/ebb",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Aphelion Station 空间站竞技场射击",
+      "category": "游戏",
+      "url": "https://aphelion.pplx.app",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Patchwork Quilt 拼布定格风",
+      "category": "游戏",
+      "url": "https://patch.gg/blendi/patchwork-quilt",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "The Last Lantern 90 年代卡通风塔防",
+      "category": "游戏",
+      "url": "https://kevintngo.github.io/last-lantern/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Siege Wing 直升机攻城",
+      "category": "游戏",
+      "url": "https://bannerfall.itch.io/siege-wing",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Snowdrift 高速漂移赛车",
+      "category": "游戏",
+      "url": "https://benchmarks.zzz.link/drifting-game/2026-11-30/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "BLIGHT 魂系 Boss 战试玩",
+      "category": "游戏",
+      "url": "https://xikhar.github.io/blight",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "反向史酷比：吓跑多管闲事的孩子",
+      "category": "游戏",
+      "url": "https://i-would-have-gotten-away-with-it.netlify.app/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Dawnlings 倾斜山谷滚团子",
+      "category": "游戏",
+      "url": "https://kengoworks.itch.io/dawnlings",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Getting There 小孩和狗的回家路",
+      "category": "游戏",
+      "url": "https://tesana.com/game/getting-there",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "The World of Hoodcraft 兜帽工艺世界",
+      "category": "游戏",
+      "url": "https://www.spawn.co/@izkimar/the-world-of-hoodcraft",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "童年地毯赛车",
+      "category": "游戏",
+      "url": "https://noclipepe.pages.dev/rug/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "CRASHTERRA 一句提示词做出的外星生存射击",
+      "category": "游戏",
+      "url": "https://crashterra.vercel.app",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "HADAL 下潜马里亚纳海沟",
+      "category": "游戏",
+      "url": "https://mariana.pplx.app",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "云端特技 3D",
+      "category": "游戏",
+      "url": "https://finderchangchang.github.io/cloud-stunt-3d/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Valle Morta 丧尸生存射击",
+      "category": "游戏",
+      "url": "https://valle-morta.vercel.app/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Hogwarts Royale（哈利·波特 × 堡垒之夜）",
+      "category": "游戏",
+      "url": "https://www.spawn.co/@mattshumer/hogwarts-royale",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Unsung Vale 开放世界 RPG",
+      "category": "游戏",
+      "url": "https://unsung-vale.vercel.app/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Dread & District 奇幻运输模拟",
+      "category": "游戏",
+      "url": "https://dread-and-district.netlify.app",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Cayley 浏览器飞行模拟",
+      "category": "游戏",
+      "url": "https://lauramionel.github.io/cayley-flight-simulator/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Voidlight VFX 太空特效对战演示",
+      "category": "游戏",
+      "url": "https://voidlight-vfx.vercel.app",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Fall Line 山地车速降",
+      "category": "游戏",
+      "url": "https://fallline-9zo.pages.dev",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Lumenwake 浮空岛动作 RPG",
+      "category": "游戏",
+      "url": "https://kevintngo.github.io/lumenwake/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Pocketling 2 可定制口袋宠物机",
+      "category": "游戏",
+      "url": "https://kevintngo.github.io/pocketling2/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Worm Rider 沙虫骑士",
+      "category": "游戏",
+      "url": "https://github.com/amirmushichge/worm-rider",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "星陨战纪：网页版类王者荣耀",
+      "category": "游戏",
+      "url": "https://sanwan.ai/games/xingyun-moba/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "MAAD MAXXING",
+      "category": "游戏",
+      "url": "https://maad-maxxing.vercel.app/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "First Crush 酿酒教学游戏",
+      "category": "游戏",
+      "url": "https://frontier.every.to/experiments/first-crush",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Market Order 股价说了算的开放世界",
+      "category": "游戏",
+      "url": "https://market-order-city.netlify.app/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Chrome 恐龙变兰博",
+      "category": "游戏",
+      "url": "https://noclipepe.pages.dev/dino",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Pocketling 电子宠物",
+      "category": "游戏",
+      "url": "https://kevintngo.github.io/pocketling/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Cozy Lisbon 飞越里斯本",
+      "category": "游戏",
+      "url": "https://cozylisbon.vercel.app",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Templo do Véu 面纱神殿 浏览器魂系动作游戏",
+      "category": "游戏",
+      "url": "https://viktorkav.com.br/apoio/templo-do-veu/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Frontline 类 COD 死斗",
+      "category": "游戏",
+      "url": "https://spawn.co/@robot/frontline-warfare-deathmatch",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Thread Ripper 漫画风肉鸽",
+      "category": "游戏",
+      "url": "https://app.usecrayon.ai/play/thread-ripper",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Fable 5.2 FPS 复现（4 个单文件演示）",
+      "category": "游戏",
+      "url": "https://wquguru.github.io/fable52-fps-repro/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Banana Mine Rush 矿洞卡丁车",
+      "category": "游戏",
+      "url": "https://remix.gg/g/banana-mine-rush",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "KICKOFF 浏览器里的火箭联盟",
+      "category": "游戏",
+      "url": "https://patch.gg/play/blendi/kickoff",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Reelbound 浏览器里玩的动作 RPG",
+      "category": "游戏",
+      "url": "https://www.playreelbound.com/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Turbo Tails 3D 卡丁车",
+      "category": "游戏",
+      "url": "https://turbo-tails.vercel.app",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Tachyon Sprint WebGPU 赛车",
+      "category": "游戏",
+      "url": "https://satyam-fp.github.io/race/v1/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Ashgate 科幻回合制 RPG",
+      "category": "游戏",
+      "url": "https://kevintngo.github.io/ashgate/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Firefly Jar 天黑前捉萤火虫",
+      "category": "游戏",
+      "url": "https://starknightt.github.io/firefly-jar",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Lumina Zombies 新地图",
+      "category": "游戏",
+      "url": "https://luminazombies.com/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Fly-In Kit 给咖啡店做的飞行小游戏",
+      "category": "游戏",
+      "url": "https://github.com/amirmushichge/fly-in-kit",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Thunder Valley 恐龙追逐",
+      "category": "游戏",
+      "url": "https://loktar00.github.io/llm-test-pages/fable52-dino-chase/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Feed the Backrooms：你当怪物",
+      "category": "游戏",
+      "url": "https://feed-backrooms.vercel.app",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "The Waking River 奇幻航行",
+      "category": "游戏",
+      "url": "https://rivergame-kappa.vercel.app",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "KUZUSHI 崩し",
+      "category": "游戏",
+      "url": "https://goodstuff.pixijs.io/kuzushi/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "SKYWAKE 飞行任务",
+      "category": "游戏",
+      "url": "https://app.usecrayon.ai/play/992c2130-43da-416b-a577-aed9514d3057",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "DRIFT: Veresk-9 小行星带空间站解谜",
+      "category": "游戏",
+      "url": "http://drift.harma.cc/en",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Ink Flight 飞过速写本的纸飞机",
+      "category": "游戏",
+      "url": "https://wavedash.com/games/ink-flight",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Age of Epochs 假期做的策略游戏",
+      "category": "游戏",
+      "url": "https://ageofepochs.com",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "KUMOKIRI 水墨武士",
+      "category": "游戏",
+      "url": "https://app.usecrayon.ai/play/0cd7624e-1297-417e-a5be-b3c3036a496a",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "ASHEN VIGIL 余烬守夜",
+      "category": "游戏",
+      "url": "https://claude.ai/artifact/3o9NKKmpezAFEan5SeVaxn",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Small Zero: Racing Evolved 赛车游戏",
+      "category": "游戏",
+      "url": "https://www.spawn.co/@smallzero/small-zero-racing-evolved",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Leonida Springs GTA 风开船游戏",
+      "category": "游戏",
+      "url": "https://tests.jazii.dev/tests/fable-5-2-leonida-springs/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Pogo Riot 弹跳杆射击",
+      "category": "游戏",
+      "url": "https://www.spawn.co/@abbidabbi/pogo-riot",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Ringfall《命运》风格 FPS",
+      "category": "游戏",
+      "url": "https://patch.gg/games/rehan/ringfall",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Save the World 拯救世界",
+      "category": "游戏",
+      "url": "https://save-the-world-fable.vercel.app/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "SKEIN 浏览器里的动作战斗小型 MMO",
+      "category": "游戏",
+      "url": "https://www.spawn.co/@abbidabbi/skein",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "西游X 西游题材塔防",
+      "category": "游戏",
+      "url": "https://nisen0808-web.github.io/xiyou-td-play/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Kestrel Head 赛车（Solstice 引擎）",
+      "category": "游戏",
+      "url": "https://samg-coder.github.io/solstice-racing/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "HITOFUDE 一筆 水墨动作游戏",
+      "category": "游戏",
+      "url": "https://shubhu121.github.io/hitdude/play/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Paper Snow 纸片小镇的下雪天",
+      "category": "游戏",
+      "url": "https://starknightt.github.io/paper-snow",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "UNWRITTEN 全用文字字符画的开放世界",
+      "category": "游戏",
+      "url": "https://tetriss22.github.io/unwritten/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "VOWLORN 纯代码暗黑 RPG",
+      "category": "游戏",
+      "url": "https://higgsfield.ai/@higgsfield.studio/blogs/fable-5-2-built-this-rpg-from-pure-code-here-s-every-step",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Chairmageddon 椅子末日",
+      "category": "游戏",
+      "url": "https://fowllabs.com/fable-5-2/chairmageddon/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Midnight Pass 山路漂移",
+      "category": "游戏",
+      "url": "https://claude.ai/artifact/UD9pGEN4QFA8F5EadRw8eL",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Zhiying · Red Dragon 纸影·赤龙 皮影风动作游戏",
+      "category": "游戏",
+      "url": "https://zhiying-60r.pages.dev",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Turbo Stack 精灵堆叠赛车",
+      "category": "游戏",
+      "url": "https://turbo-stack-nine.vercel.app",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "流浪猫游戏",
+      "category": "游戏",
+      "url": "https://claude.ai/artifact/4nPXUKJjQWNsZEHVNmXXCt",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Farewell Light",
+      "category": "游戏",
+      "url": "https://sael.net/demo/farewell-light/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Knock It Off 猫咪推东西",
+      "category": "游戏",
+      "url": "https://fowllabs.com/fable-5-2/knock-it-off/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Lumbre 雨中慢节奏横版游戏",
+      "category": "游戏",
+      "url": "http://lumbre-game.vercel.app",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Survivors 吸血鬼幸存者 + 魔兽式装备",
+      "category": "游戏",
+      "url": "https://remix.gg/g/survivors",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Thermal 滑翔伞",
+      "category": "游戏",
+      "url": "https://loktar00.github.io/llm-test-pages/fable52-hang-glider/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Pot-Hat Penguin 戴锅帽的企鹅横版平台跳跃",
+      "category": "游戏",
+      "url": "https://opengame.io/@fate/pot-hat-penguin-the-runaway-egg",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Thimble Knights 动物卡牌对战",
+      "category": "游戏",
+      "url": "https://www.aigameshare.com/games/animal-card-battle-game?play=1&mode=fullscreen",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Harbor Lights Grand Prix 港口大奖赛",
+      "category": "游戏",
+      "url": "https://tetriss22.github.io/harbor-gp/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "木头滚珠迷宫",
+      "category": "游戏",
+      "url": "https://blog.silencestar.com/posts/tilt-labyrinth/play/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "格斗游戏（手机浏览器可玩）",
+      "category": "游戏",
+      "url": "https://claude.ai/artifact/QvSjL7Hexf3nKdUP9Zerr7",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Aussie Outback 4x4 澳洲越野",
+      "category": "游戏",
+      "url": "https://rust4x4.com/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "The Vast Horizon 文字冲浪",
+      "category": "游戏",
+      "url": "https://the-vast-horizon.vercel.app",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Midnight Grid 午夜城市飙车",
+      "category": "游戏",
+      "url": "https://mikenevermiss.github.io/midnight-grid/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Monster Math 怪兽数学",
+      "category": "游戏",
+      "url": "https://monstermath.ai-created.com",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Hoppy Meadow 跳跳草地",
+      "category": "游戏",
+      "url": "https://remix.gg/g/hoppy-meadow",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "BRIX '84 打砖块",
+      "category": "游戏",
+      "url": "https://remix.gg/g/brix-84",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Shark Riders 骑鲨鱼射击",
+      "category": "游戏",
+      "url": "https://www.spawn.co/@abbidabbi/shark-riders",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "开放世界冒险卡丁车",
+      "category": "游戏",
+      "url": "https://claude.ai/artifact/FpdQ81sJs1KiV1a6JCY4jj",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Babushka 冰封城市里的 MMO 射击游戏",
+      "category": "游戏",
+      "url": "https://www.spawn.co/@babushkaenjoyer/babushka",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Giant Leap 从月球跳回地球",
+      "category": "游戏",
+      "url": "https://giant-leap.vercel.app",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "IRONDUSK — Yard 7 射击关卡",
+      "category": "游戏",
+      "url": "https://qiaomu.t5t6.com/irondusk-yard-7/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Cozy Bakery 葡萄牙合作厨房",
+      "category": "游戏",
+      "url": "https://cozybakery.vercel.app",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "NightClub: Drift & Speed 夜店漂移",
+      "category": "游戏",
+      "url": "https://www.nightclub-driftspeed.xyz/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Pattinson-Verse 罗伯特·帕丁森全角色闯关",
+      "category": "游戏",
+      "url": "https://noclipepe.pages.dev/pattinson-verse/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Poke Dodge 宝可梦躲避球",
+      "category": "游戏",
+      "url": "http://poke-jam.vercel.app",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Paperwing 纸飞机飞行游戏",
+      "category": "游戏",
+      "url": "https://demos.trev.in/games/paperwing",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "DEAD SUMMER 开放世界丧尸游戏",
+      "category": "游戏",
+      "url": "https://tetriss22.github.io/dead-summer/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "SUMMER, REWRITTEN 像素风动漫视觉小说",
+      "category": "游戏",
+      "url": "https://cryptowluha.github.io/summer-rewritten/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Maple Run 枫叶跑酷",
+      "category": "游戏",
+      "url": "https://maple-run-fable.vercel.app",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "BRICK SIEGE 3D 积木攻城",
+      "category": "游戏",
+      "url": "https://meshy.land/s/DBSgC7",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "IGNITION 零界 格斗游戏",
+      "category": "游戏",
+      "url": "https://fighting-game-ignition.saito-931.workers.dev",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Last Light 单个 HTML 文件里的 Godot 灯塔游戏",
+      "category": "游戏",
+      "url": "https://shinygen.ai/godot_html/lighthouse_storm.html",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Silicon Seduction",
+      "category": "游戏",
+      "url": "https://silicon-seduction.vercel.app/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "雪境 Snow Realm 3D 圣诞小镇",
+      "category": "游戏",
+      "url": "https://snowrealm.yivano.com",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Handful 岛屿之神",
+      "category": "游戏",
+      "url": "https://www.aigameshare.com/games/island-god-game?play=1&mode=fullscreen",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Reef Dive 珊瑚潜水",
+      "category": "游戏",
+      "url": "https://wavedash.com/games/reef-dive",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "PaletteRider 骑车进名画",
+      "category": "游戏",
+      "url": "https://aashishgtbit.github.io/PaletteRider/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Napoleon x Locke 骑飞马走完拿破仑的一生",
+      "category": "游戏",
+      "url": "https://napolehim.com",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "13 号教室 Room 13 读悬疑故事学英语",
+      "category": "游戏",
+      "url": "https://room13.srv1903550.hstgr.cloud",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "GeoPin 每日地理钉图小游戏",
+      "category": "游戏",
+      "url": "https://playgeopin.netlify.app/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Great Wave 神奈川冲浪",
+      "category": "游戏",
+      "url": "https://www.aigameshare.com/games/great-wave-off-kanagawa?play=1&mode=fullscreen",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Bistro School 经营法式小馆",
+      "category": "游戏",
+      "url": "https://bistroschool.app/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "CRATEFALL 一次成型的 MMO",
+      "category": "游戏",
+      "url": "https://raynos.github.io/showcase-zone-clean-room/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Roost 3D 越野摩托",
+      "category": "游戏",
+      "url": "https://claude.ai/artifact/DLnFodkTwvawCNwurDmSZK?sk=5N6PtC07f1niB7h3I6clZQ",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Hello Jello 可以拖着玩的果冻",
+      "category": "游戏",
+      "url": "https://jello.sixfingerpunch.com/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Go for Launch 从地球到月球驾驶舱",
+      "category": "游戏",
+      "url": "https://clockendbader.github.io/fable-builds/go-for-launch/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "格斗游戏（ElevenLabs 配音）",
+      "category": "游戏",
+      "url": "https://claude.ai/artifact/1QGGhB68jMCjjjeeKtKNUo",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "INFALL 你就是黑洞",
+      "category": "游戏",
+      "url": "https://infall-game.vercel.app",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Vippi 类 COD 射击",
+      "category": "游戏",
+      "url": "https://vippi.vercel.app/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Orrow 1600 个 Agent 一周建成的浏览器开放世界",
+      "category": "3D 世界与场景",
+      "url": "https://www.spawn.co/@j/orrow",
+      "existingSlug": "orrow",
+      "gameulUrl": "https://gameul.com/games/orrow/",
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Blender 房间里的「Claude App」网页",
+      "category": "3D 世界与场景",
+      "url": "https://claude.ai/artifact/QGWUAjRrzRzZWGcQzSMLfa",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Papertrails 走到哪立到哪的立体书世界",
+      "category": "3D 世界与场景",
+      "url": "https://xikhar.github.io/papertrails/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Painted Valley 吉卜力风山谷",
+      "category": "3D 世界与场景",
+      "url": "https://patch.gg/blendi/painted-valley",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Pocket City 能转着看的手绘街角小城",
+      "category": "3D 世界与场景",
+      "url": "https://april-zhu.com/pocketcity",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Ancient Babylon 古巴比伦城",
+      "category": "3D 世界与场景",
+      "url": "https://claude.ai/artifact/CTjrZXVdUgKJ6qJXrvvr28",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "印度班加罗尔 Indiranagar 1 平方公里",
+      "category": "3D 世界与场景",
+      "url": "https://indiranagar-live.vercel.app",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Rome, AD 320 古罗马",
+      "category": "3D 世界与场景",
+      "url": "https://fable-rome.surge.sh/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Room at Dawn 黎明的卧室",
+      "category": "3D 世界与场景",
+      "url": "https://github.com/Leonxlnx/room-at-dawn",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "ER-6 火星车地形探索",
+      "category": "3D 世界与场景",
+      "url": "https://fable-rover.vercel.app",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Exponential 第一人称飞船",
+      "category": "3D 世界与场景",
+      "url": "http://exponential.scottsun.io",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Ship 42 Catch 星舰筷子夹回收",
+      "category": "3D 世界与场景",
+      "url": "https://ship-42-catch.netlify.app/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "The Blue Hour 装饰艺术风的夜色城市",
+      "category": "3D 世界与场景",
+      "url": "https://patch.gg/play/blendi/the-blue-hour",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Cloud Surfing 在云海上冲浪",
+      "category": "3D 世界与场景",
+      "url": "https://aureliengmz.github.io/cloud-surfing/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Fire in Ice 冰中之火",
+      "category": "3D 世界与场景",
+      "url": "https://supernatural-ft.vercel.app/fire-in-ice",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Walking Block 会走路的苏联公寓楼",
+      "category": "3D 世界与场景",
+      "url": "https://github.com/Leonxlnx/walking-block",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "湾区 250 年",
+      "category": "3D 世界与场景",
+      "url": "https://bay.theojaffee.net",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "程序化手臂绑定",
+      "category": "3D 世界与场景",
+      "url": "http://procedural-arm-rig.vercel.app",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "The Garden 夏至花园",
+      "category": "3D 世界与场景",
+      "url": "https://samg-coder.github.io/solstice-garden/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "A Journey 奥尼尔圆筒里的冲浪世界",
+      "category": "3D 世界与场景",
+      "url": "https://opengame.io/@ball-zee/a-journey",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "紫曜宫 Chill Taoist Vibe 道教小山",
+      "category": "3D 世界与场景",
+      "url": "http://taoistvibe.com",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Light & Debris 光与碎片",
+      "category": "3D 世界与场景",
+      "url": "https://nkondo-ft.github.io/light-and-debris/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Hidden Layers 玻璃温室里的透翅蝶",
+      "category": "3D 世界与场景",
+      "url": "https://butterfly.kyzo.io",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "能走进去的 Claude 演示间",
+      "category": "3D 世界与场景",
+      "url": "https://claude.ai/artifact/R6YBDkAm2GjAC5A65D9djx",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "果冻虎鲸材质研究",
+      "category": "3D 世界与场景",
+      "url": "https://claude.ai/artifact/2PBXuQAnWDS2NpiPXHNLfL",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Code Planet 代码星球",
+      "category": "3D 世界与场景",
+      "url": "https://planet.tokyoaivisuals.club/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "LanternTown 灯笼小镇广场",
+      "category": "3D 世界与场景",
+      "url": "https://zalo.github.io/LanternTown/town/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Sky Islands 飞越云海上的浮空岛",
+      "category": "3D 世界与场景",
+      "url": "https://starknightt.github.io/sky-islands",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "SmartCore 照着自拍天空长出来的草地和体积云",
+      "category": "3D 世界与场景",
+      "url": "https://github.com/SamG-Coder/SmartCore",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "瓶中体素世界",
+      "category": "3D 世界与场景",
+      "url": "https://claude.ai/artifact/9EgZpErM17kH2a9Q3WXW6f",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Photoreal Room 能在浏览器里走动的写实房间",
+      "category": "3D 世界与场景",
+      "url": "https://nkondo-ft.github.io/photoreal-room-web/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Beautiful Wonderland 手绘小世界",
+      "category": "3D 世界与场景",
+      "url": "https://github.com/Leonxlnx/beautiful-wonderland",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Impossible Spaces 不可能空间",
+      "category": "3D 世界与场景",
+      "url": "https://patch.gg/blendi/impossible-spaces",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Rain-Soaked Noodle Stall 雨夜面摊的像素立体画",
+      "category": "3D 世界与场景",
+      "url": "https://claude.ai/artifact/HCzUsvWqERjQcgJjRuUUFo",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "3D 帆船",
+      "category": "3D 世界与场景",
+      "url": "https://claude.ai/artifact/7ge282etTXSS4edGFTFa85",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "海盗船航行",
+      "category": "3D 世界与场景",
+      "url": "https://tests.jazii.dev/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Pixel Village 海崖上的像素村庄",
+      "category": "3D 世界与场景",
+      "url": "https://patch.gg/blendi/pixel-village",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Coralback Ray 珊瑚背鳐",
+      "category": "3D 世界与场景",
+      "url": "https://coralback-ray.wasmer.app/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "SR-71 发动机拆解",
+      "category": "3D 世界与场景",
+      "url": "https://airsup.ai/lab/sr-71?mach=3.2",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "温哥华鸟瞰",
+      "category": "3D 世界与场景",
+      "url": "https://vancouver.webly.site",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "TBM Teardown 盾构机 3D 拆解图",
+      "category": "3D 世界与场景",
+      "url": "https://tbm-teardown.pages.dev/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Windblown 带女孩穿过八个世界",
+      "category": "3D 世界与场景",
+      "url": "https://windblown.vercel.app",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Bridge Layer 架桥车拆解",
+      "category": "3D 世界与场景",
+      "url": "https://airsup.ai/lab/bridge-layer",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "逾越节的耶路撒冷",
+      "category": "3D 世界与场景",
+      "url": "https://fable-jerusalem.vercel.app/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Summer Festival 海边小镇夏日祭",
+      "category": "3D 世界与场景",
+      "url": "https://starknightt.github.io/summer-festival/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Vice Corner 罪恶都市街角的像素立体画",
+      "category": "3D 世界与场景",
+      "url": "https://claude.ai/artifact/QoBRCe2QuCU81MkNpVr4hd",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Matrix Vibe 黑客帝国之城",
+      "category": "3D 世界与场景",
+      "url": "https://feelthematrix.com",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Pine Hollow 会动的滑雪场",
+      "category": "3D 世界与场景",
+      "url": "https://loktar00.github.io/pine-hollow/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "温哥华英吉利湾黄金时刻",
+      "category": "3D 世界与场景",
+      "url": "https://vancouver-claude.webly.site",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Hongdeng 灯笼长卷 能走进去的 three.js 落地页",
+      "category": "3D 世界与场景",
+      "url": "https://madebysourasith-sudo.github.io/lantern-night-v2/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "像素画变 3D 世界",
+      "category": "3D 世界与场景",
+      "url": "https://claude.ai/artifact/HGk1WNqTgrGEE8ndBkEipB",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Galaxy Dive 飞进星系",
+      "category": "3D 世界与场景",
+      "url": "https://galaxy-dive.vercel.app",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Calibre 5.2 机械表",
+      "category": "3D 世界与场景",
+      "url": "https://calibre-watch-snowy.vercel.app/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "旧金山黄金时刻",
+      "category": "3D 世界与场景",
+      "url": "https://sf-js.webly.site",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "体素罗马斗兽场",
+      "category": "3D 世界与场景",
+      "url": "https://claude.ai/artifact/7nmzhxeamcunJbKVK32ptz",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "大肥鱼 Live3D 海底互动乐园",
+      "category": "3D 世界与场景",
+      "url": "https://gordensun.github.io/dafeiyu-live3d/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "HX-6 六足机器人登陆三个星球",
+      "category": "3D 世界与场景",
+      "url": "https://glittery-stardust-885b97.netlify.app",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "单程太空旅行个人站",
+      "category": "3D 世界与场景",
+      "url": "https://zondark.com",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Red Wing 私人飞机",
+      "category": "3D 世界与场景",
+      "url": "https://madebysourasith-sudo.github.io/red-wing-jet/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Thunder Passage 雷暴海面上的小船",
+      "category": "3D 世界与场景",
+      "url": "https://thunder.3ditions.com",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Da Vinci's Living Codex 达·芬奇活手稿",
+      "category": "3D 世界与场景",
+      "url": "https://davinci-mechanics.vercel.app/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "小行星带压力测试",
+      "category": "3D 世界与场景",
+      "url": "https://claude.ai/artifact/FETrKoitcqxPQjbQvZd79C",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "骑巨蜗牛的村庄",
+      "category": "3D 世界与场景",
+      "url": "https://claude.ai/artifact/BCDCNHRTq3y9W4Px3xc4DN",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "五层木塔变身斗笠女侠",
+      "category": "3D 世界与场景",
+      "url": "https://claude.ai/artifact/UqU4w7jSr6pzF2McsbyQjJ",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    },
+    {
+      "title": "Francis Turbine Explorer 混流式水轮机",
+      "category": "3D 世界与场景",
+      "url": "https://cyrilremacle-byte.github.io/francis-turbine-explorer/",
+      "existingSlug": null,
+      "gameulUrl": null,
+      "linkStatus": "not_checked",
+      "statusCode": null,
+      "finalUrl": null
+    }
+  ]
+}
