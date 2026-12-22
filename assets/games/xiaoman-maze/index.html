@@ -186,7 +186,7 @@ const girl=document.createElement('canvas');girl.width=16;girl.height=18;
 stamp(girl.getContext('2d'),[
  '......hhhh......','....hhhhhhhh....','...hhaaaaaahh...','...haaaaaaarrh..','..haaaaahaarrh..','..haahhffffhah..','..hahffeffefhh..','..hhhffffffhhh..','...hhfuffufhh...','.....hffffh.....','....rriwwirr....','...ffriiiirff...','...ffiiiiiiFF...','....iiiiiiii....','....iiiiiiii....','.....ff..ff.....','....hhh..hhh....','................'
 ],{h:'#49382d',a:'#79503b',r:'#cc6859',f:'#f6c494',F:'#edab82',e:'#423329',u:'#ec987c',i:'#b95148',w:'#fff1ce'},0,0,1);
-$('#portrait').src=girl.toDataURL();
+$('#portrait').src='avatar.png';$('#portrait').className='photo';
 function hedge(px,py,col,row){
  const r=(color,a,b,w,h)=>rect(ctx,color,px+a,py+b,w,h);
  const seed=col*23+row*37;
@@ -706,7 +706,7 @@ function render(){
  if(scene==='dad'){ctx.drawImage(dadArt,664,217,33,36,664,217,33,36)}
  if(scene==='district'){ctx.beginPath();ctx.arc(cx,cy,22,0,2*Math.PI);ctx.fillStyle='#fff9e6';ctx.fill();ctx.strokeStyle='#28796d';ctx.lineWidth=4;ctx.stroke()}
  rect(ctx,'#b79e75',cx-13,cy+15,26,4);
- if(photo){ctx.save();ctx.beginPath();ctx.arc(cx,cy,19,0,2*Math.PI);ctx.clip();ctx.drawImage(photo,cx-19,cy-19,38,38);ctx.restore();ctx.strokeStyle='#fff9e5';ctx.lineWidth=3;ctx.stroke()}
+ if(photo){ctx.save();ctx.imageSmoothingEnabled=true;ctx.beginPath();ctx.arc(cx,cy,19,0,2*Math.PI);ctx.clip();ctx.drawImage(photo,cx-19,cy-19,38,38);ctx.restore();ctx.strokeStyle='#fff9e5';ctx.lineWidth=3;ctx.stroke()}
  else{ctx.imageSmoothingEnabled=false;ctx.drawImage(girl,cx-16,cy-18,32,36)}
  $('#steps').textContent=String(steps).padStart(3,'0');
 }
@@ -902,6 +902,16 @@ $('#reset').onclick=reset;$('#again').onclick=()=>{
 $('#choose').onclick=()=>$('#file').click();
 $('#leaveCoins').onclick=()=>{location.hash='valley'};
 let selection=0;
+const defaultAvatar=new Image();
+defaultAvatar.onload=()=>{
+ if(selection)return;
+ photo=defaultAvatar;$('#portrait').src=defaultAvatar.src;$('#portrait').className='photo';render();
+};
+defaultAvatar.onerror=()=>{
+ if(selection)return;
+ $('#portrait').src=girl.toDataURL();$('#portrait').className='';
+};
+defaultAvatar.src='avatar.png';
 $('#file').onchange=async e=>{
  const file=e.target.files[0];if(!file)return;
  e.target.value='';const token=++selection,url=URL.createObjectURL(file);

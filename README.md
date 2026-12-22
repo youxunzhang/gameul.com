@@ -68,6 +68,9 @@ entry aliases. 开始游戏 and 爸爸迷宫 both select `#dad`, so the collecti
 one Dad's Maze card and a separate Start journey button. No duplicate guide is
 created for the start alias. Original connected gates and avatar selection are
 preserved; the game needs no external assets or access to the source D: drive.
+`avatar.png` is the supplied default character image, shared by all scenes.
+Players can still choose their own local image; a pending default-image load
+does not overwrite their choice.
 
 These entries use `gameType: "local-iframe"` and a scene hash in `embedUrl`.
 `assets/js/local-game.js` fits the iframe to its contents and offers keyboard

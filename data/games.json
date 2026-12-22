@@ -14592,7 +14592,7 @@
     "thumbnail": "/assets/images/games/dad-maze.jpg",
     "gameType": "local-iframe",
     "gameUrl": "/games/dad-maze/",
-    "embedUrl": "/assets/games/xiaoman-maze/index.html#dad",
+    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261222-avatar#dad",
     "embedHeight": 850,
     "controls": [
       "Use arrow keys, the on-screen direction pad, or hold and drag along the path.",
@@ -14651,7 +14651,7 @@
     "thumbnail": "/assets/images/games/cloud-vine-platforms.jpg",
     "gameType": "local-iframe",
     "gameUrl": "/games/cloud-vine-platforms/",
-    "embedUrl": "/assets/games/xiaoman-maze/index.html#cloud",
+    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261222-avatar#cloud",
     "embedHeight": 850,
     "controls": [
       "Click or tap a glowing landing point, or use the direction controls.",
@@ -14710,7 +14710,7 @@
     "thumbnail": "/assets/images/games/neighborhood-map.jpg",
     "gameType": "local-iframe",
     "gameUrl": "/games/neighborhood-map/",
-    "embedUrl": "/assets/games/xiaoman-maze/index.html#district",
+    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261222-avatar#district",
     "embedHeight": 850,
     "controls": [
       "Use arrow keys or the direction pad; click or tap the map to walk toward a destination.",
@@ -14769,7 +14769,7 @@
     "thumbnail": "/assets/images/games/building-exploration.jpg",
     "gameType": "local-iframe",
     "gameUrl": "/games/building-exploration/",
-    "embedUrl": "/assets/games/xiaoman-maze/index.html#house",
+    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261222-avatar#house",
     "embedHeight": 850,
     "controls": [
       "Use Left and Right to walk; use Up and Down at the central staircase. The direction pad also works.",
@@ -14828,7 +14828,7 @@
     "thumbnail": "/assets/images/games/garden-maze.jpg",
     "gameType": "local-iframe",
     "gameUrl": "/games/garden-maze/",
-    "embedUrl": "/assets/games/xiaoman-maze/index.html#garden",
+    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261222-avatar#garden",
     "embedHeight": 850,
     "controls": [
       "Use arrow keys or the on-screen direction buttons to move through the maze.",
