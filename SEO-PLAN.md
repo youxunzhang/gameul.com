@@ -1,6 +1,17 @@
 # Gameul SEO implementation brief
 
-Updated: December 16, 2026
+Updated: December 22, 2026
+
+Super Mario Bros now has a dedicated `/games/super-mario-bros/` page with a
+click-to-load provider player, original controls, FAQ and source attribution.
+Homepage, Arcade and catalogue links expose the page to crawlers. The generated
+sitemap contains 221 eligible URLs, including the Maze collection below.
+
+The Maze Game navigation links to `/categories/maze-games/` and five distinct
+scene guides. The supplied start file is an alias for Dad's Maze, retained as
+a Start journey button rather than an additional indexed copy. The shared raw
+game engine and its entry aliases use `noindex, follow`, while each guide has
+its own title, description, controls, FAQ, canonical and game entity.
 
 ## Evidence and limits
 

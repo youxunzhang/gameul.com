@@ -20,7 +20,7 @@ const activeCategories = categoryDefinitions.filter(category => categories.inclu
 for (const category of categories) {
   if (!activeCategories.some(item => item.name === category)) throw new Error(`Missing category definition: ${category}`);
 }
-const today = '2026-12-16';
+const today = '2026-12-22';
 const siteUrl = 'https://gameul.com';
 const previousSitemap = fs.existsSync(path.join(root, 'sitemap.xml')) ? fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8') : '';
 const previousDates = new Map([...previousSitemap.matchAll(/<url><loc>(.*?)<\/loc><lastmod>(.*?)<\/lastmod>/g)].map(match => [match[1], match[2]]));
@@ -49,7 +49,7 @@ const breadcrumb = entries => ({
   itemListElement: entries.map(([name, url], index) => ({ '@type': 'ListItem', position: index + 1, name, item: `${siteUrl}${url}` }))
 });
 
-function head({ title, description, canonical, image = '/assets/images/games/minesweeper.svg', robots = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1', schemas = [] }) {
+function head({ title, description, canonical, image = '/assets/images/games/minesweeper.svg', robots = 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1', schemas = [], extraStyles = [] }) {
   const canonicalUrl = `${siteUrl}${canonical}`;
   const imageUrl = image.startsWith('http') ? image : `${siteUrl}${image}`;
   const collection = schemas.find(schema => schema['@type'] === 'CollectionPage');
@@ -77,7 +77,7 @@ function head({ title, description, canonical, image = '/assets/images/games/min
   <meta name="robots" content="${robots}">
   <link rel="canonical" href="${canonicalUrl}">
   <link rel="icon" href="/assets/images/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/css/site.css">
+  <link rel="stylesheet" href="/assets/css/site.css">${extraStyles.length ? '\n  ' + extraStyles.map(file => `<link rel="stylesheet" href="${escapeHtml(file)}">`).join('\n  ') : ''}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Gameul">
   <meta property="og:title" content="${escapeHtml(title)}">
@@ -115,6 +115,7 @@ ${homeSearch}    <nav class="primary-nav${current === 'home' ? ' portal-primary-
       ${navItem('puzzle', '/categories/puzzle-games/', 'Puzzle')}
       ${navItem('word', '/categories/word-games/', 'Word')}
       ${navItem('parkour', '/categories/parkour-games/', 'Parkour')}
+      ${navItem('maze', '/categories/maze-games/', 'Maze Game')}
       ${navItem('games', '/games.html', 'All Games')}
       ${navItem('about', '/about-us.html', 'About')}
     </nav>
@@ -130,7 +131,7 @@ function footer() {
   <div class="container">
     <div class="footer-grid">
       <div><h2>Gameul</h2><p>Play a Little, Every Day. Free browser games with no downloads and no sign-up required.</p></div>
-      <div><h3>Play</h3><ul class="footer-links"><li><a href="/games.html">All Games</a></li><li><a href="/categories/popular-games/">Popular Games</a></li><li><a href="/categories/puzzle-games/">Puzzle Games</a></li><li><a href="/categories/word-games/">Word Games</a></li><li><a href="/categories/parkour-games/">Parkour Games</a></li></ul></div>
+      <div><h3>Play</h3><ul class="footer-links"><li><a href="/games.html">All Games</a></li><li><a href="/categories/popular-games/">Popular Games</a></li><li><a href="/categories/puzzle-games/">Puzzle Games</a></li><li><a href="/categories/word-games/">Word Games</a></li><li><a href="/categories/parkour-games/">Parkour Games</a></li><li><a href="/categories/maze-games/">Maze Game</a></li></ul></div>
       <div><h3>Gameul</h3><ul class="footer-links"><li><a href="/about-us.html">About Us</a></li><li><a href="/contact.html">Contact</a></li></ul></div>
       <div><h3>Legal</h3><ul class="footer-links"><li><a href="/privacy-policy.html">Privacy Policy</a></li><li><a href="/terms-of-use.html">Terms of Use</a></li></ul></div>
     </div>
@@ -202,11 +203,12 @@ const featured = games.filter(game => game.featured);
 const puzzleGames = games.filter(game => game.category === 'Puzzle');
 const wordGames = games.filter(game => game.category === 'Word');
 const parkourGames = games.filter(game => game.category === 'Parkour');
+const mazeGames = games.filter(game => game.category === 'Maze');
 const gameBySlug = slug => games.find(game => game.slug === slug);
 const puzzleShowcase = ['minesweeper', 'sudoku', 'sliding-puzzle', 'memory-match'].map(gameBySlug).filter(Boolean);
 const bloxdShowcase = ['bloxd-survival', 'bloxd-one-block', 'bloxd-bedwars', 'bloxd-skyblock'].map(gameBySlug).filter(Boolean);
 const quickShowcase = ['crazy-motorcycle', 'panda-bubble-shooter', 'onet-master', 'ellie-and-friends-pre-fall-outfit'].map(gameBySlug).filter(Boolean);
-const homeGames = [...new Map([...newGames, ...popularGames.slice(0, 10), ...puzzleShowcase, ...parkourGames, ...bloxdShowcase, ...quickShowcase].map(game => [game.slug, game])).values()];
+const homeGames = [...new Map([...newGames, ...mazeGames, ...popularGames.slice(0, 10), ...puzzleShowcase, ...parkourGames, ...bloxdShowcase, ...quickShowcase].map(game => [game.slug, game])).values()];
 const homeListSchema = {
   ...itemListSchema, name: 'Games featured on the Gameul homepage', numberOfItems: homeGames.length,
   itemListElement: homeGames.map((game, index) => ({ '@type': 'ListItem', position: index + 1, name: game.title, url: `${siteUrl}${game.gameUrl}` }))
@@ -227,6 +229,7 @@ write('index.html', documentPage({
 
       ${categoryLinks()}
       ${newGames.length ? `<section class="independent-section" aria-labelledby="independent-title"><header class="section-header"><div><h2 id="independent-title">${escapeHtml(collections.newPicks.title)}</h2><p>Discover new worlds, art experiences and indie browser games.</p></div>${fableGames.length ? `<a class="button secondary" href="${fableUrl(1)}">Explore all ${fableGames.length} community picks →</a>` : ''}</header><div class="home-collection home-collection-independent">${newGames.map((game, index) => portalCard(game, index < 2 ? 'is-eager' : '')).join('')}</div></section>` : ''}
+      <section class="independent-section" aria-labelledby="maze-collection-title"><header class="section-header"><div><h2 id="maze-collection-title">Maze Game · 小满的迷宫之旅</h2><p>Five connected scenes, from a spiral garden to cloud platforms and neighborhood exploration.</p></div><a class="button secondary" href="/categories/maze-games/">Choose a maze →</a></header><div class="home-collection home-collection-independent">${mazeGames.map(game => portalCard(game)).join('')}</div></section>
       <section class="home-collection home-collection-popular" id="popular-online-games" aria-labelledby="popular-collection-title">
         <a class="collection-lead collection-popular" href="/categories/popular-games/">
           <div><span>${popularGames.length} picks · Ready for your next break</span><h2 id="popular-collection-title">Popular Online Games</h2><strong>Explore all ${popularGames.length} games</strong></div>
@@ -296,6 +299,7 @@ write('games.html', documentPage({
 }));
 
 function categoryPage(category) {
+  const mazeStart = category.name === 'Maze' ? '<section class="content-card maze-journey-intro"><h2>开始游戏 · Start the complete journey</h2><p>Begin at Dad’s Maze and follow the gates through five connected stages, or choose any scene below to explore at your own pace.</p><a class="button" href="/games/dad-maze/#play-game">开始游戏 / Start journey →</a><p>爸爸迷宫 → 云藤跳台 → 小区地图 → 楼房探险 → 花园迷宫</p></section>' : '';
   const categoryGames = games.filter(game => game.category === category.name);
   const canonical = categoryUrl(category.name);
   const title = categoryTitle(category.name);
@@ -311,7 +315,7 @@ function categoryPage(category) {
       '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description, url: siteUrl + canonical,
       isPartOf: { '@type': 'WebSite', name: 'Gameul', url: siteUrl + '/' }
     }],
-    body: `<div class="container"><header class="page-hero"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / ${escapeHtml(title)}</nav><p class="eyebrow">Game category</p><h1>${category.name === "3D Experiences" ? escapeHtml(title) : "Free Online " + escapeHtml(title)}</h1><p>${escapeHtml(category.intro)} Choose a game for its controls and play options. Gameul originals play here; provider links open on the named platform.</p></header><section class="section compact" aria-labelledby="category-games"><div class="section-header"><div><h2 id="category-games">Choose a game</h2><p>${categoryGames.length} ${category.name.toLowerCase()} ${categoryGames.length === 1 ? 'game' : 'games'} to explore.</p></div></div><div class="game-grid">${categoryGames.map(card).join('')}</div></section><section class="section compact"><div class="content-card"><h2>Choosing a ${category.name.toLowerCase()} game</h2><p>${escapeHtml(category.guide)}</p><h3>Where do these games run?</h3><p>Each game page identifies its provider and device support. Some titles run on Gameul, while the named source play button opens its page in a new tab.</p></div></section><section class="section compact"><h2>Explore more game categories</h2>${categoryLinks()}</section></div>`
+    body: `<div class="container"><header class="page-hero"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / ${escapeHtml(title)}</nav><p class="eyebrow">Game category</p><h1>${category.name === "3D Experiences" ? escapeHtml(title) : "Free Online " + escapeHtml(title)}</h1><p>${escapeHtml(category.intro)} ${category.name === 'Maze' ? 'Choose a scene below to play directly in your browser.' : 'Choose a game for its controls and play options. Gameul originals play here; provider links open on the named platform.'}</p></header>${mazeStart}<section class="section compact" aria-labelledby="category-games"><div class="section-header"><div><h2 id="category-games">Choose a game</h2><p>${categoryGames.length} ${category.name.toLowerCase()} ${categoryGames.length === 1 ? 'game' : 'games'} to explore.</p></div></div><div class="game-grid">${categoryGames.map(card).join('')}</div></section><section class="section compact"><div class="content-card"><h2>Choosing a ${category.name.toLowerCase()} game</h2><p>${escapeHtml(category.guide)}</p><h3>Where do these games run?</h3><p>${category.name === 'Maze' ? 'All five scenes play on this website. Use a keyboard, the displayed direction buttons or the scene’s mouse and touch controls.' : 'Each game page identifies its provider and device support. Some titles run on Gameul, while the named source play button opens its page in a new tab.'}</p></div></section><section class="section compact"><h2>Explore more game categories</h2>${categoryLinks()}</section></div>`
   });
 }
 
@@ -366,13 +370,19 @@ function gamePage(game) {
   if (game.listingType === 'catalogue') return catalogueGamePage(game);
   const isExternal = game.gameType === 'external-iframe';
   const isOfficialSiteIframe = game.gameType === 'official-site-iframe';
+  const isProviderIframe = game.gameType === 'provider-iframe';
+  const isLocalIframe = game.gameType === 'local-iframe';
   const isExternalLink = game.gameType === 'external-link';
-  const isThirdParty = isExternal || isOfficialSiteIframe || isExternalLink;
+  const isThirdParty = isExternal || isOfficialSiteIframe || isProviderIframe || isExternalLink;
   const gameCategoryUrl = categoryUrl(game.category);
   const developerName = game.developer || (isThirdParty ? null : 'Gameul');
   const deviceBadge = game.mobileSupported === true ? 'Desktop &amp; mobile' : game.mobileSupported === false ? 'Desktop keyboard' : 'Check device support';
   const deviceDetails = game.deviceSupportText || (game.mobileSupported === true ? 'Desktop, tablet and mobile' : game.mobileSupported === false ? 'Desktop' : 'Check the source website');
-  const gameSurface = isExternal
+  const gameSurface = isLocalIframe
+    ? `<div class="game-stage local-game-stage" data-local-game><iframe src="${escapeHtml(game.embedUrl)}" data-local-player title="Play ${escapeHtml(game.title)}" width="1100" height="${game.embedHeight || 850}" loading="lazy" tabindex="0" allow="fullscreen" allowfullscreen></iframe></div>`
+    : isProviderIframe
+    ? `<div class="game-stage external-game-stage provider-game-stage" data-provider-game><div class="provider-game-launch" data-provider-launch><img src="${game.thumbnail}" alt="${escapeHtml(game.title)} preview" width="960" height="320"><button class="button" type="button" data-load-provider-game>Start game</button></div><iframe data-desktop-src="${escapeHtml(game.embedUrl)}"${game.mobileEmbedUrl ? ` data-mobile-src="${escapeHtml(game.mobileEmbedUrl)}"` : ''} title="Play ${escapeHtml(game.title)}" width="${game.embedWidth || 1056}" height="${game.embedHeight || 720}" allow="autoplay; fullscreen; gamepad" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" hidden></iframe></div>`
+    : isExternal
     ? `<div class="game-stage external-game-stage" data-external-game="${escapeHtml(game.slug)}"><iframe src="${escapeHtml(game.embedUrl)}" data-gd-embed data-gd-game-id="${escapeHtml(game.embedId)}" title="Play ${escapeHtml(game.title)}" width="${game.embedWidth || 800}" height="${game.embedHeight || 600}" scrolling="no" frameborder="0" allow="autoplay; fullscreen; gamepad" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`
     : isOfficialSiteIframe
       ? `<div class="game-stage external-game-stage bloxd-game-stage" data-external-game="${escapeHtml(game.slug)}"><iframe src="${escapeHtml(game.embedUrl)}" title="Play ${escapeHtml(game.title)} on the official Bloxd.io service" width="${game.embedWidth || 1440}" height="${game.embedHeight || 810}" scrolling="no" frameborder="0" allow="autoplay; fullscreen; gamepad" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>`
@@ -382,7 +392,11 @@ function gamePage(game) {
   const providerDetails = isThirdParty
     ? `${developerName ? `<p><strong>Developer:</strong> ${escapeHtml(developerName)}</p>` : ''}<p><strong>Source:</strong> <a href="${escapeHtml(game.sourcePage)}" rel="noopener noreferrer">${escapeHtml(game.sourceProvider)}</a></p>${game.sourceCheckedOn ? `<p><strong>Provider listing checked:</strong> <time datetime="${game.sourceCheckedOn}">${game.sourceCheckedOn}</time></p>` : ''}`
     : `<p><strong>Developer:</strong> Gameul</p>`;
-  const thirdPartyNotice = isOfficialSiteIframe
+  const thirdPartyNotice = isLocalIframe
+    ? `<p class="notice">This game plays here with its original Chinese interface. <a href="${escapeHtml(game.embedUrl)}" target="_blank" rel="noopener">Open the game in a full page ↗</a> · <a href="/categories/maze-games/">Choose another maze</a></p>`
+    : isProviderIframe
+    ? `<p class="third-party-game-note"><span data-provider-status role="status">Press Start game to load the player from ${escapeHtml(game.sourceProvider)}.</span> <a href="${escapeHtml(game.sourcePage)}" target="_blank" rel="noopener noreferrer external">Open the original site ↗</a></p>`
+    : isOfficialSiteIframe
     ? `<p class="third-party-game-note">This multiplayer game is loaded from the official Bloxd.io website. Bloxd.io provides the game, accounts, privacy choices and online services. <a href="${escapeHtml(game.sourcePage)}" target="_blank" rel="noopener noreferrer external">Open the official mode page</a>.</p>`
     : '';
   const genericTags = new Set(['popular', 'online', '热门']);
@@ -397,9 +411,9 @@ function gamePage(game) {
     '@context': 'https://schema.org', '@type': 'VideoGame', name: game.title, description: game.description,
     '@id': `${siteUrl}${canonical}#game`, mainEntityOfPage: { '@id': `${siteUrl}${canonical}#webpage` },
     url: `${siteUrl}${canonical}`, image: `${siteUrl}${game.thumbnail}`, genre: [game.category],
-    gamePlatform: 'Web Browser', playMode: game.playMode || (isExternalLink ? 'MultiPlayer' : 'SinglePlayer'), applicationCategory: 'Game', inLanguage: 'en',
+    gamePlatform: 'Web Browser', playMode: game.playMode || (isExternalLink ? 'MultiPlayer' : 'SinglePlayer'), applicationCategory: 'Game', inLanguage: game.inLanguage || 'en',
     ...(developerName ? { author: { '@type': game.developerType || 'Organization', name: developerName, url: game.developerUrl || (isThirdParty ? game.sourcePage : `${siteUrl}/`) } } : {}),
-    ...(isExternalLink ? { sameAs: game.externalUrl } : {}),
+    ...(isExternalLink || isProviderIframe ? { sameAs: game.externalUrl } : {}),
     ...(isOfficialSiteIframe ? { sameAs: game.sourcePage } : {})
   };
   const breadcrumbSchema = {
@@ -415,20 +429,20 @@ function gamePage(game) {
       '@type': 'Question', name: faq.question, acceptedAnswer: { '@type': 'Answer', text: faq.answer }
     }))
   };
-  return `<!doctype html><html lang="en"><head>${head({ title: game.seoTitle, description: game.seoDescription, canonical, image: game.thumbnail, schemas: [videoGameSchema, breadcrumbSchema, faqSchema] })}</head><body>
-${header('')}
+  return `<!doctype html><html lang="en"><head>${head({ title: game.seoTitle, description: game.seoDescription, canonical, image: game.thumbnail, schemas: [videoGameSchema, breadcrumbSchema, faqSchema], extraStyles: isLocalIframe ? ['/assets/css/local-game.css'] : isProviderIframe ? ['/assets/css/provider-game.css'] : [] })}</head><body>
+${header(game.category === 'Maze' ? 'maze' : '')}
 <main id="main-content" class="game-page"><div class="container">
   <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="${gameCategoryUrl}">${escapeHtml(game.category)} Games</a> / ${escapeHtml(game.title)}</nav>
   <header class="game-heading"><p class="eyebrow">${escapeHtml(game.category)} game</p><h1>${escapeHtml(game.title)}</h1><p>${escapeHtml(game.description)}</p><div class="game-badges"><span class="game-badge">Free to play</span><span class="game-badge">No download</span><span class="game-badge">${deviceBadge}</span></div></header>
   <nav class="category-links game-section-links" aria-label="Game guide sections"><a class="chip" href="#play-game">Play options</a><a class="chip" href="#how-to-play">How to play</a><a class="chip" href="#game-controls">Controls</a><a class="chip" href="#game-tips">Tips</a></nav>
   <section class="game-shell" id="play-game" data-game-shell aria-label="Play ${escapeHtml(game.title)}">
-    <div class="game-toolbar"><span>${isExternalLink ? `${escapeHtml(game.sourceProvider)} game · opens on the official website` : `${isExternal || isOfficialSiteIframe ? `${escapeHtml(game.sourceProvider)} game` : 'Gameul original'} · runs in your browser`}</span>${isExternalLink ? '' : '<div class="game-toolbar-actions"><button type="button" data-fullscreen>Full screen</button></div>'}</div>
+    <div class="game-toolbar"><span>${isLocalIframe ? 'Maze Game · plays directly on this page' : isExternalLink ? `${escapeHtml(game.sourceProvider)} game · opens on the official website` : `${isThirdParty ? `${escapeHtml(game.sourceProvider)} game` : 'Gameul original'} · runs in your browser`}</span>${isExternalLink ? '' : `<div class="game-toolbar-actions">${isLocalIframe ? '<button type="button" data-focus-local-game>Use keyboard</button>' : ''}<button type="button" data-fullscreen>Full screen</button></div>`}</div>
     ${gameSurface}
   </section>
 ${thirdPartyNotice}
   <section class="section"><div class="prose-layout"><article class="content-card"><section><h2>About This Game</h2><p>${escapeHtml(game.about)}</p></section><section id="how-to-play"><h2>How to Play</h2><ol>${game.howToPlay.map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ol></section><section id="game-controls"><h2>Controls</h2><ul>${game.controls.map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ul></section><section id="game-tips"><h2>Tips and Strategies</h2><ul>${game.tips.map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ul></section><section><h2>Frequently Asked Questions</h2>${game.faqs.map(faq => `<h3>${escapeHtml(faq.question)}</h3><p>${escapeHtml(faq.answer)}</p>`).join('')}</section></article><aside class="content-card"><h2>Game details</h2><p><strong>Category:</strong> <a href="${gameCategoryUrl}">${escapeHtml(game.category)} Games</a></p><p><strong>Device support:</strong> ${escapeHtml(deviceDetails)}</p><p><strong>Sign-up:</strong> ${escapeHtml(game.signUp || "Not required")}</p>${providerDetails}<a class="button secondary" href="${gameCategoryUrl}">Browse ${escapeHtml(game.category)} games</a></aside></div></section>
   <section class="section" aria-labelledby="related-title"><div class="section-header"><div><p class="eyebrow">Keep playing</p><h2 id="related-title">More Games Like This</h2></div></div><div class="game-grid">${related.map(card).join('')}</div></section>
-</div></main>${footer()}${isThirdParty ? '' : '<script defer src="/assets/js/game-runtime.js"></script>'}</body></html>`;
+</div></main>${footer()}${isLocalIframe ? '<script defer src="/assets/js/local-game.js"></script>' : isProviderIframe ? '<script defer src="/assets/js/provider-game.js"></script>' : ''}${isThirdParty || isLocalIframe ? '' : '<script defer src="/assets/js/game-runtime.js"></script>'}</body></html>`;
 }
 
 games.forEach(game => write(`games/${game.slug}/index.html`, gamePage(game)));

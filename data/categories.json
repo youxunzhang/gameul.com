@@ -97,5 +97,13 @@
     "intro": "Explore browser strategy projects, tower defense games and tactical experiments.",
     "guide": "Compare projects such as Cinderwatch, The Last Lantern and Age of Epochs. Check whether the original page provides a playable build, an automatic demonstration or project information, then read its controls before choosing a mode.",
     "seoDescription": "Browse browser strategy and tower defense projects, including Cinderwatch and The Last Lantern. Find original sources, controls and access information."
+  },
+  {
+    "name": "Maze",
+    "slug": "maze-games",
+    "title": "Maze Games",
+    "intro": "Choose a starting scene in Xiaoman’s connected maze journey: Dad’s Maze, Cloud Vine Platforms, Neighborhood Map, Building Exploration and Garden Maze. The games play directly on Gameul with a Chinese interface.",
+    "guide": "Start the complete journey at Dad’s Maze, or open any of the five scenes separately. Follow spiral paths, jump between cloud platforms, explore Building 10 and reach the garden flag. Gates connect the main scenes; the garden’s purple portal also leads to a valley, coin challenge and moonlit courtyard.",
+    "seoDescription": "Play Xiaoman’s five connected maze scenes online: Dad’s Maze, cloud platforms, a neighborhood map, building exploration and Garden Maze. No download required."
   }
 ]

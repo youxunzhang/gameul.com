@@ -14499,4 +14499,374 @@
     "tips": [],
     "faqs": []
   }
+,
+  {
+    "id": "provider-super-mario-bros",
+    "slug": "super-mario-bros",
+    "title": "Super Mario Bros",
+    "category": "Arcade",
+    "tags": [
+      "Mario",
+      "Super Mario",
+      "platformer",
+      "classic",
+      "jumping",
+      "超级玛丽",
+      "超级马里奥",
+      "红白机"
+    ],
+    "description": "Play a browser version of Super Mario Bros. Jump across platforms, collect coins and reach the flag, with keyboard controls and a separate touch version.",
+    "thumbnail": "/assets/images/games/super-mario-bros.jpg",
+    "thumbnailSource": "https://supermario-game.com/supermario-main.jpg",
+    "gameType": "provider-iframe",
+    "gameUrl": "/games/super-mario-bros/",
+    "embedUrl": "https://supermario-game.com/mario-game/mario.html",
+    "mobileEmbedUrl": "https://supermario-game.com/mario-game/mobilemario.html",
+    "embedWidth": 1056,
+    "embedHeight": 720,
+    "externalUrl": "https://supermario-game.com/",
+    "sourcePage": "https://supermario-game.com/",
+    "sourceProvider": "supermario-game.com",
+    "sourceCheckedOn": "2026-12-20",
+    "developer": null,
+    "licenseStatus": "external-provider-embed",
+    "mobileSupported": true,
+    "deviceSupportText": "Desktop keyboard or the source’s mobile touch version; landscape orientation is recommended on phones",
+    "playMode": "SinglePlayer",
+    "signUp": "Not required to start this browser version",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Super Mario Bros – Play Online & Controls | Gameul",
+    "seoDescription": "Play Super Mario Bros in your browser on Gameul. Learn movement, higher jumps, sprinting and pause controls, with a touch version for phones.",
+    "about": "This Super Mario Bros browser version is supplied by supermario-game.com. Move through side-scrolling levels, collect coins, avoid hazards and reach each level’s flag. The player on this page loads the game area directly from that third-party website. Mario and Super Mario Bros are Nintendo properties; this page identifies the browser provider separately.",
+    "controls": [
+      "Use WASD or the arrow keys to move and jump",
+      "Hold the jump key longer for a higher jump",
+      "Shift or Ctrl sprints and fires when the relevant power-up is available",
+      "P pauses; M toggles sound",
+      "On phones, use the displayed touch buttons and turn the phone sideways for more room"
+    ],
+    "howToPlay": [
+      "Press Start game to load the desktop or mobile player.",
+      "Click or tap inside the game, then move and jump using its controls.",
+      "Collect coins, avoid enemies and gaps, and reach the flag at the end of the level."
+    ],
+    "tips": [
+      "Release and hold jump at different times to learn the jump height.",
+      "Use controlled movement near gaps before attempting faster jumps."
+    ],
+    "faqs": [
+      {
+        "question": "Can I play Super Mario Bros directly on Gameul?",
+        "answer": "Press Start game to load the third-party player inside this page. If it cannot load, use the original-site link below the player."
+      },
+      {
+        "question": "Why do the keyboard controls not respond?",
+        "answer": "Click inside the game so it receives keyboard input. Press P if the game is paused, then try the movement keys again."
+      },
+      {
+        "question": "Can I play on a phone?",
+        "answer": "The page selects the source’s mobile player on smaller or touch screens. Use the displayed buttons; landscape orientation gives the game more space."
+      },
+      {
+        "question": "Where can I find the provider’s level selector?",
+        "answer": "The original website offers its own level-selection and other tools. Open supermario-game.com using the source link to access those tools."
+      }
+    ]
+  },
+  {
+    "id": "xiaoman-dad-maze",
+    "slug": "dad-maze",
+    "title": "爸爸迷宫",
+    "description": "Follow the winding spiral path to find Dad. Move with arrow keys or hold and drag along the pale garden path.",
+    "category": "Maze",
+    "tags": [
+      "maze",
+      "Xiaoman",
+      "Dad's Maze",
+      "爸爸迷宫",
+      "迷宫",
+      "小满",
+      "dad"
+    ],
+    "thumbnail": "/assets/images/games/dad-maze.jpg",
+    "gameType": "local-iframe",
+    "gameUrl": "/games/dad-maze/",
+    "embedUrl": "/assets/games/xiaoman-maze/index.html#dad",
+    "embedHeight": 850,
+    "controls": [
+      "Use arrow keys, the on-screen direction pad, or hold and drag along the path.",
+      "Choose 回到起点 to restart the current scene."
+    ],
+    "mobileSupported": true,
+    "deviceSupportText": "Keyboard, mouse or on-screen direction buttons. The original game interface is in Chinese.",
+    "sourceProvider": "Gameul",
+    "licenseStatus": "user-provided-local",
+    "inLanguage": "zh-CN",
+    "featured": true,
+    "status": "published",
+    "playMode": "SinglePlayer",
+    "seoTitle": "Dad's Maze (爸爸迷宫) – Play Online | Gameul",
+    "seoDescription": "Follow the winding spiral path to find Dad. Move with arrow keys or hold and drag along the pale garden path.",
+    "about": "Dad's Maze (爸爸迷宫) is one scene in Xiaoman’s connected maze journey. Follow the winding spiral path to find Dad. Move with arrow keys or hold and drag along the pale garden path. The complete game is hosted on Gameul and retains its Chinese interface, local avatar selection and gates between scenes.",
+    "howToPlay": [
+      "Click inside the game to give it keyboard focus, or use its on-screen controls.",
+      "Start at the wooden gate in the lower left and follow the pale path toward Dad.",
+      "Use the scene’s gates to continue the journey, or return to the Maze Game menu to choose another starting scene."
+    ],
+    "tips": [
+      "Take small turns around the spiral instead of dragging straight across the hedges.",
+      "The reset button returns the current scene to its starting point."
+    ],
+    "faqs": [
+      {
+        "question": "Can I play Dad's Maze on a phone?",
+        "answer": "Yes. Use the on-screen direction buttons or the scene’s tap controls. The game interface is in Chinese."
+      },
+      {
+        "question": "How do I start the full maze journey?",
+        "answer": "Choose 开始游戏 / Start journey on the Maze Game page. It begins at 爸爸迷宫, then connects Cloud Vine Platforms, Neighborhood Map, Building Exploration and Garden Maze in order."
+      },
+      {
+        "question": "Does choosing an avatar upload my photo?",
+        "answer": "The game reads the selected image in your browser and uses it as the character avatar. Its image-selection code does not upload the file."
+      }
+    ]
+  },
+  {
+    "id": "xiaoman-cloud-vine-platforms",
+    "slug": "cloud-vine-platforms",
+    "title": "云藤跳台",
+    "description": "Jump between glowing landing points in a tall cloud garden. Plan the next step and climb from the lower entrance to the upper exit.",
+    "category": "Maze",
+    "tags": [
+      "maze",
+      "Xiaoman",
+      "Cloud Vine Platforms",
+      "云藤跳台",
+      "迷宫",
+      "小满",
+      "cloud"
+    ],
+    "thumbnail": "/assets/images/games/cloud-vine-platforms.jpg",
+    "gameType": "local-iframe",
+    "gameUrl": "/games/cloud-vine-platforms/",
+    "embedUrl": "/assets/games/xiaoman-maze/index.html#cloud",
+    "embedHeight": 850,
+    "controls": [
+      "Click or tap a glowing landing point, or use the direction controls.",
+      "Choose 回到起点 to restart the current scene."
+    ],
+    "mobileSupported": true,
+    "deviceSupportText": "Keyboard, mouse or on-screen direction buttons. The original game interface is in Chinese.",
+    "sourceProvider": "Gameul",
+    "licenseStatus": "user-provided-local",
+    "inLanguage": "zh-CN",
+    "featured": true,
+    "status": "published",
+    "playMode": "SinglePlayer",
+    "seoTitle": "Cloud Vine Platforms (云藤跳台) – Play Online | Gameul",
+    "seoDescription": "Jump between glowing landing points in a tall cloud garden. Plan the next step and climb from the lower entrance to the upper exit.",
+    "about": "Cloud Vine Platforms (云藤跳台) is one scene in Xiaoman’s connected maze journey. Jump between glowing landing points in a tall cloud garden. Plan the next step and climb from the lower entrance to the upper exit. The complete game is hosted on Gameul and retains its Chinese interface, local avatar selection and gates between scenes.",
+    "howToPlay": [
+      "Click inside the game to give it keyboard focus, or use its on-screen controls.",
+      "Find a reachable glowing platform and work upward toward the exit.",
+      "Use the scene’s gates to continue the journey, or return to the Maze Game menu to choose another starting scene."
+    ],
+    "tips": [
+      "Look for the next reachable landing before choosing your jump.",
+      "The reset button returns the current scene to its starting point."
+    ],
+    "faqs": [
+      {
+        "question": "Can I play Cloud Vine Platforms on a phone?",
+        "answer": "Yes. Use the on-screen direction buttons or the scene’s tap controls. The game interface is in Chinese."
+      },
+      {
+        "question": "How do I start the full maze journey?",
+        "answer": "Choose 开始游戏 / Start journey on the Maze Game page. It begins at 爸爸迷宫, then connects Cloud Vine Platforms, Neighborhood Map, Building Exploration and Garden Maze in order."
+      },
+      {
+        "question": "Does choosing an avatar upload my photo?",
+        "answer": "The game reads the selected image in your browser and uses it as the character avatar. Its image-selection code does not upload the file."
+      }
+    ]
+  },
+  {
+    "id": "xiaoman-neighborhood-map",
+    "slug": "neighborhood-map",
+    "title": "小区地图",
+    "description": "Explore Xiaoman’s neighborhood, follow the central path south and find the exit near Building 10. Click a destination to walk there.",
+    "category": "Maze",
+    "tags": [
+      "maze",
+      "Xiaoman",
+      "Neighborhood Map",
+      "小区地图",
+      "迷宫",
+      "小满",
+      "district"
+    ],
+    "thumbnail": "/assets/images/games/neighborhood-map.jpg",
+    "gameType": "local-iframe",
+    "gameUrl": "/games/neighborhood-map/",
+    "embedUrl": "/assets/games/xiaoman-maze/index.html#district",
+    "embedHeight": 850,
+    "controls": [
+      "Use arrow keys or the direction pad; click or tap the map to walk toward a destination.",
+      "Choose 回到起点 to restart the current scene."
+    ],
+    "mobileSupported": true,
+    "deviceSupportText": "Keyboard, mouse or on-screen direction buttons. The original game interface is in Chinese.",
+    "sourceProvider": "Gameul",
+    "licenseStatus": "user-provided-local",
+    "inLanguage": "zh-CN",
+    "featured": true,
+    "status": "published",
+    "playMode": "SinglePlayer",
+    "seoTitle": "Neighborhood Map (小区地图) – Play Online | Gameul",
+    "seoDescription": "Explore Xiaoman’s neighborhood, follow the central path south and find the exit near Building 10. Click a destination to walk there.",
+    "about": "Neighborhood Map (小区地图) is one scene in Xiaoman’s connected maze journey. Explore Xiaoman’s neighborhood, follow the central path south and find the exit near Building 10. Click a destination to walk there. The complete game is hosted on Gameul and retains its Chinese interface, local avatar selection and gates between scenes.",
+    "howToPlay": [
+      "Click inside the game to give it keyboard focus, or use its on-screen controls.",
+      "Follow the central path from the northern entrance toward Building 10 and the southern exit.",
+      "Use the scene’s gates to continue the journey, or return to the Maze Game menu to choose another starting scene."
+    ],
+    "tips": [
+      "Check building numbers as you travel; Building 10 also offers a way to explore indoors.",
+      "The reset button returns the current scene to its starting point."
+    ],
+    "faqs": [
+      {
+        "question": "Can I play Neighborhood Map on a phone?",
+        "answer": "Yes. Use the on-screen direction buttons or the scene’s tap controls. The game interface is in Chinese."
+      },
+      {
+        "question": "How do I start the full maze journey?",
+        "answer": "Choose 开始游戏 / Start journey on the Maze Game page. It begins at 爸爸迷宫, then connects Cloud Vine Platforms, Neighborhood Map, Building Exploration and Garden Maze in order."
+      },
+      {
+        "question": "Does choosing an avatar upload my photo?",
+        "answer": "The game reads the selected image in your browser and uses it as the character avatar. Its image-selection code does not upload the file."
+      }
+    ]
+  },
+  {
+    "id": "xiaoman-building-exploration",
+    "slug": "building-exploration",
+    "title": "楼房探险",
+    "description": "Explore a cutaway apartment building. Walk through rooms, use the central staircase to change floors and find the onward gate.",
+    "category": "Maze",
+    "tags": [
+      "maze",
+      "Xiaoman",
+      "Building Exploration",
+      "楼房探险",
+      "迷宫",
+      "小满",
+      "house"
+    ],
+    "thumbnail": "/assets/images/games/building-exploration.jpg",
+    "gameType": "local-iframe",
+    "gameUrl": "/games/building-exploration/",
+    "embedUrl": "/assets/games/xiaoman-maze/index.html#house",
+    "embedHeight": 850,
+    "controls": [
+      "Use Left and Right to walk; use Up and Down at the central staircase. The direction pad also works.",
+      "Choose 回到起点 to restart the current scene."
+    ],
+    "mobileSupported": true,
+    "deviceSupportText": "Keyboard, mouse or on-screen direction buttons. The original game interface is in Chinese.",
+    "sourceProvider": "Gameul",
+    "licenseStatus": "user-provided-local",
+    "inLanguage": "zh-CN",
+    "featured": true,
+    "status": "published",
+    "playMode": "SinglePlayer",
+    "seoTitle": "Building Exploration (楼房探险) – Play Online | Gameul",
+    "seoDescription": "Explore a cutaway apartment building. Walk through rooms, use the central staircase to change floors and find the onward gate.",
+    "about": "Building Exploration (楼房探险) is one scene in Xiaoman’s connected maze journey. Explore a cutaway apartment building. Walk through rooms, use the central staircase to change floors and find the onward gate. The complete game is hosted on Gameul and retains its Chinese interface, local avatar selection and gates between scenes.",
+    "howToPlay": [
+      "Click inside the game to give it keyboard focus, or use its on-screen controls.",
+      "Explore each floor and return to the central staircase whenever you need to move up or down.",
+      "Use the scene’s gates to continue the journey, or return to the Maze Game menu to choose another starting scene."
+    ],
+    "tips": [
+      "Move to the staircase before pressing Up or Down to change floors.",
+      "The reset button returns the current scene to its starting point."
+    ],
+    "faqs": [
+      {
+        "question": "Can I play Building Exploration on a phone?",
+        "answer": "Yes. Use the on-screen direction buttons or the scene’s tap controls. The game interface is in Chinese."
+      },
+      {
+        "question": "How do I start the full maze journey?",
+        "answer": "Choose 开始游戏 / Start journey on the Maze Game page. It begins at 爸爸迷宫, then connects Cloud Vine Platforms, Neighborhood Map, Building Exploration and Garden Maze in order."
+      },
+      {
+        "question": "Does choosing an avatar upload my photo?",
+        "answer": "The game reads the selected image in your browser and uses it as the character avatar. Its image-selection code does not upload the file."
+      }
+    ]
+  },
+  {
+    "id": "xiaoman-garden-maze",
+    "slug": "garden-maze",
+    "title": "花园迷宫",
+    "description": "Guide Xiaoman through the garden maze to the red flag. Discover the purple portal and the connected valley, coin maze and moonlit courtyard.",
+    "category": "Maze",
+    "tags": [
+      "maze",
+      "Xiaoman",
+      "Garden Maze",
+      "花园迷宫",
+      "迷宫",
+      "小满",
+      "garden"
+    ],
+    "thumbnail": "/assets/images/games/garden-maze.jpg",
+    "gameType": "local-iframe",
+    "gameUrl": "/games/garden-maze/",
+    "embedUrl": "/assets/games/xiaoman-maze/index.html#garden",
+    "embedHeight": 850,
+    "controls": [
+      "Use arrow keys or the on-screen direction buttons to move through the maze.",
+      "Choose 回到起点 to restart the current scene."
+    ],
+    "mobileSupported": true,
+    "deviceSupportText": "Keyboard, mouse or on-screen direction buttons. The original game interface is in Chinese.",
+    "sourceProvider": "Gameul",
+    "licenseStatus": "user-provided-local",
+    "inLanguage": "zh-CN",
+    "featured": true,
+    "status": "published",
+    "playMode": "SinglePlayer",
+    "seoTitle": "Garden Maze (花园迷宫) – Play Online | Gameul",
+    "seoDescription": "Guide Xiaoman through the garden maze to the red flag. Discover the purple portal and the connected valley, coin maze and moonlit courtyard.",
+    "about": "Garden Maze (花园迷宫) is one scene in Xiaoman’s connected maze journey. Guide Xiaoman through the garden maze to the red flag. Discover the purple portal and the connected valley, coin maze and moonlit courtyard. The complete game is hosted on Gameul and retains its Chinese interface, local avatar selection and gates between scenes.",
+    "howToPlay": [
+      "Click inside the game to give it keyboard focus, or use its on-screen controls.",
+      "Navigate the garden paths toward the red flag, or enter the purple portal to explore the connected valley.",
+      "Use the scene’s gates to continue the journey, or return to the Maze Game menu to choose another starting scene."
+    ],
+    "tips": [
+      "Remember the location of the purple portal so you can return to the garden after exploring.",
+      "The reset button returns the current scene to its starting point."
+    ],
+    "faqs": [
+      {
+        "question": "Can I play Garden Maze on a phone?",
+        "answer": "Yes. Use the on-screen direction buttons or the scene’s tap controls. The game interface is in Chinese."
+      },
+      {
+        "question": "How do I start the full maze journey?",
+        "answer": "Choose 开始游戏 / Start journey on the Maze Game page. It begins at 爸爸迷宫, then connects Cloud Vine Platforms, Neighborhood Map, Building Exploration and Garden Maze in order."
+      },
+      {
+        "question": "Does choosing an avatar upload my photo?",
+        "answer": "The game reads the selected image in your browser and uses it as the character avatar. Its image-selection code does not upload the file."
+      }
+    ]
+  }
 ]

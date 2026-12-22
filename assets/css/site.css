@@ -1024,6 +1024,24 @@ a {
   .footer-grid { grid-template-columns: repeat(2, 1fr); }
 }
 
+@media (min-width: 761px) and (max-width: 980px) {
+  .site-header:not(.portal-header) .primary-nav {
+    position: fixed;
+    inset: 69px 0 auto;
+    padding: 1rem;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    background: #fff;
+    border-bottom: 1px solid var(--line);
+    box-shadow: var(--shadow-md);
+  }
+  .site-header:not(.portal-header) .primary-nav.open { display: flex; }
+  .site-header:not(.portal-header) .primary-nav a { padding: 0.9rem 1rem; }
+  .site-header:not(.portal-header) .nav-search-link { margin-left: auto; }
+  .site-header:not(.portal-header) .menu-button { display: inline-grid; }
+}
+
 @media (max-width: 760px) {
   .nav-shell { gap: 0.65rem; }
   .primary-nav {
@@ -1598,9 +1616,16 @@ a {
 }
 
 .home-page .portal-search {
+  min-width: 0;
+  flex: 1 1 0;
+  max-width: 680px;
   color: #6b7480;
   background: #f1f3f5;
   border-color: #eceff2;
+}
+
+@media (min-width: 821px) and (max-width: 980px) {
+  .home-page .portal-search button { display: none; }
 }
 
 .home-page .portal-search:focus-within {

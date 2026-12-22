@@ -1,0 +1,13 @@
+.provider-game-stage { min-height: 300px; }
+.provider-game-stage iframe { width: 100%; max-width: 100%; aspect-ratio: 848 / 509; background: #4168ad; }
+.provider-game-stage iframe[data-touch-player] { height: 528px; aspect-ratio: auto; }
+.provider-game-launch { position: relative; display: grid; place-items: center; width: 100%; min-height: 360px; padding: 2rem; isolation: isolate; }
+.provider-game-launch img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
+.provider-game-launch::after { content: ''; position: absolute; inset: 0; background: #07132b88; z-index: -1; }
+.provider-game-launch .button { font-size: 1.1rem; min-height: 54px; }
+.provider-game-launch[hidden], .provider-game-stage iframe[hidden] { display: none; }
+.game-shell:fullscreen .provider-game-stage { height: calc(100vh - 74px); }
+.game-shell:fullscreen .provider-game-stage iframe { width: 100%; height: 100%; aspect-ratio: auto; }
+@media (max-width: 760px) {
+  .provider-game-launch { min-height: 240px; }
+}

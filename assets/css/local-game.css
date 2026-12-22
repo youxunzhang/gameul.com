@@ -1,0 +1,20 @@
+.game-stage.local-game-stage {
+  display: block;
+  padding: 0;
+  min-height: 0;
+  overflow: hidden;
+  background: #f6f3e5;
+}
+.local-game-stage iframe {
+  display: block;
+  width: 100%;
+  height: 850px;
+  border: 0;
+  background: #f6f3e5;
+}
+.local-game-stage iframe:focus-visible { outline: 3px solid #99dfcf; outline-offset: -3px; }
+.game-shell:fullscreen .local-game-stage { height: calc(100dvh - 90px); overflow: auto; }
+.game-shell:fullscreen .local-game-stage iframe { height: 100% !important; }
+@media (max-width: 760px) {
+  .game-shell:has(.local-game-stage) .game-toolbar { flex-wrap: wrap; }
+}

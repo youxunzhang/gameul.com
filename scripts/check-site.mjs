@@ -32,6 +32,22 @@ for (const game of games) {
     if (!/^https?:\/\//.test(String(game.externalUrl || ''))) failures.push(`${game.slug}: externalUrl must use HTTP or HTTPS`);
     if (String(game.externalUrl).startsWith('http:') && game.indexable !== false) failures.push(`${game.slug}: an HTTP-only source must be reviewed before indexing`);
   }
+  if (game.gameType === 'provider-iframe') {
+    for (const field of ['embedUrl', 'mobileEmbedUrl']) {
+      if (field === 'mobileEmbedUrl' && !game[field]) continue;
+      try {
+        const url = new URL(game[field]);
+        if (url.protocol !== 'https:' || url.origin !== new URL(game.sourcePage).origin) failures.push(`${game.slug}: ${field} must use the source website's HTTPS origin`);
+      } catch { failures.push(`${game.slug}: invalid provider ${field}`); }
+    }
+    const file = path.join(root, game.gameUrl.slice(1), 'index.html');
+    if (fs.existsSync(file)) {
+      const html = fs.readFileSync(file, 'utf8');
+      if (!html.includes('data-provider-game') || !html.includes('data-load-provider-game') || !html.includes('/assets/js/provider-game.js')) failures.push(`${game.slug}: missing provider player launcher`);
+      if (html.includes('data-gd-embed') || html.includes('data-game-runtime=')) failures.push(`${game.slug}: provider player must not use another game runtime`);
+      if (html.includes('Gameul original')) failures.push(`${game.slug}: provider player must identify the external provider`);
+    }
+  }
   if (game.gameType === 'official-site-iframe') {
     for (const field of ['embedUrl', 'embedWidth', 'embedHeight', 'developer', 'sourcePage']) {
       if (game[field] === undefined || game[field] === '') failures.push(`${game.slug}: missing official iframe field ${field}`);
@@ -41,6 +57,15 @@ for (const game of games) {
       try { parsed = new URL(String(game[field] || '')); } catch { failures.push(`${game.slug}: ${field} must be a valid URL`); }
       if (parsed && (parsed.protocol !== 'https:' || !/(^|\.)bloxd\.io$/i.test(parsed.hostname))) failures.push(`${game.slug}: ${field} must use an official Bloxd.io HTTPS URL`);
     }
+  }
+  if (game.gameType === 'local-iframe') {
+    const allowedScenes = new Set(['dad', 'cloud', 'district', 'house', 'garden']);
+    const url = new URL(game.embedUrl, 'https://gameul.com');
+    const file = path.join(root, url.pathname.slice(1));
+    if (url.origin !== 'https://gameul.com' || url.pathname !== '/assets/games/xiaoman-maze/index.html' || !allowedScenes.has(url.hash.slice(1))) failures.push(`${game.slug}: invalid local maze scene`);
+    if (!fs.existsSync(file)) failures.push(`${game.slug}: missing local maze source`);
+    const page = fs.readFileSync(path.join(root, game.gameUrl.slice(1), 'index.html'), 'utf8');
+    if (!page.includes('data-local-player') || !page.includes('/assets/js/local-game.js') || page.includes('/assets/js/game-runtime.js')) failures.push(`${game.slug}: local maze must use its supplied game engine`);
   }
   const page = path.join(root, game.gameUrl.replace(/^\//, ''), 'index.html');
   if (!fs.existsSync(page)) failures.push(`${game.slug}: missing generated game page`);
@@ -181,10 +206,24 @@ for (const game of games.filter(game => game.status === 'published' && !game.mob
   if (/Mobile friendly|Desktop &amp; mobile|Desktop, tablet and mobile/.test(html)) failures.push(`${game.slug}: unsupported mobile claim`);
 }
 
-for (const script of ['scripts/build.mjs','scripts/check-site.mjs','scripts/import-fable.mjs','assets/js/site.js','assets/js/game-runtime.js']) {
+for (const script of ['scripts/build.mjs','scripts/check-site.mjs','scripts/import-fable.mjs','assets/js/site.js','assets/js/provider-game.js','assets/js/local-game.js','assets/js/game-runtime.js']) {
   const result = spawnSync(process.execPath, ['--check', path.join(root, script)], { encoding: 'utf8' });
   if (result.status !== 0) failures.push(`${script}: JavaScript syntax error\n${result.stderr}`);
 }
+
+const mazeGames = games.filter(game => game.category === 'Maze');
+const mazeScenes = mazeGames.filter(game => game.gameType === 'local-iframe').map(game => new URL(game.embedUrl, 'https://gameul.com').hash.slice(1));
+if (['dad', 'cloud', 'district', 'house', 'garden'].some(scene => !mazeScenes.includes(scene)) || new Set(mazeScenes).size !== mazeScenes.length) failures.push('Maze collection must include all supplied scenes without duplicate starting points');
+const mazeMenu = fs.readFileSync(path.join(root, 'categories/maze-games/index.html'), 'utf8');
+if (!mazeMenu.includes('开始游戏 / Start journey') || !mazeMenu.includes('href="/games/dad-maze/#play-game"')) failures.push('Maze menu must preserve the supplied start-journey entry');
+for (const relative of publicFiles) {
+  if (!fs.readFileSync(path.join(root, relative), 'utf8').includes('href="/categories/maze-games/"')) failures.push(`${relative}: missing Maze Game navigation`);
+}
+const mazeAsset = fs.readFileSync(path.join(root, 'assets/games/xiaoman-maze/index.html'), 'utf8');
+if (!mazeAsset.includes('content="noindex, follow"')) failures.push('Raw maze engine must not compete with its guide pages in search');
+const mazeScript = [...mazeAsset.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(match => match[1]).join('\n');
+const mazeSyntax = spawnSync(process.execPath, ['--check', '--input-type=commonjs'], {input: mazeScript, encoding:'utf8'});
+if (mazeSyntax.status !== 0) failures.push(`Local maze engine syntax error: ${mazeSyntax.stderr}`);
 
 if (failures.length) {
   console.error(`Site check failed with ${failures.length} issue(s):\n- ${failures.join('\n- ')}`);

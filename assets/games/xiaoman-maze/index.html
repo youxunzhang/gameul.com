@@ -1,0 +1,919 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="robots" content="noindex, follow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小满的花园迷宫</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#254739;--line:#b7bea0;--paper:#fffbed;--green:#315b41}
+body{margin:0;min-height:100vh;color:var(--ink);background-color:#f6f3e5;background-image:radial-gradient(#d3d3b8 .8px,transparent .9px);background-size:8px 8px;font:15px/1.55 system-ui,"Microsoft YaHei",sans-serif}
+main{width:min(1060px,94vw);margin:0 auto;padding:clamp(20px,5vh,56px) 0 24px}
+header,.row,.legend,.counter{display:flex;align-items:center}
+header{gap:15px;margin-bottom:22px}
+h1,h2,p{margin:0}h1{font-size:clamp(25px,3vw,38px);letter-spacing:.05em;line-height:1.35}header p{color:#596957;margin-top:3px}
+.flower{width:54px;height:54px;background:#f3d78d;border:2px solid var(--ink);box-shadow:3px 3px #c2c4aa;image-rendering:pixelated}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 224px;gap:20px;align-items:start}
+.panel{border:2px solid var(--ink);background:var(--paper);box-shadow:4px 5px #c2c4aa;border-radius:5px}
+.board-panel{padding:12px}.row{justify-content:space-between;gap:8px}.board-panel>.row{padding:0 2px 10px}
+h2{font-size:17px;letter-spacing:.05em}
+.counter{gap:8px;font-size:13px;color:#485c4b}.counter b{font:700 17px/1.4 ui-monospace,monospace;color:var(--ink)}
+.field{position:relative;border:2px solid #304f38;background:#34543d}#board{display:block;width:100%;height:auto;image-rendering:pixelated}
+.legend{gap:20px;padding:10px 2px 0;font-size:12px;color:#526657}.legend span{display:inline-flex;align-items:center;gap:6px}
+.start{width:10px;height:10px;border:2px dashed #986b44}.flag{width:11px;height:13px;border-left:2px solid #574735;background:linear-gradient(145deg,#c85647 50%,transparent 51%)}
+.gate-icon{width:12px;height:14px;border:3px solid #72558b;border-radius:7px 7px 1px 1px;background:#cbaceb}.legend{flex-wrap:wrap;row-gap:4px}.field.travel{animation:arrival .4s ease-out}@keyframes arrival{from{filter:brightness(1.6)}to{filter:brightness(1)}}@media(prefers-reduced-motion:reduce){.field.travel{animation:none}}
+aside{display:grid;gap:16px}.card{padding:17px}.card h2{border-bottom:1px dashed var(--line);padding-bottom:10px}
+.portrait{height:100px;margin:13px 0;background-color:#eaf0d4;background-image:linear-gradient(45deg,#dfe7c8 25%,transparent 25%,transparent 75%,#dfe7c8 75%),linear-gradient(45deg,#dfe7c8 25%,transparent 25%,transparent 75%,#dfe7c8 75%);background-size:16px 16px;background-position:0 0,8px 8px;display:grid;place-items:center;border:1px solid #c4cbaa;border-radius:3px}
+#portrait{width:70px;height:70px;image-rendering:pixelated;object-fit:cover}#portrait.photo{image-rendering:auto;border-radius:50%;border:3px solid #fffbed}
+button{cursor:pointer;touch-action:manipulation;font:inherit;color:inherit;background:#faf6e7;border:1.5px solid #61765b;border-radius:4px;box-shadow:0 2px #a4ac92}
+button:active{transform:translateY(1px);box-shadow:none}button:hover{filter:brightness(.96)}button:focus-visible{outline:3px solid #b86431;outline-offset:3px}
+.wide{width:100%;padding:7px 8px;font-weight:650}.primary{background:var(--green);color:white;border-color:var(--ink)}.hint{font-size:12px;color:#586953;margin-top:9px;text-align:center}
+.pad{display:grid;grid-template-columns:repeat(3,39px);grid-template-rows:repeat(2,35px);justify-content:center;gap:5px;margin:15px 0 12px}.pad button{font:bold 18px monospace}.up{grid-column:2}.left{grid-column:1}
+.reset{margin-top:14px}.win{position:absolute;inset:0;display:grid;place-items:center;background:#213a2e77}.win[hidden]{display:none}.win-box{text-align:center;padding:22px 32px}.win-box strong{font-size:25px}.win-box p{margin:4px 0 14px}
+@media(max-width:740px){main{padding-top:18px}.layout{grid-template-columns:1fr;gap:14px}aside{grid-template-columns:1fr 1fr;gap:12px}.card{padding:12px}.board-panel{padding:7px}.portrait{height:76px}header{margin-bottom:15px}.flower{width:46px;height:46px}}
+@media(max-width:365px){aside{gap:8px}.card{padding:8px}.pad{grid-template-columns:repeat(3,32px)}}
+</style>
+<style>
+.scoreline{display:flex;align-items:center;gap:16px}
+#coinCount{background:#fff0ba;border:1px solid #cfaa54;border-radius:12px;color:#795619;padding:2px 10px;font-weight:700;font-size:13px}
+.coin-world .field{border-color:#363958}.coin-world .board-panel{border-color:#494965;background:#fbf6e8}
+#pickup{position:absolute;pointer-events:none;color:#fff5b4;font:bold clamp(12px,2vw,22px) monospace;text-shadow:1px 2px #573920;opacity:0}
+.spark{animation:pickup .65s ease-out}@keyframes pickup{0%{opacity:1;transform:translate(-50%,-40%)}100%{opacity:0;transform:translate(-50%,-145%)}}
+#leaveCoins{margin-top:8px}@media(prefers-reduced-motion:reduce){.spark{animation:none}}
+.night-world .field{border-color:#263b46}.night-world .board-panel{background:#eff2e7}.night-world .scoreline{gap:8px}
+#battleHud{color:#325953;font-size:13px;font-weight:700}#attack{margin-top:12px;background:#f5dc8c}
+#pulse{pointer-events:none;position:absolute;width:30%;aspect-ratio:1;border:4px solid #ffe19c;border-radius:50%;transform:translate(-50%,-50%) scale(0);opacity:0}
+#pulse.glow{animation:lantern .35s ease-out}@keyframes lantern{from{opacity:.95;transform:translate(-50%,-50%) scale(.2);background:#fff0a438}to{opacity:0;transform:translate(-50%,-50%) scale(1)}}
+@media(prefers-reduced-motion:reduce){#pulse.glow{animation:none}}
+</style>
+<style>
+.map-link{margin-left:auto;flex:none;background:#fffbed;border:1px solid #71856d;border-radius:5px;padding:7px 13px;color:#31563f;font-weight:650;text-decoration:none}
+.district-world main{max-width:850px;padding-top:20px}.district-world .layout{grid-template-columns:minmax(0,1fr) 210px}.district-world aside{position:sticky;top:16px}.district-world #board{image-rendering:auto;cursor:pointer}
+@media(max-width:740px){.district-world .layout{grid-template-columns:1fr}.district-world aside{position:static}.map-link{font-size:12px;padding:6px}.district-world header{flex-wrap:wrap}}
+</style>
+<style>
+.cloud-world main{max-width:820px;padding-top:18px}.cloud-world .layout{grid-template-columns:minmax(0,1fr) 205px}.cloud-world aside{position:sticky;top:12px}.cloud-world #board{image-rendering:auto;cursor:pointer}.cloud-world .field{background:#cee5de}
+.gate-key{display:inline-block;width:10px;height:13px;border-radius:5px 5px 1px 1px;background:#99dfcf;border:2px solid #2c625d}.gate-key.out{background:#ffda83;border-color:#845327}
+.dad-world #board{touch-action:none;image-rendering:auto;cursor:crosshair}.dad-world .field{border-color:#565d4e}.dad-world .board-panel{background:#fff7e7}
+@media(max-width:740px){.cloud-world .layout{grid-template-columns:1fr}.cloud-world aside{position:static}.cloud-world header{flex-wrap:wrap}}
+</style>
+<main>
+ <header><canvas class="flower" width="24" height="24" aria-hidden="true"></canvas><div><h1>爸爸迷宫</h1><p id="intro"></p></div><span class="map-link" id="stageNumber" hidden></span></header>
+ <div class="layout">
+ <section class="panel board-panel"><div class="row"><h2>花园地图</h2><div class="scoreline"><span id="battleHud" role="status" hidden></span><span id="coinCount" role="status" hidden></span><div class="counter">步数 <b id="steps">000</b></div></div></div>
+ <div class="field"><canvas id="board" width="720" height="528" aria-label="花园迷宫，使用方向键移动到右下角的红旗"></canvas>
+ <span id="pulse" aria-hidden="true"></span><span id="pickup" aria-hidden="true">+1</span><div class="win" hidden><div class="panel win-box"><strong>到啦！</strong><p id="result"></p><button class="wide primary" id="again">再玩一次</button><button class="wide" id="leaveCoins" hidden>返回手绘山谷</button></div></div></div>
+ <div class="legend" id="gardenLegend"><span><i class="gate-icon"></i>紫色门通往手绘山谷</span></div>
+ <div class="legend" id="journeyLegend"><span><i class="gate-key"></i><span id="entryLabel">旅程起点</span></span><span><i class="gate-key out"></i><span id="exitLabel">进入下一关</span></span></div>
+ <div class="legend" id="valleyLegend" role="status" style="display:none"></div></section>
+ <aside><section class="panel card"><h2>我的角色</h2><div class="portrait"><img id="portrait" alt="当前角色"></div>
+ <input hidden id="file" type="file" accept="image/*"><button id="choose" class="wide primary">选择图片</button><p class="hint" id="fileHint" role="status">图片仅在本机使用</p></section>
+ <section class="panel card"><h2>移动控制</h2><div class="pad"><button class="up" data-dir="ArrowUp" aria-label="向上">↑</button><button class="left" data-dir="ArrowLeft" aria-label="向左">←</button><button data-dir="ArrowDown" aria-label="向下">↓</button><button data-dir="ArrowRight" aria-label="向右">→</button></div><p class="hint">使用键盘或点击方向键</p><button class="wide" id="attack" hidden>提灯攻击 · 空格</button><button class="wide reset" id="reset">回到起点</button></section></aside>
+ </div>
+</main>
+<script>
+'use strict';
+const $=s=>document.querySelector(s);
+const map=[
+ '###############',
+ '#.....#.......#',
+ '##.##.#.###.#.#',
+ '#...#...#...#.#',
+ '#.#.#####.###.#',
+ '#.#.....#.#...#',
+ '#.#####.#.#.###',
+ '#.....#...#...#',
+ '#.###.#######.#',
+ '#...#.........#',
+ '###############'
+];
+const size=48, board=$('#board'), ctx=board.getContext('2d');
+const start=[1,1], goal=[13,9];
+let [x,y]=start, steps=0, won=false, photo=null;
+const gardenGate=[2,2], valleyEntry=[2,1];
+let scene='', hasKey=false, opened=false;
+const saves={};
+const pages={
+ dad:['爸爸迷宫','螺旋花园','从左下角的木门出发，沿着螺旋小路去找爸爸。',[88,528]],
+ cloud:['小满的云腾跳台','云腾跳台','从左下入口出发，点击发光的落脚点，跳到左上出口。',[0,0]],
+ house:['小满的楼中探险','楼房剖面图','左右键在房间里走动，在中央楼梯按上、下键换层。',[2,13]],
+ district:['小区地图','小区导览图','沿中央小路往南，到10号楼前的出口。也可以点地图让小满自己走过去。',[8,1]],
+ garden:['小满的花园迷宫','花园地图','寻找小红旗，或走进紫色传送门探索手绘山谷。',start],
+ valley:['小满的手绘山谷','山谷地图','左上角的门通往花园，东北边的金色门通往金币迷宫。',valleyEntry],
+ coins:['小满的星砂迷宫','星砂迷宫','走过金币即可拾取。集齐全部金币后，走到右下角的宝箱。',[2,1]],
+ night:['小满的月光庭院','月光庭院','按空格或点「提灯攻击」，用灯光击退两格内的僵尸。',[2,5]]
+};
+const journey=['dad','cloud','district','house','garden'];
+// Gate positions use each map's own movement coordinates.
+const gates={
+ dad:[[88,528],[680,248]],cloud:[[0,0],[31,0]],district:[[8,1],[8,28]],
+ house:[[1,13],[13,4]],garden:[start,goal]
+};
+function useJourneyGate(){
+ const pair=gates[scene];if(!pair)return false;
+ const gate=pair.findIndex(([a,b])=>a===x&&b===y);
+ const stage=journey.indexOf(scene);
+ if(gate<0||(gate===0&&stage===0))return false;
+ if(gate===1&&stage===journey.length-1){won=true;showWin();return true}
+ location.hash=journey[stage+(gate===1?1:-1)];switchPage();return true;
+}
+function drawJourneyGates(){
+ const pair=gates[scene];if(!pair)return;
+ for(const [i,[a,b]] of pair.entries()){
+  const [cx,base]=scene==='dad'?[a,b]:scene==='cloud'?landings[a]:[a*size+24,b*size+44];
+  const dark=i?'#845327':'#2c625d',light=i?'#ffda83':'#99dfcf';
+  ctx.save();ctx.translate(cx,base);
+  ctx.fillStyle=dark;ctx.beginPath();ctx.roundRect(-20,-41,40,41,[16,16,2,2]);ctx.fill();
+  ctx.fillStyle=light;ctx.beginPath();ctx.roundRect(-16,-37,32,37,[13,13,1,1]);ctx.fill();
+  ctx.fillStyle=dark;ctx.beginPath();ctx.roundRect(-10,-30,20,30,[9,9,0,0]);ctx.fill();
+  rect(ctx,light,-23,-2,46,4);
+  rect(ctx,dark,-19,-56,38,16);ctx.font='bold 13px system-ui';ctx.textAlign='center';ctx.fillStyle='#fff9e8';ctx.fillText(i?'出口':'入口',0,-43);
+  ctx.restore();
+ }
+}
+const courtyard=[
+ '###############',
+ '#.............#',
+ '#..##.....##..#',
+ '#.............#',
+ '#.....###.....#',
+ '#R............#',
+ '#.....###.....#',
+ '#.............#',
+ '#..##.....##..#',
+ '#.............#',
+ '###############'
+];
+const spawns=[[7,1],[12,3],[10,5],[12,7],[7,9]];
+let zombies=[],hearts=3,battleTurn=0;
+const coinMap=[
+ '###############',
+ '#R..o.#...o...#',
+ '###.#.#.###.#.#',
+ '#o..#...#o..#o#',
+ '#.#######.#.#.#',
+ '#...o.....#...#',
+ '#.###.###.###.#',
+ '#o#...#o#...#.#',
+ '#.#.###.###.#.#',
+ '#...o.....o.#T#',
+ '###############'
+];
+const collected=new Set();
+const coinTotal=coinMap.join('').split('o').length-1;
+// The letters mark landmarks in the same grid used for walking.
+const valley=[
+ '...............',
+ '.G..........M..',
+ '......~~~......',
+ '......~~~......',
+ 'SSS............',
+ 'SSS..........^^',
+ 'SSS........^^^^',
+ '......K...^^^^^',
+ '...HHH...^^^^..',
+ '.B.HDH..^^....C',
+ '...............'
+];
+const directions={ArrowUp:[0,-1],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowRight:[1,0]};
+function rect(c,color,x,y,w,h){c.fillStyle=color;c.fillRect(x,y,w,h)}
+function stamp(c,rows,palette,ox,oy,scale){
+ rows.forEach((row,j)=>[...row].forEach((v,i)=>{if(palette[v])rect(c,palette[v],ox+i*scale,oy+j*scale,scale,scale)}));
+}
+const petals=['..pp...','..pp...','ppyypp.','ppyypp.','..pp...','..ss.ll','..ssll.','..ss...'];
+stamp($('.flower').getContext('2d'),petals,{p:'#fff8dc',y:'#bd7834',s:'#356349',l:'#528353'},5,4,2);
+const girl=document.createElement('canvas');girl.width=16;girl.height=18;
+stamp(girl.getContext('2d'),[
+ '......hhhh......','....hhhhhhhh....','...hhaaaaaahh...','...haaaaaaarrh..','..haaaaahaarrh..','..haahhffffhah..','..hahffeffefhh..','..hhhffffffhhh..','...hhfuffufhh...','.....hffffh.....','....rriwwirr....','...ffriiiirff...','...ffiiiiiiFF...','....iiiiiiii....','....iiiiiiii....','.....ff..ff.....','....hhh..hhh....','................'
+],{h:'#49382d',a:'#79503b',r:'#cc6859',f:'#f6c494',F:'#edab82',e:'#423329',u:'#ec987c',i:'#b95148',w:'#fff1ce'},0,0,1);
+$('#portrait').src=girl.toDataURL();
+function hedge(px,py,col,row){
+ const r=(color,a,b,w,h)=>rect(ctx,color,px+a,py+b,w,h);
+ const seed=col*23+row*37;
+ r('#37563a',0,0,48,48);r('#466d43',0,0,48,41);
+ for(let i=0;i<6;i++){
+  const a=(seed*3+i*17)%38,b=(seed+i*13)%31;
+  r('#56824b',a,b+2,10,5);r('#689154',a+2,b,6,3);
+ }
+ if(map[row+1]?.[col]==='.'){r('#2e5037',0,42,48,6);r('#41623c',6,40,32,3)}
+ if(map[row-1]?.[col]==='.')r('#85a460',1,0,46,3);
+ if(seed%7===0){stamp(ctx,petals,{p:seed%2?'#e9b5a0':'#ebe6ac',y:'#bd853f',s:'#43633b',l:'#779751'},15,12,2)}
+}
+function drawGate(col,row,golden=false){
+ const a=col*size,b=row*size;
+ const palette=golden?{l:'#77522e',p:'#f2bf59',v:'#805a59',w:'#fff3b5'}:{l:'#574568',p:'#a58ac0',v:'#715797',w:'#f3dbff'};
+ stamp(ctx,['...llll...','..lppppl..','.lpvvvvpl.','.lpvvwvpl.','.lpvwwvpl.','.lpvvwvpl.','.lpvvvvpl.','llppppppll','..llllll..'],palette,a+4,b+6,4);
+}
+function drawGarden(){
+ map.forEach((line,j)=>[...line].forEach((tile,i)=>{
+  const a=i*size,b=j*size;
+  if(tile==='#'){hedge(a,b,i,j);return}
+  rect(ctx,'#e9d5a5',a,b,size,size);
+  if(map[j-1][i]==='#')rect(ctx,'#d5bf90',a,b,size,4);
+  for(let k=0;k<4;k++)rect(ctx,k%2?'#d6c092':'#f4e2b8',a+(i*13+j*7+k*11)%44,b+(i*5+j*11+k*17)%43,3+k%2,2);
+ }));
+ const a=start[0]*size,b=start[1]*size;
+ ctx.strokeStyle='#ae875a';ctx.lineWidth=2;ctx.setLineDash([4,4]);ctx.strokeRect(a+6,b+6,36,36);ctx.setLineDash([]);
+ stamp(ctx,['..brrrrrrr','..brrrrrr.','..boorrr..','..boo.....','..b.......','..b.......','..b.......','.sss......','sssss.....'],{b:'#68533e',r:'#c65549',o:'#983e38',s:'#a28d68'},goal[0]*size+10,goal[1]*size+8,3);
+ drawGate(...gardenGate);
+}
+function polygon(points,color){
+ ctx.fillStyle=color;ctx.beginPath();points.forEach(([a,b],i)=>i?ctx.lineTo(a,b):ctx.moveTo(a,b));ctx.closePath();ctx.fill();
+}
+function sign(text,col,row){
+ ctx.font='bold 16px system-ui';ctx.textAlign='center';
+ const cx=(col+.5)*size,cy=(row+.5)*size,w=Math.ceil(ctx.measureText(text).width)+16;
+ rect(ctx,'#72654d',cx-w/2+2,cy-9,w,22);rect(ctx,'#faebc5',cx-w/2,cy-11,w,22);
+ ctx.fillStyle='#384735';ctx.fillText(text,cx,cy+6);
+}
+function drawValley(){
+ rect(ctx,'#d4dfa7',0,0,720,528);
+ // Sandy trail joins the portal, the key and the little house.
+ ctx.strokeStyle='#ead7ae';ctx.lineWidth=28;ctx.lineJoin='round';ctx.lineCap='round';ctx.beginPath();ctx.moveTo(72,72);ctx.lineTo(211,85);ctx.lineTo(236,218);ctx.lineTo(312,294);ctx.lineTo(312,369);ctx.lineTo(215,457);ctx.lineTo(72,457);ctx.stroke();
+ valley.forEach((line,j)=>[...line].forEach((tile,i)=>{
+  const a=i*size,b=j*size;
+  if(tile==='.'){
+   const u=a+(i*13+j*7)%33,v=b+(j*11+i*3)%35;
+   rect(ctx,'#a1b482',u,v,3,5);rect(ctx,'#a1b482',u+3,v+3,4,2);
+   if((i+3*j)%8===4)stamp(ctx,petals,{p:'#fffbdf',y:'#d09b48',s:'#76905d',l:'#99ab6a'},u+5,v,2);
+  }
+  if(tile==='^'){
+   polygon([[a,b+48],[a+25,b],[a+48,b+48]],'#7c927d');
+   polygon([[a+25,b],[a+48,b+48],[a+32,b+48],[a+19,b+21]],'#536e66');
+   polygon([[a+14,b+21],[a+25,b],[a+34,b+19],[a+26,b+15],[a+22,b+21],[a+20,b+16]],'#e8e7cf');
+  }
+  if(tile==='G'||tile==='B'||tile==='C')drawGate(i,j);
+  if(tile==='M'){drawGate(i,j,true);sign('金币迷宫',i,j-.72)}
+ }));
+ // Stone shelf, moored boat and cottage follow the hand-drawn layout.
+ polygon([[0,198],[121,198],[143,212],[143,324],[124,336],[0,336]],'#858a79');
+ polygon([[0,192],[119,192],[139,206],[133,313],[117,322],[0,322]],'#b5b8a2');
+ polygon([[9,208],[84,201],[99,204],[24,214]],'#d7d8c3');sign('大石板',1,5);
+ ctx.fillStyle='#94c3ad';ctx.beginPath();ctx.roundRect(288,96,144,96,24);ctx.fill();
+ rect(ctx,'#bfdfc8',303,163,25,3);rect(ctx,'#bfdfc8',379,112,29,3);
+ polygon([[304,145],[325,152],[395,152],[415,136],[404,163],[387,171],[326,168]],'#936042');
+ polygon([[304,145],[325,152],[395,152],[415,136],[395,158],[323,157]],'#c59761');
+ rect(ctx,'#795e49',352,100,4,54);polygon([[350,101],[350,144],[314,140]],'#fff0c9');
+ rect(ctx,'#edc89b',151,417,131,59);rect(ctx,'#976c54',151,467,131,9);
+ polygon([[144,419],[163,384],[266,384],[288,419]],'#a95747');
+ polygon([[148,413],[163,384],[266,384],[270,391],[166,391],[155,413]],'#d38965');
+ for(const a of [162,252]){rect(ctx,'#886547',a,430,20,20);rect(ctx,'#b2d4c1',a+3,433,14,14);rect(ctx,'#886547',a+9,432,2,16)}
+ rect(ctx,'#765844',201,430,30,46);rect(ctx,opened?'#443f33':'#b78658',205,433,22,43);
+ if(!opened)rect(ctx,'#f7d576',220,452,4,4);
+ if(!hasKey&&!opened)stamp(ctx,['.ooo......','oyyyo.....','oy.yoooooo','oyyyoyyyyo','.oooodoyoo','.......oo.'],{o:'#956b32',y:'#ffd86d',d:'#cfa249'},292,347,4);
+ sign('花园',1,.28);sign('②',1,9.65);sign('③',14,9.65);sign('月光庭院',4,7.35);
+}
+function drawCoins(){
+ const brass={d:'#835331',a:'#d99637',g:'#ffcd5a',h:'#fff3af'};
+ const coin=['...dddd...','..dghhad..','.dghgggad.','.dggghgad.','.dgghhhad.','.dggghgad.','.daggggad.','..daaagd..','...dddd...'];
+ coinMap.forEach((row,j)=>[...row].forEach((tile,i)=>{
+  const a=i*size,b=j*size;
+  if(tile==='#'){
+   rect(ctx,'#34384f',a,b,48,48);
+   for(let band=0;band<2;band++){
+    const top=b+band*22, split=(band===0?15:32);
+    for(const [left,width] of [[1,split-2],[split+1,46-split]]){
+     rect(ctx,(i+j+band)%3===0?'#69758b':'#5e697f',a+left,top+2,width,19);
+     rect(ctx,'#8593a3',a+left,top+2,width,2);
+    }
+   }
+   if((i*3+j)%11===0)stamp(ctx,['..h..','.hah.','hahag','.hah.','..g..'],brass,a+19,b+15,2);
+   return;
+  }
+  rect(ctx,(i+j)%2?'#ded0af':'#e4d7b9',a,b,48,48);
+  if(coinMap[j-1]?.[i]==='#')rect(ctx,'#c5b69f',a,b,48,5);
+  rect(ctx,'#c8ba9d',a+(i*9+j*11)%37,b+34,5,2);
+  if(tile==='R')drawGate(i,j);
+  if(tile==='o'&&!collected.has(j*15+i)){
+   rect(ctx,'#bcac92',a+11,b+36,26,4);stamp(ctx,coin,brass,a+9,b+6,3);
+  }
+  if(tile==='T'){
+   const ready=collected.size===coinTotal;
+   stamp(ctx,['..dddddd..','.dbgyygbd.','dbbgyygbbd','ddddggdddd','dbbgllgbbd','dbbgyygbbd','.dddddddd.'],{d:'#584351',b:ready?'#ba7548':'#817077',g:'#d5a15d',y:ready?'#fff1a0':'#c1ada1',l:'#53465a'},a+4,b+11,4);
+  }
+ }));
+}
+const zombieSprite=['...dddddd...','..dhhhhmhd..','..hmgggggd..','..dgeggegd..','...gaggaa...','....gggg....','.ggpccccpgg.','.ggcppppcgg.','...pcppcp...','....dddd....','...db..bd...','..dbb..bbd..'];
+function drawNight(){
+ courtyard.forEach((row,j)=>[...row].forEach((tile,i)=>{
+  const a=i*size,b=j*size;
+  if(tile==='#'){
+   rect(ctx,'#233946',a,b,size,size);
+   rect(ctx,'#416350',a+1,b+3,46,35);rect(ctx,'#56775e',a+3,b+3,42,5);
+   for(let k=0;k<4;k++){const u=(i*9+j*7+k*13)%38,v=(k*9+i*3)%23;rect(ctx,'#63836a',a+u+2,b+v+7,6,3)}
+   if((i+j)%4===0)stamp(ctx,petals,{p:'#bcd2c1',y:'#fbd990',s:'#72927e',l:'#84a38d'},a+14,b+10,2);
+   return;
+  }
+  rect(ctx,(i+j)%2?'#566873':'#536570',a,b,size,size);
+  rect(ctx,'#687982',a+4,b+5,17,2);rect(ctx,'#495d68',a+31,b+38,12,2);
+  if(tile==='R')drawGate(i,j);
+ }));
+ for(const [i,j] of [[0,1],[14,1],[0,9],[14,9],[7,4],[7,6]]){
+  const a=i*size,b=j*size;
+   stamp(ctx,['...dd...','..dddd..','.dyyyyyd','.dywwyyd','.dyyyyyd','..dddd..','...dd...','..dddd..'],{d:'#514450',y:'#edb765',w:'#fff2ba'},a+8,b+7,4);
+ }
+ for(const z of zombies){
+  const a=z.x*size,b=z.y*size;
+  rect(ctx,'#354953',a+10,b+38,28,4);
+  stamp(ctx,zombieSprite,{d:'#303442',h:'#4b5749',m:'#7e9764',g:'#a2bd82',e:'#363644',a:'#7e9a75',p:'#816d96',c:'#a98caf',b:'#5b4942'},a+6,b+5,3);
+ }
+}
+// The plan uses the same tile size as the other maps, with a taller portrait canvas.
+const blocks=[
+ ['吉德宝幼儿园',1,1,6,3,'school'],['1号楼',10,1,7,2],
+ ['3号楼',1,5,6,2],['2号楼',10,5,7,2],
+ ['游乐场 · 攀岩',1,8,6,5,'climb'],['4号楼',10,8,7,2],['5号楼',10,11,7,2],
+ ['6号楼',1,14,6,2],['草地',1,17,4,2,'grass'],['亭子',6,17,2,2,'pavilion'],
+ ['喷泉',10,14,7,4,'fountain'],['7号楼',1,20,6,2],['七号楼',10,19,7,2],
+ ['双杠',1,23,6,2,'bars'],['广场',10,22,7,2,'plaza'],
+ ['8号楼',1,26,6,2],['9号楼',10,25,7,2],['10号楼',1,29,16,2,'units']
+];
+const districtCols=18,districtRows=32;
+function blockAt(i,j){return blocks.find(([,a,b,w,h])=>i>=a&&i<a+w&&j>=b&&j<b+h)}
+function canWalk(i,j){
+ if(i<0||j<0||i>=districtCols||j>=districtRows)return false;
+ const block=blockAt(i,j);return !block||['grass','plaza','climb','bars'].includes(block[5]);
+}
+let districtArt=null,walkTimer;
+function drawDistrict(){
+ if(districtArt){ctx.drawImage(districtArt,0,0);return}
+ const art=document.createElement('canvas');art.width=board.width;art.height=board.height;
+ const c=art.getContext('2d');
+ const box=(a,b,w,h,color,r=0)=>{c.fillStyle=color;c.beginPath();c.roundRect(a,b,w,h,r);c.fill()};
+ function shape(points,color){c.beginPath();points.forEach(([a,b],i)=>i?c.lineTo(a,b):c.moveTo(a,b));c.closePath();c.fillStyle=color;c.fill()}
+ function label(name,a,b,font=30,color='#334936'){
+  c.fillStyle=color;c.font='bold '+font+'px "Microsoft YaHei",sans-serif';c.textAlign='center';c.textBaseline='middle';c.fillText(name,a,b);
+ }
+ function tree(a,b,r){
+  box(a-r+4,b-r+8,2*r,2*r,'#a4b08b',r);box(a-r,b-r,2*r,2*r,'#658a68',r);
+  box(a-r+2,b-r,1.6*r,1.5*r,'#91ac79',r*.65);box(a-r*.48,b-r*.67,r*.52,3,'#bad099',1);
+ }
+ box(0,0,art.width,art.height,'#d1d9ae');
+ for(let j=0;j<districtRows;j++)for(let i=0;i<districtCols;i++){
+  const a=i*size,b=j*size;box(a+(j*13+i*5)%38,b+(i*7+j*11)%39,4,3,'#bdc999');
+ }
+ box(7.5*size,0,2.2*size,art.height,'#ede1c5');
+ for(const row of [4,7,13,16,19,22,25,28])box(14,row*size,art.width-28,40,'#ede1c5',15);
+ for(let j=1;j<districtRows-1;j+=2){tree(19,j*size+19,12);tree(art.width-18,(j+.7)*size,11)}
+ const roofs=[['#bf7961','#e3a17c'],['#718f8a','#a4b9a7'],['#8794a6','#b4c0c5']];
+ for(const [index,block] of blocks.entries()){
+  const [name,i,j,cols,rows,kind]=block,a=i*size+3,b=j*size+3,w=cols*size-6,h=rows*size-6,mid=a+w/2;
+  if(!kind||['school','units'].includes(kind)){
+   const [dark,light]=roofs[index%3];
+   box(a+4,b+7,w,h,'#a3ab89',7);box(a,b,w,h,'#786e59',7);box(a+3,b+3,w-6,h-7,'#f7eacc',5);
+   const roofH=kind==='school'?46:27;
+   shape([[a-2,b+roofH],[a+13,b],[a+w-13,b],[a+w+2,b+roofH]],dark);
+   shape([[a+9,b+roofH-7],[a+18,b+4],[a+w-18,b+4],[a+w-9,b+roofH-7]],light);
+   for(let u=a+29;u<a+w-17;u+=30)box(u,b+8,14,3,dark);
+   for(const wx of [a+12,a+w-34]){
+    box(wx,b+roofH+9,22,24,'#928f79',2);box(wx+3,b+roofH+12,16,17,'#bbd7cd');
+    box(wx+10,b+roofH+12,2,18,'#f9efdb');
+   }
+   label(name,mid,b+roofH+(h-roofH)*.51);
+   if(kind==='units'){label('②单元',a+w*.24,b+58,26);label('①单元',a+w*.76,b+58,26)}
+   continue;
+  }
+  const ground={fountain:'#adcbc0',grass:'#abc789',climb:'#eac798',bars:'#b9ccaa',plaza:'#ddcbb0',pavilion:'#c4ceab'}[kind];
+  box(a+3,b+5,w,h,'#acb591',12);box(a,b,w,h,ground,12);
+  if(kind==='fountain'){
+   c.fillStyle='#779f98';c.beginPath();c.ellipse(mid,b+99,111,42,0,0,Math.PI*2);c.fill();
+   c.fillStyle='#d4ede1';c.beginPath();c.ellipse(mid,b+92,108,39,0,0,Math.PI*2);c.fill();
+   c.fillStyle='#80bbb9';c.beginPath();c.ellipse(mid,b+92,96,30,0,0,Math.PI*2);c.fill();
+   for(const spread of [-58,-31,0,31,58]){
+    c.beginPath();c.moveTo(mid,b+88);c.quadraticCurveTo(mid+spread*.45,b-10,mid+spread,b+85);c.strokeStyle='#e5faf0';c.lineWidth=5;c.stroke();
+   }
+  }else if(kind==='climb'){
+   shape([[a+23,b+146],[a+77,b+48],[a+124,b+99],[a+163,b+27],[a+w-23,b+146]],'#9a816e');
+   shape([[a+78,b+49],[a+95,b+69],[a+76,b+65],[a+63,b+78]],'#e7ddc4');
+   for(const [u,v] of [[.27,95],[.36,119],[.49,105],[.61,65],[.69,85],[.78,118]])box(a+w*u,b+v,14,8,'#eed081',3);
+  }else if(kind==='bars'){
+   for(const offset of [0,17]){box(a+36,b+16+offset,6,22,'#797863');box(a+w-42,b+16+offset,6,22,'#797863');box(a+35,b+13+offset,w-70,6,'#a6624b',3)}
+  }else if(kind==='pavilion'){
+   box(mid-17,b+27,5,22,'#82624d');box(mid+12,b+27,5,22,'#82624d');
+   shape([[mid-32,b+30],[mid,b+5],[mid+32,b+30]],'#a75f47');
+  }else if(kind==='grass'){
+   for(let k=0;k<7;k++)stamp(c,petals,{p:'#fff3d5',y:'#dda447',s:'#63875c',l:'#74975e'},a+12+k*23,b+12+(k%2)*10,2);
+  }else{
+   for(let u=10;u<w-10;u+=30)for(let v=8;v<h-10;v+=21)box(a+u,b+v,25,16,'#eadbc4',2);
+  }
+  label(name,mid,b+h-22,kind==='pavilion'?25:30);
+ }
+ districtArt=art;ctx.drawImage(art,0,0);
+}
+function walkDistrict(dx,dy){
+ if(!canWalk(x+dx,y+dy))return;
+ x+=dx;y+=dy;steps++;if(!useJourneyGate())render();
+}
+board.addEventListener('click',e=>{
+ if(scene!=='district')return;
+ clearInterval(walkTimer);
+ const bounds=board.getBoundingClientRect(),tx=Math.floor((e.clientX-bounds.left)*districtCols/bounds.width),ty=Math.floor((e.clientY-bounds.top)*districtRows/bounds.height);
+ const block=blockAt(tx,ty);
+ // A building tap takes the character to the front path.
+ const enterHouse=block?.[5]==='units';
+ const [gx,gy]=enterHouse?gates.district[1]:[tx,canWalk(tx,ty)?ty:block[2]+block[4]];
+ const queue=[[x,y,[]]],seen=new Set([y*districtCols+x]);
+ for(const [i,j,route] of queue){
+  if(i===gx&&j===gy){
+   if(block)$('#valleyLegend').textContent=block[0];
+   if(route.length){let n=0;walkTimer=setInterval(()=>{walkDistrict(...route[n++]);if(n===route.length)clearInterval(walkTimer)},80)}
+   else if(enterHouse)useJourneyGate();
+   return;
+  }
+  for(const step of Object.values(directions)){
+   const a=i+step[0],b=j+step[1],id=b*districtCols+a;
+   if((a!==gx||b!==gy)&&gates.district.some(([u,v])=>u===a&&v===b))continue;
+   if(canWalk(a,b)&&!seen.has(id)){seen.add(id);queue.push([a,b,[...route,step]])}
+  }
+ }
+});
+const roomFloors=['阁楼','卧室','起居室','门厅'];
+function houseHint(){
+ $('#valleyLegend').textContent=roomFloors[(y-4)/3]+' · 一楼左门通往小区，阁楼右侧出口通往花园。';
+}
+function walkHouse(dx,dy){
+ if(dy){
+  if(x!==9){$('#valleyLegend').textContent='先走到中央木梯，再按 ↑ 或 ↓ 换层。';return}
+  if(y+dy*3<4||y+dy*3>13)return;
+  y+=dy*3;
+ }else{
+  if(y===13&&x===1&&dx<0){useJourneyGate();return}
+  const left=y===4?4:1,right=y===4?13:16;
+  if(x+dx<left||x+dx>right)return;x+=dx;
+ }
+ steps++;if(useJourneyGate())return;houseHint();render();
+}
+let houseArt;
+function drawHouse(){
+ if(houseArt){ctx.drawImage(houseArt,0,0);return}
+ const art=document.createElement('canvas');art.width=board.width;art.height=board.height;
+ const c=art.getContext('2d');
+ const box=(a,b,w,h,col,r=0)=>{c.fillStyle=col;c.beginPath();c.roundRect(a,b,w,h,r);c.fill()};
+ function poly(points,col){c.beginPath();points.forEach(([a,b],i)=>i?c.lineTo(a,b):c.moveTo(a,b));c.closePath();c.fillStyle=col;c.fill()}
+ const wood='#916649',oak='#c99b68',walnut='#705549';
+ function windowFrame(a,b,w=62,h=67){
+  box(a,b,w,h,wood,11);box(a+4,b+4,w-8,h-8,'#f3d7a1',9);box(a+8,b+8,w-16,h-16,'#9bc4bd',6);
+  poly([[a+9,b+h-14],[a+w*.48,b+h*.43],[a+w*.68,b+h*.6],[a+w-8,b+h*.46],[a+w-8,b+h-9],[a+9,b+h-9]],'#80a799');
+  box(a+w/2-2,b+7,4,h-14,'#fff1cd');box(a+7,b+h*.51,w-14,4,'#fff1cd');box(a-4,b+h-3,w+8,7,oak,2);
+ }
+ function books(a,b,count){
+  const colors=['#738f7c','#be745a','#8588a1','#cca155'];
+  for(let i=0;i<count;i++){const h=19+i%3*4;box(a+i*11,b-h,9,h,colors[i%4],1);box(a+i*11+2,b-h+4,5,2,'#f5deb8')}
+ }
+ function plant(a,b){
+  poly([[a-13,b-23],[a+13,b-23],[a+9,b],[a-9,b]],'#bc7b59');box(a-15,b-26,30,6,'#d29670',2);
+  for(const [u,v,tilt] of [[-8,-34,-.8],[7,-40,.5],[0,-49,-.1]]){c.fillStyle=tilt>0?'#7e9d75':'#588574';c.beginPath();c.ellipse(a+u,b+v,6,12,tilt,0,7);c.fill()}
+ }
+ const sky=c.createLinearGradient(0,0,0,720);sky.addColorStop(0,'#bad6d4');sky.addColorStop(.48,'#e9ecd5');sky.addColorStop(1,'#c8d6ae');c.fillStyle=sky;c.fillRect(0,0,864,720);
+ for(const [a,b] of [[48,104],[631,66],[745,155]]){box(a,b,75,10,'#edf2df',5);box(a+16,b-9,38,12,'#edf2df',6)}
+ // Exposed gable and the four storeys of the sketch.
+ poly([[15,226],[457,16],[849,226],[849,677],[15,677]],'#8f7259');
+ poly([[28,224],[457,31],[836,224],[836,241],[28,241]],'#f0d6a9');
+ for(let floor=1;floor<=3;floor++){
+  const top=240+(floor-1)*144;
+  box(27,top,810,141,['#f2dec1','#e1e6ca','#f2d4b3'][floor-1]);
+  box(511,top,12,142,oak);box(32,top+6,800,4,'#dec69f');
+ }
+ poly([[4,219],[455,5],[860,217],[851,232],[455,25],[14,234]],'#9d5d4c');
+ poly([[18,215],[454,11],[843,214],[839,217],[454,19],[21,221]],'#cc886b');
+ for(const base of [240,384,528,672]){
+  box(18,base-5,829,12,walnut);box(18,base-6,829,5,oak);
+  box(390,base-18,12,9,'#ab8560');
+ }
+ // Loft with books and a low daybed beneath the roof.
+ windowFrame(297,157,58,59);books(190,226,6);box(180,225,84,8,wood,2);
+ box(531,209,133,19,'#baa6b1',6);box(534,202,45,13,'#f7e9cb',5);box(528,227,140,7,wood);
+ // Bedroom and reading corner.
+ windowFrame(62,265);windowFrame(274,265);box(150,333,100,8,wood);books(156,333,7);
+ box(555,323,229,42,'#789b98',9);box(557,314,64,23,'#faf0d9',8);box(625,321,152,30,'#9eb6a0',5);
+ box(550,360,240,10,wood,2);box(550,307,8,68,wood,2);box(782,337,8,38,wood,2);
+ // Sitting room with a round table, chairs and a hanging light.
+ windowFrame(63,407);windowFrame(274,407);
+ box(588,475,119,11,wood,5);box(606,485,8,28,wood);box(682,485,8,28,wood);
+ for(const a of [550,715]){box(a,457,7,53,wood,2);box(a,481,42,8,oak);box(a+34,488,6,22,wood)}
+ box(643,393,3,26,wood);poly([[625,438],[636,418],[652,418],[663,438]],'#d8af64');plant(803,512);
+ // Downstairs hall, front door, and sofa.
+ box(48,568,50,98,wood,6);box(53,574,40,85,'#74978a',4);box(78,618,7,5,'#f6d689');
+ box(115,583,68,9,oak);books(120,583,5);plant(190,658);
+ box(559,599,215,48,'#90a898',10);box(564,625,205,28,'#acc1a6',6);
+ box(549,617,16,40,'#77978a',5);box(769,617,16,40,'#77978a',5);box(555,652,224,8,wood,3);
+ for(const foot of [240,384,528]){
+  // The staircase is centred on the same column used for changing floors.
+  for(let s=0;s<9;s++){const a=403+s*6,b=foot+126-s*15;box(a,b,43,9,wood);box(a,b,43,4,'#dfb47c')}
+  poly([[401,foot+122],[456,foot-13],[460,foot-11],[405,foot+125]],wood);
+ }
+ for(let i=0;i<4;i++){const a=i===0?535:30,b=4*48+48+i*144-(i===0?61:115);box(a,b,69,23,'#f9efdb',4);c.fillStyle='#695742';c.font='bold 15px "Microsoft YaHei",sans-serif';c.textAlign='center';c.fillText(roomFloors[i],a+34,b+17)}
+ box(0,680,864,40,'#b3c498');for(let i=0;i<46;i++)box((i*97)%858,687+(i*13)%25,5,3,'#99af86');
+ houseArt=art;ctx.drawImage(art,0,0);
+}
+// Each point is a place to land. The two vines offer different ways up.
+const landings=[
+ [58,938],[171,921],[278,875],[303,820],[279,755],[368,669],[388,612],
+ [480,639],[573,680],[656,710],[685,780],[619,839],[527,900],[414,923],
+ [307,570],[228,552],[150,523],[108,469],[178,423],[285,369],
+ [404,364],[504,342],[581,317],[653,291],[688,234],[657,191],
+ [547,190],[420,198],[310,199],[200,198],[130,151],[65,83]
+];
+const routes=[[0,1,2,3,4,5,6,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31],
+ [1,13,12,11,10,9,8,7,6],[8,23]];
+const neighbors=landings.map(()=>[]);
+for(const route of routes)for(let i=1;i<route.length;i++){
+ const a=route[i-1],b=route[i];neighbors[a].push(b);neighbors[b].push(a);
+}
+const cloudHint='金色光圈表示能跳到的位置。点光圈，或按对应方向键跳过去。';
+let cloudArt,flight=null,flightFrame=0;
+function cloudBackground(){
+ if(cloudArt)return cloudArt;
+ const art=document.createElement('canvas');art.width=720;art.height=980;const c=art.getContext('2d');
+ const box=(a,b,w,h,color,r=0)=>{c.fillStyle=color;c.beginPath();c.roundRect(a,b,w,h,r);c.fill()};
+ function path(pts,color){c.beginPath();pts.forEach(([a,b],i)=>i?c.lineTo(a,b):c.moveTo(a,b));c.closePath();c.fillStyle=color;c.fill()}
+ function oval(a,b,rx,ry,color,rot=0){c.fillStyle=color;c.beginPath();c.ellipse(a,b,rx,ry,rot,0,Math.PI*2);c.fill()}
+ function ridge(base,height,color,step){
+  const pts=[[0,980],[0,base]];for(let i=0;i<=720;i+=step)pts.push([i,base+Math.sin(i*.009)*height-Math.abs(Math.cos(i*.018))*height]);pts.push([720,base],[720,980]);path(pts,color);
+ }
+ const sky=c.createLinearGradient(0,0,0,980);sky.addColorStop(0,'#9bd1cf');sky.addColorStop(.48,'#f4e6bd');sky.addColorStop(1,'#b5cdb7');c.fillStyle=sky;c.fillRect(0,0,720,980);
+ oval(540,79,42,42,'#ffeac0');
+ for(const [a,b,w] of [[130,56,80],[584,112,94],[52,285,110],[382,250,71],[456,493,88],[86,686,94],[540,798,86]]){
+  box(a,b,w,13,'#f8f4dc',7);box(a+w*.2,b-10,w*.47,20,'#f8f4dc',10);
+ }
+ ridge(606,89,'#c3d6c6',30);ridge(787,116,'#a6c5b3',35);ridge(958,77,'#88ad97',25);
+ function ledge(a,b,w,h){
+  path([[a,b],[a+w,b],[a+w-8,b+h*.55],[a+w*.77,b+h*.69],[a+w*.62,b+h],[a+w*.38,b+h*.78],[a+9,b+h*.63]],'#927657');
+  path([[a+5,b+4],[a+w-8,b+4],[a+w*.84,b+h*.41],[a+w*.59,b+h*.59],[a+w*.28,b+h*.45],[a+10,b+h*.52]],'#c5a277');
+  box(a,b-2,w,10,'#638b64',4);box(a+2,b-4,w-4,6,'#9dbd7c',3);
+  for(let k=16;k<w-8;k+=27)box(a+k,b+12,8,3,'#ddbd89',1);
+ }
+ function vine(ax,ay,bx,by,bend){
+  c.beginPath();c.moveTo(ax,ay);c.bezierCurveTo(ax+bend,ay-65,bx+bend,by+75,bx,by);c.strokeStyle='#628e69';c.lineWidth=12;c.stroke();c.strokeStyle='#a7bc79';c.lineWidth=4;c.stroke();
+  for(let n=1;n<10;n++){
+   const t=n/10,s=1-t,u=s*s*s*ax+3*s*s*t*(ax+bend)+3*s*t*t*(bx+bend)+t*t*t*bx,v=s*s*s*ay+3*s*s*t*(ay-65)+3*s*t*t*(by+75)+t*t*t*by;
+   const side=n%2?1:-1;oval(u+side*9,v,13,5,'#749a69',-side*.54);
+  }
+ }
+ vine(279,763,388,617,20);vine(582,679,653,297,57);
+ ledge(-7,938,750,85);ledge(218,755,111,29);ledge(365,612,47,26);
+ ledge(401,680,233,38);ledge(-13,552,276,40);ledge(170,369,521,44);
+ ledge(-10,198,686,38);ledge(0,83,97,116);
+ // An observatory sits on the high terrace of the original drawing.
+ box(201,298,118,68,'#eecb98',3);box(198,354,126,10,'#ad8365',2);
+ path([[190,302],[264,231],[330,302]],'#b46352');path([[203,293],[263,238],[316,293]],'#ce8770');
+ oval(264,275,10,10,'#eed49b');oval(264,275,6,6,'#6e9694');box(251,327,25,37,'#76675a',10);
+ for(const a of [193,310]){box(a,324,19,39,'#dbb282');path([[a-3,326],[a+9,307],[a+22,326]],'#a26b5b')}
+ function bloom(a,b){
+  box(a-16,b-23,32,23,'#ae735a',3);box(a-19,b-27,38,8,'#d39a72',3);
+  box(a-3,b-59,6,33,'#5f8560');oval(a-10,b-40,11,5,'#76a26c',.55);oval(a+10,b-47,11,5,'#76a26c',-.65);
+  oval(a,b-69,21,20,'#aa5c63',-.13);path([[a-21,b-72],[a+20,b-78],[a+15,b-66],[a-16,b-63]],'#643e50');
+  for(let k=0;k<4;k++)path([[a-15+k*8,b-72-k],[a-9+k*8,b-73-k],[a-12+k*8,b-66-k]],'#ffdfaa');
+  oval(a-4,b-82,4,3,'#efad91');
+ }
+ bloom(183,549);bloom(550,677);
+ const slabs=new Set([0,4,6,8,15,19,20,25,26,27,28,29,31,12,13,1]);
+ for(let i=0;i<landings.length;i++){
+  const [a,b]=landings[i];
+  if([1,12,13].includes(i)){box(a-10,b+3,20,938-b,'#ae9979',2);ledge(a-24,b,48,13)}
+  else if(!slabs.has(i)){ledge(a-18,b,36,21)}
+ }
+ for(const i of [3,17,24]){
+  const [a,b]=landings[i];box(a-12,b+1,24,22,'#c99a4e',3);c.font='bold 19px Georgia';c.fillStyle='#fff0b4';c.textAlign='center';c.fillText('?',a,b+18);
+ }
+ function marker(a,b,word){box(a-25,b-34,50,22,'#f8edca',4);box(a-2,b-12,4,12,'#937357');c.textAlign='center';c.fillStyle='#536754';c.font='bold 15px system-ui';c.fillText(word,a,b-18)}
+ marker(23,937,'入口');box(43,29,39,55,'#73617b',16);box(49,36,27,47,'#a389a1',12);marker(105,81,'出口');
+ cloudArt=art;return art;
+}
+function drawCloud(){
+ ctx.drawImage(cloudBackground(),0,0);
+ for(const index of neighbors[x]){
+  const [a,b]=landings[index];ctx.beginPath();ctx.ellipse(a,b-3,20,7,0,0,Math.PI*2);ctx.fillStyle='#ffe988';ctx.fill();ctx.strokeStyle='#986729';ctx.lineWidth=2;ctx.stroke();
+ }
+}
+function cloudJump(target){
+ if(scene!=='cloud'||won||flight||!neighbors[x].includes(target))return;
+ const [ax,ay]=landings[x],[bx,by]=landings[target],startTime=performance.now();
+ const duration=matchMedia('(prefers-reduced-motion: reduce)').matches?0:Math.min(650,280+Math.abs(by-ay));
+ function frame(time){
+  const t=duration?Math.min(1,(time-startTime)/duration):1;
+  flight=[ax+(bx-ax)*t,ay+(by-ay)*t-Math.sin(t*Math.PI)*Math.min(50,Math.hypot(ax-bx,ay-by)*.3)];
+  if(t<1){render();flightFrame=requestAnimationFrame(frame);return}
+  flight=null;x=target;steps++;render();
+  useJourneyGate();
+ }
+ frame(startTime);
+}
+function cloudDirection(dx,dy){
+ const [ax,ay]=landings[x];let best=-1,score=.28;
+ for(const target of neighbors[x]){
+  const [bx,by]=landings[target],vx=bx-ax,vy=by-ay,dot=(dx*vx+dy*vy)/Math.hypot(vx,vy);
+  if(dot>score){score=dot;best=target}
+ }
+ if(best>=0)cloudJump(best);
+}
+board.addEventListener('click',e=>{
+ if(scene!=='cloud'||won)return;
+ const r=board.getBoundingClientRect(),px=(e.clientX-r.left)*720/r.width,py=(e.clientY-r.top)*980/r.height;
+ let best=-1,distance=40;for(const n of neighbors[x]){const [a,b]=landings[n],d=Math.hypot(a-px,b-py);if(d<distance){best=n;distance=d}}
+ if(best>=0)cloudJump(best);
+});
+const dadWidth=960,dadHeight=600,dadStride=8,dadGoal=[680,248];
+const dadPaths=new Path2D();
+dadPaths.moveTo(88,528);dadPaths.bezierCurveTo(61,447,154,326,219,246);
+dadPaths.bezierCurveTo(285,170,375,226,457,181);
+// A shrinking ellipse winds inward like the pen line on the hand-drawn plan.
+for(let i=0;i<=420;i++){
+ const t=i/420,angle=-2.86+t*Math.PI*3.5,radius=232-t*194;
+ dadPaths.lineTo(680+Math.cos(angle)*radius,248+Math.sin(angle)*radius*.97);
+}
+dadPaths.quadraticCurveTo(662,279,...dadGoal);
+// The low loop surrounds the island on the left and ends below the spiral.
+dadPaths.moveTo(86,464);dadPaths.bezierCurveTo(115,533,207,564,298,543);
+dadPaths.bezierCurveTo(409,518,506,563,579,510);
+dadPaths.bezierCurveTo(666,457,803,514,861,405);
+dadPaths.moveTo(515,535);dadPaths.bezierCurveTo(528,447,423,381,342,378);
+dadPaths.bezierCurveTo(236,368,204,467,189,543);
+dadPaths.moveTo(257,213);dadPaths.bezierCurveTo(220,160,160,145,112,156);
+let dadArt,dadWalkable,dadPointer=null,dadPointerTimer;
+function buildDadMap(){
+ const art=document.createElement('canvas');art.width=dadWidth;art.height=dadHeight;
+ const c=art.getContext('2d');c.lineJoin=c.lineCap='round';
+ c.lineWidth=32;dadWalkable=new Uint8Array(120*75);
+ for(let row=0;row<75;row++)for(let col=0;col<120;col++)
+  dadWalkable[row*120+col]=Number(c.isPointInStroke(dadPaths,col*dadStride,row*dadStride));
+ const box=(a,b,w,h,color,r=0)=>{c.fillStyle=color;c.beginPath();c.roundRect(a,b,w,h,r);c.fill()};
+ const oval=(a,b,u,v,color)=>{c.fillStyle=color;c.beginPath();c.ellipse(a,b,u,v,0,0,Math.PI*2);c.fill()};
+ function contour(path,color,width){c.strokeStyle=color;c.lineWidth=width;c.stroke(path)}
+ function plaque(a,b,name){
+  c.font='bold 17px "Microsoft YaHei",sans-serif';const w=c.measureText(name).width+22;
+  box(a-w/2+2,b+2,w,28,'#98997b',5);box(a-w/2,b,w,27,'#fff3d4',5);
+  c.fillStyle='#4e5543';c.textAlign='center';c.fillText(name,a,b+19);
+ }
+ const wash=c.createLinearGradient(0,0,960,600);wash.addColorStop(0,'#d4dcb8');wash.addColorStop(.55,'#b8cdad');wash.addColorStop(1,'#ced4b0');c.fillStyle=wash;c.fillRect(0,0,960,600);
+ for(let i=0;i<990;i++){const a=(i*173+i%9*23)%960,b=(i*83+i%13*31)%600;box(a,b,3+i%4,2,'#a5bb99',1)}
+ function tree(a,b,r){
+  oval(a+4,b+7,r+1,r*.71,'#a3b695');oval(a,b,r,r*.86,'#65856b');oval(a-3,b-4,r*.82,r*.68,'#85a283');oval(a-6,b-6,r*.44,r*.37,'#a5ba91');
+ }
+ for(const [a,b] of [[37,310],[54,339],[51,379],[44,40],[150,32],[177,64],[354,95],[385,69],[903,39],[926,71],[929,185],[912,510],[871,536],[720,559],[475,350],[139,242]])tree(a,b,14+(a%9));
+ // A striped shelter and a little island echo the shapes at the left of the sketch.
+ box(39,41,112,107,'#9f9e83',7);box(33,33,111,108,'#d6bb96',6);
+ for(let k=0;k<6;k++)box(34+k*18,34,11,100,k%2?'#bc997e':'#c9a087',3);
+ box(26,31,125,8,'#8c7667',3);box(27,132,123,10,'#876f60',3);
+ oval(318,458,62,34,'#95ac91');oval(314,453,61,34,'#d5dfbd');oval(311,450,52,27,'#92b7a9');oval(306,447,45,21,'#a9c9b9');
+ for(const [a,b] of [[291,446],[320,457],[337,439]]){oval(a,b,7,3,'#779e83');oval(a+3,b-2,3,2,'#ecd4aa')}
+ contour(dadPaths,'#7f9079',55);contour(dadPaths,'#b9bc97',51);contour(dadPaths,'#f0dfb9',45);contour(dadPaths,'#f6e9ce',33);
+ c.setLineDash([2,16]);contour(dadPaths,'#d8c7a3',2);c.setLineDash([]);
+ function arch(a,b){
+  box(a-25,b-19,7,36,'#806d56',2);box(a+18,b-19,7,36,'#806d56',2);box(a-29,b-25,58,10,'#a68260',3);box(a-31,b-28,62,5,'#665b50',2);
+ }
+ arch(88,527);plaque(89,552,'入口');
+ for(const [a,b] of [[496,94],[829,319],[429,496],[587,189],[752,100]]){
+  c.save();c.translate(a,b);c.rotate(.24);box(-10,-10,20,20,'#879681',4);box(-8,-9,16,16,'#d6c5a4',3);box(-4,-5,8,8,'#9f96a4',2);c.restore();
+ }
+ oval(680,253,20,7,'#b0a28a');
+ stamp(c,['...hhhh...','..hhahhh..','..affffa..','..hghhgh..','...fuuf...','....ff....','..vjwwjv..','.fvjjjjvf.','...jjjj...','...bbbb...','...b..b...','..hh..hh..'],{h:'#513e37',a:'#705647',f:'#efbd8f',g:'#342f38',u:'#dba278',w:'#fff0cb',j:'#687d92',v:'#8499a3',b:'#514c55'},665,217,3);
+ plaque(726,215,'爸爸');
+ dadArt=art;
+}
+function walkDad(dx,dy){
+ const a=x+dx*dadStride,b=y+dy*dadStride;
+ if(won||a<0||b<0||a>=dadWidth||b>=dadHeight||!dadWalkable[b/dadStride*120+a/dadStride])return false;
+ x=a;y=b;steps++;render();
+ useJourneyGate();
+ return true;
+}
+function stopDadPointer(){clearInterval(dadPointerTimer);dadPointer=null}
+function steerDad(e){
+ const r=board.getBoundingClientRect();dadPointer=[(e.clientX-r.left)*dadWidth/r.width,(e.clientY-r.top)*dadHeight/r.height];
+}
+function followDadPointer(){
+ if(!dadPointer||won)return;
+ const dx=dadPointer[0]-x,dy=dadPointer[1]-y,ax=Math.abs(dx),ay=Math.abs(dy);
+ if(ax<6&&ay<6)return;
+ const horizontal=()=>ax>=6&&walkDad(Math.sign(dx),0),vertical=()=>ay>=6&&walkDad(0,Math.sign(dy));
+ if(ax>=ay){if(!horizontal())vertical()}else if(!vertical())horizontal();
+}
+board.addEventListener('pointerdown',e=>{
+ if(scene!=='dad'||won||!e.isPrimary||e.button!==0)return;
+ board.setPointerCapture(e.pointerId);stopDadPointer();steerDad(e);followDadPointer();
+ if(scene==='dad'&&!won)dadPointerTimer=setInterval(followDadPointer,48);
+});
+board.addEventListener('pointermove',e=>{if(dadPointer&&e.isPrimary)steerDad(e)});
+board.addEventListener('lostpointercapture',stopDadPointer);
+window.addEventListener('blur',stopDadPointer);
+function render(){
+ if(scene==='dad'){if(!dadArt)buildDadMap();ctx.drawImage(dadArt,0,0)}else
+ if(scene==='cloud')drawCloud();else
+ if(scene==='house')drawHouse();else if(scene==='district')drawDistrict();else if(scene==='night')drawNight();else if(scene==='coins')drawCoins();else if(scene==='valley')drawValley();else drawGarden();
+ const [cx,feet]=scene==='dad'?[x,y]:scene==='cloud'?(flight??landings[x]):[x*size+24,y*size+42],cy=feet-18;
+ drawJourneyGates();
+ if(scene==='dad'){ctx.drawImage(dadArt,664,217,33,36,664,217,33,36)}
+ if(scene==='district'){ctx.beginPath();ctx.arc(cx,cy,22,0,2*Math.PI);ctx.fillStyle='#fff9e6';ctx.fill();ctx.strokeStyle='#28796d';ctx.lineWidth=4;ctx.stroke()}
+ rect(ctx,'#b79e75',cx-13,cy+15,26,4);
+ if(photo){ctx.save();ctx.beginPath();ctx.arc(cx,cy,19,0,2*Math.PI);ctx.clip();ctx.drawImage(photo,cx-19,cy-19,38,38);ctx.restore();ctx.strokeStyle='#fff9e5';ctx.lineWidth=3;ctx.stroke()}
+ else{ctx.imageSmoothingEnabled=false;ctx.drawImage(girl,cx-16,cy-18,32,36)}
+ $('#steps').textContent=String(steps).padStart(3,'0');
+}
+function moveCoins(dx,dy){
+ const nx=x+dx,ny=y+dy,tile=coinMap[ny]?.[nx];
+ if(!tile||tile==='#')return;
+ x=nx;y=ny;steps++;
+ if(tile==='R'){location.hash='valley';return}
+ const index=y*15+x;
+ if(tile==='o'&&!collected.has(index)){
+  collected.add(index);const pickup=$('#pickup');
+  pickup.style.left=((x+.5)/15*100)+'%';pickup.style.top=((y+.25)/11*100)+'%';
+  pickup.classList.remove('spark');void pickup.offsetWidth;pickup.classList.add('spark');
+ }
+ const remaining=coinTotal-collected.size;
+ $('#coinCount').textContent='金币 '+collected.size+' / '+coinTotal;
+ $('#valleyLegend').textContent=remaining===0?'金币集齐了！去右下角开宝箱。':tile==='T'?'宝箱还差 '+remaining+' 枚金币才能打开。':'走进左上角的紫色传送门可返回山谷。';
+ render();
+ if(tile==='T'&&remaining===0){
+  won=true;showWin();
+ }
+}
+function showWin(){
+ $('.win-box strong').textContent=scene==='coins'?'宝箱打开啦！':'到啦！';
+ $('#result').textContent=scene==='coins'?'你用 '+steps+' 步收集了全部 '+coinTotal+' 枚金币。':'你用 '+steps+' 步找到了红旗。';
+ if(scene==='night'){
+  $('.win-box strong').textContent=hearts?'庭院亮起来了！':'提灯熄灭了';
+  $('#result').textContent=hearts?'你赶走了全部僵尸。':'休息一下，再来守护庭院吧。';
+ }
+ if(scene==='garden'){$('.win-box strong').textContent='全程通关！';$('#result').textContent='小满穿过最后一扇门，走完了五张地图。'}
+ $('.win').hidden=false;$('#again').focus();
+}
+function startBattle(){
+ zombies=spawns.map(([x,y])=>({x,y}));hearts=3;battleTurn=0;steps=0;won=false;[x,y]=pages.night[3];
+ $('#valleyLegend').textContent='每行动两次，僵尸就靠近一步。左边的紫色门通往小屋。';
+ updateBattleHud();
+}
+function updateBattleHud(){
+ $('#battleHud').textContent='生命 '+hearts+'/3 · 僵尸 '+zombies.length;
+}
+// Distances along walkable tiles guide both the lantern and the zombies.
+function nightDistances(){
+ const distance=new Map([[y*15+x,0]]),queue=[[x,y]];
+ for(const [a,b] of queue){
+  for(const [dx,dy] of Object.values(directions)){
+   const nx=a+dx,ny=b+dy,index=ny*15+nx,tile=courtyard[ny]?.[nx];
+   if(tile!=='.'||distance.has(index))continue;
+   distance.set(index,distance.get(b*15+a)+1);queue.push([nx,ny]);
+  }
+ }
+ return distance;
+}
+function battleAction(dx,dy){
+ if(won||scene!=='night')return;
+ const attacking=dx===0&&dy===0;
+ if(!attacking){
+  const nx=x+dx,ny=y+dy,tile=courtyard[ny]?.[nx];
+  if(tile==='R'){location.hash='valley';return}
+  if(tile!=='.')return;
+  if(zombies.some(z=>z.x===nx&&z.y===ny)){$('#valleyLegend').textContent='僵尸挡住了路，举起提灯攻击！';return}
+  x=nx;y=ny;steps++;
+ }
+ const distances=nightDistances();let message='';
+ if(attacking){
+  const before=zombies.length;
+  zombies=zombies.filter(z=>distances.get(z.y*15+z.x)>2);
+  message=before===zombies.length?'灯光扫过石路，附近没有僵尸。':'灯光击退了 '+(before-zombies.length)+' 只僵尸！';
+  const pulse=$('#pulse');pulse.style.left=((x+.5)/15*100)+'%';pulse.style.top=((y+.5)/11*100)+'%';
+  pulse.classList.remove('glow');void pulse.offsetWidth;pulse.classList.add('glow');
+ }
+ if(++battleTurn%2===0){
+  let hit=false;
+  for(const z of zombies){
+   const d=distances.get(z.y*15+z.x);if(d===1){hit=true;continue}
+   for(const [sx,sy] of Object.values(directions)){
+    const nx=z.x+sx,ny=z.y+sy;
+    if(distances.get(ny*15+nx)===d-1&&!zombies.some(other=>other.x===nx&&other.y===ny)){z.x=nx;z.y=ny;break}
+   }
+  }
+  if(hit){hearts--;message+=' 僵尸碰到了你，失去一颗心。'}
+ }
+ $('#valleyLegend').textContent=message||'留意靠近的僵尸，两格内就能用提灯攻击。';
+ updateBattleHud();render();
+ if(!hearts||!zombies.length){won=true;showWin()}
+}
+function move(key){
+ if(won)return;
+ const [dx,dy]=directions[key];
+ if(scene==='dad'){stopDadPointer();walkDad(dx,dy);return}
+ if(scene==='cloud'){cloudDirection(dx,dy);return}
+ if(scene==='house'){walkHouse(dx,dy);return}
+ if(scene==='district'){clearInterval(walkTimer);walkDistrict(dx,dy);return}
+ if(scene==='night'){battleAction(dx,dy);return}
+ if(scene==='coins'){moveCoins(dx,dy);return}
+ if(scene==='valley'){
+  const tile=valley[y+dy]?.[x+dx];
+  if(!tile||'HS~^'.includes(tile))return;
+  if(tile==='D'&&!hasKey&&!opened){$('#valleyLegend').textContent='门锁着，先去小屋东北边找金钥匙。';return}
+  x+=dx;y+=dy;steps++;
+  if(tile==='G'){location.hash='garden';return}
+  if(tile==='M'){location.hash='coins';return}
+  if(tile==='B'){x=13;y=9}
+  if(tile==='C'){x=2;y=9}
+  if(tile==='K')hasKey=true;
+  if(tile==='D'){opened=true;location.hash='night';return}
+  updateValleyHint();render();return;
+ }
+ if(map[y+dy]?.[x+dx]!=='.')return;
+ x+=dx;y+=dy;steps++;render();
+ if(useJourneyGate())return;
+ if(x===gardenGate[0]&&y===gardenGate[1]){location.hash='valley';return}
+}
+function updateValleyHint(){
+ $('#valleyLegend').textContent=opened?'走进小屋正门，可再次前往月光庭院打僵尸。':hasKey?'已拿到金钥匙！从小屋南侧走进正门，前往月光庭院。':'找到金钥匙，打开小屋，去月光庭院打僵尸。② 和 ③ 号门可以互通。';
+}
+function switchPage(){
+ const hash=location.hash.slice(1),next=Object.hasOwn(pages,hash)?hash:'dad';
+ if(next===scene)return;
+ const previous=scene;if(previous)saves[previous]={x,y,steps,won};scene=next;
+ clearInterval(walkTimer);const district=scene==='district';
+ const house=scene==='house';
+ const cloud=scene==='cloud';cancelAnimationFrame(flightFrame);flight=null;
+ board.width=district||house?districtCols*size:720;board.height=district?districtRows*size:house?720:cloud?980:528;
+ const dad=scene==='dad';stopDadPointer();document.body.classList.toggle('dad-world',dad);
+ if(dad){board.width=dadWidth;board.height=dadHeight}
+ document.body.classList.toggle('cloud-world',cloud);
+ document.body.classList.toggle('district-world',district);
+ const stage=journey.indexOf(scene),oldStage=journey.indexOf(previous);
+ $('#stageNumber').hidden=stage<0;$('#stageNumber').textContent='第 '+(stage+1)+' / 5 关';
+ const [title,label,intro,entry]=pages[scene];
+ ({x,y,steps,won}=saves[scene]??{x:entry[0],y:entry[1],steps:0,won:false});
+ if(stage>=0&&(!previous||oldStage>=0)){
+  [x,y]=gates[scene][oldStage===stage+1?1:0];won=false;
+ }
+ if(scene==='valley'){[x,y]=previous==='coins'?[11,1]:valleyEntry}
+ if(scene==='valley'&&previous==='night'){[x,y]=[4,10];opened=true}
+ if(scene==='night')startBattle();
+ if(scene==='coins'&&coinMap[y][x]==='R')[x,y]=entry;
+ $('h1').textContent=document.title=title;
+ const destination=stage===4?'全程终点':stage>=0?pages[journey[stage+1]][0]:'';
+ $('#intro').textContent=intro;
+ $('#journeyLegend').style.display=stage>=0?'flex':'none';
+ if(stage>=0){
+  $('#entryLabel').textContent=stage?'返回'+pages[journey[stage-1]][0]:'旅程起点';
+  $('#exitLabel').textContent=stage===4?'全程终点':'前往'+destination;
+ }
+ $('.board-panel h2').textContent=label;board.setAttribute('aria-label',title+'。'+intro);
+ $('#gardenLegend').style.display=scene==='garden'?'flex':'none';$('#valleyLegend').style.display=scene==='garden'?'none':'flex';
+ document.body.classList.toggle('coin-world',scene==='coins');
+ $('#coinCount').hidden=scene!=='coins';$('#leaveCoins').hidden=scene!=='coins'&&scene!=='night';$('#pickup').classList.remove('spark');
+ $('#again').textContent=scene==='garden'?'从第一关再玩一次':'再玩一次';
+ document.body.classList.toggle('night-world',scene==='night');
+ $('#attack').hidden=$('#battleHud').hidden=scene!=='night';$('#pulse').classList.remove('glow');
+ if(scene==='night')$('#attack').focus({preventScroll:true});
+ $('#coinCount').textContent='金币 '+collected.size+' / '+coinTotal;
+ $('.win').hidden=!won;if(won)showWin();
+ $('.field').classList.remove('travel');void board.offsetWidth;$('.field').classList.add('travel');
+ if(scene==='coins')$('#valleyLegend').textContent=collected.size===coinTotal?'金币集齐了！去右下角开宝箱。':'走进左上角的紫色传送门可返回山谷。';
+ else if(scene==='valley')updateValleyHint();
+ else if(district)$('#valleyLegend').textContent='点击楼栋走到楼前。点击10号楼，可以进屋探索。';
+ else if(house)houseHint();
+ else if(cloud)$('#valleyLegend').textContent=cloudHint;
+ else if(dad)$('#valleyLegend').textContent='用方向键移动，或按住地图沿浅色小路拖动。';
+ render();
+}
+window.addEventListener('hashchange',switchPage);
+function reset(){
+ stopDadPointer();
+ cancelAnimationFrame(flightFrame);flight=null;
+ clearInterval(walkTimer);
+ [x,y]=gates[scene]?.[0]??pages[scene][3];steps=0;won=false;$('.win').hidden=true;
+ if(scene==='house')houseHint();
+ if(scene==='valley'){hasKey=false;opened=false;updateValleyHint()}
+ if(scene==='night'){startBattle();$('#attack').focus({preventScroll:true})}
+ if(scene==='coins'){collected.clear();$('#coinCount').textContent='金币 0 / '+coinTotal;$('#valleyLegend').textContent='走进左上角的紫色传送门可返回山谷。';$('#pickup').classList.remove('spark')}
+ render();
+}
+document.addEventListener('keydown',e=>{if(Object.hasOwn(directions,e.key)&&!e.altKey&&!e.ctrlKey&&!e.metaKey){e.preventDefault();move(e.key)}});
+document.addEventListener('keydown',e=>{
+ if(scene==='night'&&!won&&e.code==='Space'&&!e.altKey&&!e.ctrlKey&&!e.metaKey&&!(e.target.closest?.('button')&&e.target.id!=='attack'&&!e.target.hasAttribute('data-dir'))){
+  e.preventDefault();if(!e.repeat)battleAction(0,0);
+ }
+});
+$('#attack').onclick=()=>battleAction(0,0);
+document.querySelectorAll('[data-dir]').forEach(btn=>btn.onclick=()=>move(btn.dataset.dir));
+$('#reset').onclick=reset;$('#again').onclick=()=>{
+ if(scene==='garden'&&won){
+  reset();for(const k of Object.keys(saves))delete saves[k];
+  hasKey=false;opened=false;collected.clear();location.hash='dad';switchPage();reset();return;
+ }
+ reset();if(scene!=='night')$('#reset').focus();
+};
+$('#choose').onclick=()=>$('#file').click();
+$('#leaveCoins').onclick=()=>{location.hash='valley'};
+let selection=0;
+$('#file').onchange=async e=>{
+ const file=e.target.files[0];if(!file)return;
+ e.target.value='';const token=++selection,url=URL.createObjectURL(file);
+ try{
+  const img=new Image();img.src=url;await img.decode();if(token!==selection)return;
+  const side=Math.min(img.naturalWidth,img.naturalHeight);
+  const crop=document.createElement('canvas');crop.width=crop.height=144;
+  crop.getContext('2d').drawImage(img,(img.naturalWidth-side)/2,(img.naturalHeight-side)/2,side,side,0,0,144,144);
+  $('#portrait').src=crop.toDataURL();$('#portrait').className='photo';photo=crop;$('#fileHint').textContent='已换上你的图片';render();
+ }catch{if(token===selection)$('#fileHint').textContent='无法读取图片，请换一张试试。'}
+ finally{URL.revokeObjectURL(url)}
+};
+switchPage();render();
+</script>
+</html>

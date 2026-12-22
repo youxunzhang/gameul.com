@@ -58,8 +58,9 @@
     ]
   },
   "newPicks": {
-    "title": "New & Independent Games",
+    "title": "New & Featured Games",
     "slugs": [
+      "super-mario-bros",
       "little-city",
       "saltline",
       "starry-nightrider",
