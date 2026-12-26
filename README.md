@@ -59,24 +59,20 @@ when updating either URL.
 ## Maze Game collection
 
 `/categories/maze-games/` is linked from the main navigation, homepage and footer.
-It contains five local scenes: Dad's Maze, Cloud Vine Platforms, Neighborhood
-Map, Building Exploration and Garden Maze. Each has a separate guide URL.
+The seven scenes have individual guide URLs and follow this order: Dad's Maze,
+Cloud Vine Platforms, Neighborhood Map, Building Exploration, Baoxin's School
+Day, Baoxin's Food Maze and Garden Maze.
 
-The six supplied HTML files are copied into `assets/games/xiaoman-maze/`.
-`index.html` contains the original 花园迷宫 game; the other five files remain
-entry aliases. 开始游戏 and 爸爸迷宫 both select `#dad`, so the collection keeps
-one Dad's Maze card and a separate Start journey button. No duplicate guide is
-created for the start alias. Original connected gates and avatar selection are
-preserved; the game needs no external assets or access to the source D: drive.
-`avatar.png` is the supplied default character image, shared by all scenes.
-Players can still choose their own local image; a pending default-image load
-does not overwrite their choice.
+The eight supplied HTML files are integrated into `assets/games/xiaoman-maze/`.
+`index.html` runs the shared game from 花园迷宫.html. The other seven files
+open their scenes in that player. 开始游戏 and 爸爸迷宫 both select `#dad`.
+The player uses the site's `avatar.png` as the default character image and
+supports choosing a replacement from the player's device.
 
 These entries use `gameType: "local-iframe"` and a scene hash in `embedUrl`.
 `assets/js/local-game.js` fits the iframe to its contents and offers keyboard
-focus. Raw game assets carry `noindex, follow`; the five guide pages and the
-collection are included in the sitemap. Update the copied source when revising
-the game, then rebuild and check as usual.
+focus. The raw player and its aliases carry `noindex, follow`. The collection
+and all seven guide pages are included in the sitemap.
 
 `data/collections.json` records the popular-game picks, their source and
 the date checked. The selection combines entries from Poki's "Popular this week"

@@ -20,7 +20,7 @@ const activeCategories = categoryDefinitions.filter(category => categories.inclu
 for (const category of categories) {
   if (!activeCategories.some(item => item.name === category)) throw new Error(`Missing category definition: ${category}`);
 }
-const today = '2026-12-22';
+const today = '2026-12-26';
 const siteUrl = 'https://gameul.com';
 const previousSitemap = fs.existsSync(path.join(root, 'sitemap.xml')) ? fs.readFileSync(path.join(root, 'sitemap.xml'), 'utf8') : '';
 const previousDates = new Map([...previousSitemap.matchAll(/<url><loc>(.*?)<\/loc><lastmod>(.*?)<\/lastmod>/g)].map(match => [match[1], match[2]]));
@@ -229,7 +229,7 @@ write('index.html', documentPage({
 
       ${categoryLinks()}
       ${newGames.length ? `<section class="independent-section" aria-labelledby="independent-title"><header class="section-header"><div><h2 id="independent-title">${escapeHtml(collections.newPicks.title)}</h2><p>Discover new worlds, art experiences and indie browser games.</p></div>${fableGames.length ? `<a class="button secondary" href="${fableUrl(1)}">Explore all ${fableGames.length} community picks →</a>` : ''}</header><div class="home-collection home-collection-independent">${newGames.map((game, index) => portalCard(game, index < 2 ? 'is-eager' : '')).join('')}</div></section>` : ''}
-      <section class="independent-section" aria-labelledby="maze-collection-title"><header class="section-header"><div><h2 id="maze-collection-title">Maze Game · 小满的迷宫之旅</h2><p>Five connected scenes, from a spiral garden to cloud platforms and neighborhood exploration.</p></div><a class="button secondary" href="/categories/maze-games/">Choose a maze →</a></header><div class="home-collection home-collection-independent">${mazeGames.map(game => portalCard(game)).join('')}</div></section>
+      <section class="independent-section" aria-labelledby="maze-collection-title"><header class="section-header"><div><h2 id="maze-collection-title">Maze Game · 小满的迷宫之旅</h2><p>${mazeGames.length} connected scenes, including a school day and a food maze.</p></div><a class="button secondary" href="/categories/maze-games/">Choose a maze →</a></header><div class="home-collection home-collection-independent">${mazeGames.map(game => portalCard(game)).join('')}</div></section>
       <section class="home-collection home-collection-popular" id="popular-online-games" aria-labelledby="popular-collection-title">
         <a class="collection-lead collection-popular" href="/categories/popular-games/">
           <div><span>${popularGames.length} picks · Ready for your next break</span><h2 id="popular-collection-title">Popular Online Games</h2><strong>Explore all ${popularGames.length} games</strong></div>
@@ -299,7 +299,7 @@ write('games.html', documentPage({
 }));
 
 function categoryPage(category) {
-  const mazeStart = category.name === 'Maze' ? '<section class="content-card maze-journey-intro"><h2>开始游戏 · Start the complete journey</h2><p>Begin at Dad’s Maze and follow the gates through five connected stages, or choose any scene below to explore at your own pace.</p><a class="button" href="/games/dad-maze/#play-game">开始游戏 / Start journey →</a><p>爸爸迷宫 → 云藤跳台 → 小区地图 → 楼房探险 → 花园迷宫</p></section>' : '';
+  const mazeStart = category.name === 'Maze' ? `<section class="content-card maze-journey-intro"><h2>开始游戏 · Start the complete journey</h2><p>Begin at Dad’s Maze and follow the route through ${mazeGames.length} connected stages, or choose a starting scene below.</p><a class="button" href="/games/dad-maze/#play-game">开始游戏 / Start journey →</a><p>${mazeGames.map(game => escapeHtml(game.title)).join(' → ')}</p></section>` : '';
   const categoryGames = games.filter(game => game.category === category.name);
   const canonical = categoryUrl(category.name);
   const title = categoryTitle(category.name);
@@ -315,7 +315,7 @@ function categoryPage(category) {
       '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description, url: siteUrl + canonical,
       isPartOf: { '@type': 'WebSite', name: 'Gameul', url: siteUrl + '/' }
     }],
-    body: `<div class="container"><header class="page-hero"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / ${escapeHtml(title)}</nav><p class="eyebrow">Game category</p><h1>${category.name === "3D Experiences" ? escapeHtml(title) : "Free Online " + escapeHtml(title)}</h1><p>${escapeHtml(category.intro)} ${category.name === 'Maze' ? 'Choose a scene below to play directly in your browser.' : 'Choose a game for its controls and play options. Gameul originals play here; provider links open on the named platform.'}</p></header>${mazeStart}<section class="section compact" aria-labelledby="category-games"><div class="section-header"><div><h2 id="category-games">Choose a game</h2><p>${categoryGames.length} ${category.name.toLowerCase()} ${categoryGames.length === 1 ? 'game' : 'games'} to explore.</p></div></div><div class="game-grid">${categoryGames.map(card).join('')}</div></section><section class="section compact"><div class="content-card"><h2>Choosing a ${category.name.toLowerCase()} game</h2><p>${escapeHtml(category.guide)}</p><h3>Where do these games run?</h3><p>${category.name === 'Maze' ? 'All five scenes play on this website. Use a keyboard, the displayed direction buttons or the scene’s mouse and touch controls.' : 'Each game page identifies its provider and device support. Some titles run on Gameul, while the named source play button opens its page in a new tab.'}</p></div></section><section class="section compact"><h2>Explore more game categories</h2>${categoryLinks()}</section></div>`
+    body: `<div class="container"><header class="page-hero"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / ${escapeHtml(title)}</nav><p class="eyebrow">Game category</p><h1>${category.name === "3D Experiences" ? escapeHtml(title) : "Free Online " + escapeHtml(title)}</h1><p>${escapeHtml(category.intro)} ${category.name === 'Maze' ? 'Choose a scene below to play directly in your browser.' : 'Choose a game for its controls and play options. Gameul originals play here; provider links open on the named platform.'}</p></header>${mazeStart}<section class="section compact" aria-labelledby="category-games"><div class="section-header"><div><h2 id="category-games">Choose a game</h2><p>${categoryGames.length} ${category.name.toLowerCase()} ${categoryGames.length === 1 ? 'game' : 'games'} to explore.</p></div></div><div class="game-grid">${categoryGames.map(card).join('')}</div></section><section class="section compact"><div class="content-card"><h2>Choosing a ${category.name.toLowerCase()} game</h2><p>${escapeHtml(category.guide)}</p><h3>Where do these games run?</h3><p>${category.name === 'Maze' ? 'Play each scene here with the keyboard, mouse or on-screen controls shown in its guide.' : 'Each game page identifies its provider and device support. Some titles run on Gameul, while the named source play button opens its page in a new tab.'}</p></div></section><section class="section compact"><h2>Explore more game categories</h2>${categoryLinks()}</section></div>`
   });
 }
 

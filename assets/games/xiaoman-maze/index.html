@@ -24,7 +24,7 @@ h2{font-size:17px;letter-spacing:.05em}
 .gate-icon{width:12px;height:14px;border:3px solid #72558b;border-radius:7px 7px 1px 1px;background:#cbaceb}.legend{flex-wrap:wrap;row-gap:4px}.field.travel{animation:arrival .4s ease-out}@keyframes arrival{from{filter:brightness(1.6)}to{filter:brightness(1)}}@media(prefers-reduced-motion:reduce){.field.travel{animation:none}}
 aside{display:grid;gap:16px}.card{padding:17px}.card h2{border-bottom:1px dashed var(--line);padding-bottom:10px}
 .portrait{height:100px;margin:13px 0;background-color:#eaf0d4;background-image:linear-gradient(45deg,#dfe7c8 25%,transparent 25%,transparent 75%,#dfe7c8 75%),linear-gradient(45deg,#dfe7c8 25%,transparent 25%,transparent 75%,#dfe7c8 75%);background-size:16px 16px;background-position:0 0,8px 8px;display:grid;place-items:center;border:1px solid #c4cbaa;border-radius:3px}
-#portrait{width:70px;height:70px;image-rendering:pixelated;object-fit:cover}#portrait.photo{image-rendering:auto;border-radius:50%;border:3px solid #fffbed}
+#portrait{display:none}.costume-preview{display:block;height:100%;width:auto;max-height:98px;max-width:100%;object-fit:contain}
 button{cursor:pointer;touch-action:manipulation;font:inherit;color:inherit;background:#faf6e7;border:1.5px solid #61765b;border-radius:4px;box-shadow:0 2px #a4ac92}
 button:active{transform:translateY(1px);box-shadow:none}button:hover{filter:brightness(.96)}button:focus-visible{outline:3px solid #b86431;outline-offset:3px}
 .wide{width:100%;padding:7px 8px;font-weight:650}.primary{background:var(--green);color:white;border-color:var(--ink)}.hint{font-size:12px;color:#586953;margin-top:9px;text-align:center}
@@ -57,19 +57,82 @@ button:active{transform:translateY(1px);box-shadow:none}button:hover{filter:brig
 .dad-world #board{touch-action:none;image-rendering:auto;cursor:crosshair}.dad-world .field{border-color:#565d4e}.dad-world .board-panel{background:#fff7e7}
 @media(max-width:740px){.cloud-world .layout{grid-template-columns:1fr}.cloud-world aside{position:static}.cloud-world header{flex-wrap:wrap}}
 </style>
+<style>
+#schoolDay[hidden],#schoolDoor[hidden]{display:none}
+.school-world .layout{display:none}.school-world main{max-width:1120px;padding-top:22px}.school-world header{margin-bottom:14px}.school-world{background-color:#f7f0df}
+#schoolDoor{display:block;margin-top:12px;text-align:center;text-decoration:none;border-radius:4px}
+.day-spread{display:grid;grid-template-columns:minmax(0,1fr) 224px;gap:16px;align-items:start}
+.day-sheet,.day-notes{border:2px solid #384e43;border-radius:7px;background:#fffbed;box-shadow:4px 5px #c3c6ab}
+.day-strip,.day-foot,.note-title{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.day-strip{padding:10px 14px;background:#fff8de;border-bottom:2px solid #485e50}.day-strip time{font:bold 15px ui-monospace,monospace;color:#79512c;background:#f5dfa7;border-radius:4px;padding:3px 8px}
+.day-stage{position:relative;isolation:isolate}.day-stage canvas{display:block;width:100%;height:auto}.day-hotspots{position:absolute;inset:0;pointer-events:none}
+.day-hotspots button{position:absolute;transform:translate(-50%,-50%);pointer-events:auto;display:grid;justify-items:center;min-width:12%;background:#fff9e9f5;line-height:1.15;border-color:#978064;padding:3px 5px;font-weight:650;font-size:clamp(11px,1.3vw,15px);box-shadow:0 3px #aa8a64}
+.day-hotspots button:active{transform:translate(-50%,-46%)}.day-hotspots .item-pic{font:clamp(18px,2.8vw,32px)/1.1 "Segoe UI Emoji",sans-serif}.day-hotspots .activity{background:#ffdc82}
+.day-foot{padding:12px 14px;min-height:60px;flex-wrap:wrap}.day-foot p{flex:1 1 160px}.day-foot button,.day-notes button{padding:7px 13px;font-weight:650}
+.day-foot button:disabled{opacity:.58;cursor:default}.day-notes{padding:15px}.note-title{border-bottom:1px dashed #b5b494;padding-bottom:8px}.note-title span{font:700 14px monospace}.day-list{list-style:none;padding:0;margin:10px 0 14px;display:grid;gap:0}.day-list li{border-bottom:1px solid #e5e1ca;padding:4px 0}.day-list li::before{content:'□';margin-right:8px;color:#a29875}.day-list li.done::before{content:'✓';color:#377666;font-weight:800}.day-list li.done{color:#497865}
+.day-quiz{position:absolute;inset:auto 6% 5%;padding:12px;background:#fffbed;border:2px solid #536856;border-radius:6px;box-shadow:4px 4px #0002;text-align:center}.day-quiz button{margin:8px 4px 0;padding:6px 12px}
+.day-quiz[hidden],#dayAction[hidden]{display:none}.day-back{color:#385a47;text-underline-offset:3px}
+.day-notes{display:block}.day-hotspots button{white-space:nowrap}
+@media(max-width:740px){.day-spread{grid-template-columns:1fr}.day-list{grid-template-columns:1fr 1fr;gap:0 12px}.day-hotspots button{padding:3px 4px}.day-strip,.day-foot{padding:8px 10px}.day-quiz{inset:auto 2% 2%;padding:7px}.school-world header p{font-size:13px}}
+</style>
+<style>
+.food-world .board-panel{background:#fff7e5;border-color:#624d3c}.food-world .field{border-color:#775b40}
+.food-nav{display:block;width:fit-content;margin-top:10px;color:#664429;text-underline-offset:3px}.food-nav[hidden],#foodTray[hidden],#foodQuiz[hidden]{display:none}
+#foodScore{border-radius:5px;background:#ffe3a0;color:#704729;font-weight:750;padding:2px 8px}
+#foodTray{margin-top:10px;border-top:1px dashed #bdad89;padding-top:7px}.tray-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.tray-icons{font:20px/1.4 "Segoe UI Emoji",sans-serif;color:#aaa286;letter-spacing:3px}
+#foodQuiz{position:absolute;inset:0;display:grid;align-items:center;justify-items:center;padding:8px;background:#34403083;overflow:auto}
+.food-card{width:min(94%,440px);padding:clamp(12px,2vw,20px);background:#fffbed;border:2px solid #654f3d;border-radius:12px;box-shadow:4px 5px #56493663}.food-card small{font-weight:700;color:#8a5b38}.food-card h3{margin:5px 0 10px;font-size:clamp(16px,2.1vw,21px)}#foodChoices{display:flex;gap:8px}#foodChoices button{flex:1;background:#f5ecd4;line-height:1.35;padding:7px 4px;font-weight:650}#foodChoices b{display:block;font:25px/1.3 "Segoe UI Emoji",sans-serif}.food-card p{margin-bottom:9px}.food-source{font-size:12px;color:#65715d}
+</style>
+<style>
+.food-world .board-panel{border-radius:12px;border-color:#586749;border-top:8px solid #a74c42}.food-world #board{cursor:pointer;image-rendering:auto}.food-world .field{border-radius:5px;overflow:hidden}.food-world #foodTray{background:#fcf2d8;padding:8px;border-radius:7px}
+.portrait .costume-preview{height:92px;max-height:100%;align-self:center}.food-feast{display:flex;justify-content:center;flex-wrap:wrap;gap:2px;margin:6px auto 10px}.food-feast:empty{display:none}.food-feast canvas{width:32px;height:32px}.taste{display:block;width:48px;height:48px;margin:0 auto 6px;animation:taste .33s ease-out}
+@keyframes taste{from{transform:scale(.7) rotate(-12deg)}to{transform:scale(1)}}@media(prefers-reduced-motion:reduce){.taste{animation:none}}@media(max-width:740px){.portrait .costume-preview{height:70px}}
+.tray-icons{display:inline-flex;gap:4px;align-items:center}.plate-slot{width:32px;height:32px;border:1px dashed #c4ad83;border-radius:50%;background:#fffbef;display:grid;place-items:center}.plate-slot canvas{width:30px;height:30px}
+.food-card{border-radius:16px;text-align:center;background:#fffaf0;border-color:#866749}.food-card h3{font-size:clamp(18px,2.4vw,25px);color:#3b533c}.food-card p{font-size:16px;line-height:1.5}.food-card small{font-size:14px}
+#foodChoices button{border-radius:10px;background:#fff2cf;border:2px solid #c8b383;color:#4b503c;font-size:clamp(14px,2vw,19px)}#foodChoices button:hover{background:#ffdf96}#foodChoices .food-sticker{width:clamp(45px,7vw,76px);height:auto;display:block;margin:auto}
+#foodContinue{background:#357157;color:white}.food-world .food-source{margin-top:6px}.food-world #journeyLegend{gap:10px}
+@media(max-width:530px){.plate-slot{width:26px;height:26px}.plate-slot canvas{width:24px;height:24px}.tray-row{gap:6px}.food-card{padding:10px}.food-world .map-link{margin:0}}
+</style>
+<style>
+#shortcuts{width:min(460px,92vw);padding:20px;color:#344b3c;background:#fffbeb;border:2px solid #564361;border-radius:16px;box-shadow:0 6px #594264}
+#shortcuts::backdrop{background:#223c35a6}
+#shortcuts h2{font-size:22px}
+#shortcuts .row button{border:none;box-shadow:none;background:transparent;font-size:25px;line-height:1;padding:6px}
+#destinations{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+#destinations button{background:#f4eedb;border:1px solid #bcb294;padding:10px 1px;font-weight:650;border-radius:9px;font-size:clamp(13px,3.8vw,16px)}
+#destinations button:is(:hover,:focus){background:#f0e1ff;border-color:#77528c}
+#destinations span{display:block;font:30px/1.35 "Segoe UI Emoji",sans-serif}
+#mapShortcut{color:#fff;background:#715087;border-color:#5a406a;padding:7px 14px;font-weight:700;border-radius:8px}
+.dad-world #valleyLegend{justify-content:space-between;font-size:14px;gap:8px}
+#shortcutReturn{display:inline-block;margin-bottom:12px;color:#604673;font-weight:650;text-underline-offset:3px}
+#shortcutReturn[hidden]{display:none}
+</style>
+<dialog id="shortcuts" aria-labelledby="shortcutTitle">
+ <div class="row"><h2 id="shortcutTitle">想去哪儿玩？</h2><button id="closeShortcuts" aria-label="继续走爸爸迷宫">×</button></div>
+ <div id="destinations"></div>
+</dialog>
 <main>
+ <a id="shortcutReturn" hidden href="#dad">← 回爸爸迷宫</a>
  <header><canvas class="flower" width="24" height="24" aria-hidden="true"></canvas><div><h1>爸爸迷宫</h1><p id="intro"></p></div><span class="map-link" id="stageNumber" hidden></span></header>
  <div class="layout">
  <section class="panel board-panel"><div class="row"><h2>花园地图</h2><div class="scoreline"><span id="battleHud" role="status" hidden></span><span id="coinCount" role="status" hidden></span><div class="counter">步数 <b id="steps">000</b></div></div></div>
  <div class="field"><canvas id="board" width="720" height="528" aria-label="花园迷宫，使用方向键移动到右下角的红旗"></canvas>
+ <div id="foodQuiz" hidden><section class="food-card" role="dialog" aria-labelledby="foodPrompt"><small id="foodCategory"></small><h3 id="foodPrompt"></h3><div id="foodChoices"></div><p id="foodReason" hidden></p><button id="foodContinue" hidden class="wide primary">接着走 →</button></section></div>
  <span id="pulse" aria-hidden="true"></span><span id="pickup" aria-hidden="true">+1</span><div class="win" hidden><div class="panel win-box"><strong>到啦！</strong><p id="result"></p><button class="wide primary" id="again">再玩一次</button><button class="wide" id="leaveCoins" hidden>返回手绘山谷</button></div></div></div>
+ <div id="foodTray" hidden><div class="tray-row"><span id="foodScore" hidden>0 分</span><strong id="trayCount"></strong><span class="tray-icons" id="trayIcons" aria-hidden="true"></span></div><details class="food-source"><summary>营养小知识来源</summary><a href="https://www.nhc.gov.cn/xcs/nwwd/202002/2d772d9f7b6449799dbad59352b00af9.shtml" target="_blank" rel="noopener">国家卫生健康委 · 儿童饮食建议</a> · <a href="https://www.nhc.gov.cn/wjw/c100378/202402/afd5dda4bd6745fda10aad8d43a16369/files/1732845128961_34845.pdf" target="_blank" rel="noopener">食养指南 · 饮水和零食</a></details></div>
  <div class="legend" id="gardenLegend"><span><i class="gate-icon"></i>紫色门通往手绘山谷</span></div>
  <div class="legend" id="journeyLegend"><span><i class="gate-key"></i><span id="entryLabel">旅程起点</span></span><span><i class="gate-key out"></i><span id="exitLabel">进入下一关</span></span></div>
- <div class="legend" id="valleyLegend" role="status" style="display:none"></div></section>
- <aside><section class="panel card"><h2>我的角色</h2><div class="portrait"><img id="portrait" alt="当前角色"></div>
+ <div class="legend" id="valleyLegend" role="status" style="display:none"></div><a id="schoolDoor" class="wide primary" href="#school" hidden>背起书包 · 去上学 →</a><a id="foodLink" class="food-nav" href="#food" hidden>去宝心的美食迷宫 →</a><a id="foodBack" class="food-nav" href="#dad" hidden>← 返回迷宫</a></section>
+ <aside><section class="panel card"><h2>我的角色</h2><div class="portrait"><img id="portrait" class="photo" alt="当前角色" src="avatar.png"></div>
  <input hidden id="file" type="file" accept="image/*"><button id="choose" class="wide primary">选择图片</button><p class="hint" id="fileHint" role="status">图片仅在本机使用</p></section>
- <section class="panel card"><h2>移动控制</h2><div class="pad"><button class="up" data-dir="ArrowUp" aria-label="向上">↑</button><button class="left" data-dir="ArrowLeft" aria-label="向左">←</button><button data-dir="ArrowDown" aria-label="向下">↓</button><button data-dir="ArrowRight" aria-label="向右">→</button></div><p class="hint">使用键盘或点击方向键</p><button class="wide" id="attack" hidden>提灯攻击 · 空格</button><button class="wide reset" id="reset">回到起点</button></section></aside>
+ <section class="panel card"><h2>移动控制</h2><div class="pad"><button class="up" data-dir="ArrowUp" aria-label="向上">↑</button><button class="left" data-dir="ArrowLeft" aria-label="向左">←</button><button data-dir="ArrowDown" aria-label="向下">↓</button><button data-dir="ArrowRight" aria-label="向右">→</button></div><button class="wide" id="jumpButton">跳一下 · 空格</button><button class="wide" id="attack" hidden>提灯攻击 · J</button><button class="wide reset" id="reset">回到起点</button></section></aside>
  </div>
+ <section id="schoolDay" hidden aria-label="宝心的上学日">
+ <div class="day-spread"><section class="day-sheet">
+ <div class="day-strip"><h2 id="dayPlace"></h2><time id="dayTime"></time></div>
+ <div class="day-stage"><canvas id="dayArt" width="840" height="520" aria-label="宝心上学日的场景"></canvas><div class="day-hotspots" id="dayTargets"></div><div class="day-quiz" id="dayQuiz" hidden></div></div>
+ <div class="day-foot"><p id="dayMessage" role="status"></p><button id="dayAction" class="primary"></button></div>
+ </section><aside class="day-notes"><div class="note-title"><h2 id="dayListTitle"></h2><span id="dayCount"></span></div><ul class="day-list" id="dayList"></ul><a class="day-back" href="#house">← 返回楼中探险</a><button id="dayReplay" hidden>再过一天</button></aside></div></section>
 </main>
 <script>
 'use strict';
@@ -89,25 +152,27 @@ const map=[
 ];
 const size=48, board=$('#board'), ctx=board.getContext('2d');
 const start=[1,1], goal=[13,9];
-let [x,y]=start, steps=0, won=false, photo=null;
+let [x,y]=start, steps=0, won=false;
 const gardenGate=[2,2], valleyEntry=[2,1];
 let scene='', hasKey=false, opened=false;
 const saves={};
 const pages={
- dad:['爸爸迷宫','螺旋花园','从左下角的木门出发，沿着螺旋小路去找爸爸。',[88,528]],
+ food:['宝心的美食迷宫','野餐地图','帮宝心装满野餐篮！选对加 10 分，选错减 3 分。',[1,1]],
+ school:['宝心的上学日','上学日','收拾好行装，和小黄校车一起出发。',[0,0]],
+ dad:['爸爸迷宫','螺旋花园','往上走去找爸爸，往左走进紫色门选地图。',[88,528]],
  cloud:['小满的云腾跳台','云腾跳台','从左下入口出发，点击发光的落脚点，跳到左上出口。',[0,0]],
  house:['小满的楼中探险','楼房剖面图','左右键在房间里走动，在中央楼梯按上、下键换层。',[2,13]],
  district:['小区地图','小区导览图','沿中央小路往南，到10号楼前的出口。也可以点地图让小满自己走过去。',[8,1]],
  garden:['小满的花园迷宫','花园地图','寻找小红旗，或走进紫色传送门探索手绘山谷。',start],
  valley:['小满的手绘山谷','山谷地图','左上角的门通往花园，东北边的金色门通往金币迷宫。',valleyEntry],
  coins:['小满的星砂迷宫','星砂迷宫','走过金币即可拾取。集齐全部金币后，走到右下角的宝箱。',[2,1]],
- night:['小满的月光庭院','月光庭院','按空格或点「提灯攻击」，用灯光击退两格内的僵尸。',[2,5]]
+ night:['小满的月光庭院','月光庭院','按 J 或点「提灯攻击」，用灯光击退两格内的僵尸。',[2,5]]
 };
-const journey=['dad','cloud','district','house','garden'];
+const journey=['dad','cloud','district','house','school','food','garden'];
 // Gate positions use each map's own movement coordinates.
 const gates={
  dad:[[88,528],[680,248]],cloud:[[0,0],[31,0]],district:[[8,1],[8,28]],
- house:[[1,13],[13,4]],garden:[start,goal]
+ house:[[1,13],[13,4]],food:[[1,1],[13,9]],garden:[start,goal]
 };
 function useJourneyGate(){
  const pair=gates[scene];if(!pair)return false;
@@ -120,6 +185,7 @@ function useJourneyGate(){
 function drawJourneyGates(){
  const pair=gates[scene];if(!pair)return;
  for(const [i,[a,b]] of pair.entries()){
+  if(scene==='food'&&i===1)continue;
   const [cx,base]=scene==='dad'?[a,b]:scene==='cloud'?landings[a]:[a*size+24,b*size+44];
   const dark=i?'#845327':'#2c625d',light=i?'#ffda83':'#99dfcf';
   ctx.save();ctx.translate(cx,base);
@@ -182,11 +248,58 @@ function stamp(c,rows,palette,ox,oy,scale){
 }
 const petals=['..pp...','..pp...','ppyypp.','ppyypp.','..pp...','..ss.ll','..ssll.','..ss...'];
 stamp($('.flower').getContext('2d'),petals,{p:'#fff8dc',y:'#bd7834',s:'#356349',l:'#528353'},5,4,2);
-const girl=document.createElement('canvas');girl.width=16;girl.height=18;
-stamp(girl.getContext('2d'),[
- '......hhhh......','....hhhhhhhh....','...hhaaaaaahh...','...haaaaaaarrh..','..haaaaahaarrh..','..haahhffffhah..','..hahffeffefhh..','..hhhffffffhhh..','...hhfuffufhh...','.....hffffh.....','....rriwwirr....','...ffriiiirff...','...ffiiiiiiFF...','....iiiiiiii....','....iiiiiiii....','.....ff..ff.....','....hhh..hhh....','................'
-],{h:'#49382d',a:'#79503b',r:'#cc6859',f:'#f6c494',F:'#edab82',e:'#423329',u:'#ec987c',i:'#b95148',w:'#fff1ce'},0,0,1);
-$('#portrait').src='avatar.png';$('#portrait').className='photo';
+const portrait=$('#portrait');
+const princess=document.createElement('canvas');princess.width=256;princess.height=320;princess.className='costume-preview';
+princess.setAttribute('role','img');princess.setAttribute('aria-label','当前角色穿着雪花冰蓝公主裙');portrait.after(princess);
+function tailorDress(){
+ const c=princess.getContext('2d');c.setTransform(4,0,0,4,0,0);c.clearRect(0,0,64,80);
+ function silk(path,fill,edge){
+  const p=new Path2D(path);c.fillStyle=fill;c.fill(p);if(edge){c.lineWidth=.7;c.strokeStyle=edge;c.stroke(p)}
+ }
+ function snow(x,y,r){
+  c.save();c.translate(x,y);c.strokeStyle='#efffff';c.lineWidth=.6;
+  for(let i=0;i<6;i++){c.rotate(Math.PI/3);c.beginPath();c.moveTo(0,0);c.lineTo(0,-r);c.moveTo(-r*.25,-r*.52);c.lineTo(0,-r*.73);c.lineTo(r*.25,-r*.52);c.stroke()}c.restore();
+ }
+ const cape=c.createLinearGradient(0,27,0,77);cape.addColorStop(0,'#ceeef7');cape.addColorStop(1,'#abbce7bb');
+ silk('M23 30 Q18 44 14 52 Q9 65 2 73 Q12 73 14 76 Q22 74 26 77 L41 77 Q46 74 51 77 L62 74 Q51 60 47 47 L41 30 Z',cape,'#91acc4');
+ const satin=c.createLinearGradient(11,45,54,74);satin.addColorStop(0,'#aeffff');satin.addColorStop(.44,'#58cbd3');satin.addColorStop(.75,'#388fb6');satin.addColorStop(1,'#87cfe5');
+ silk('M25 40 Q21 56 11 73 Q18 78 31 76 Q45 80 54 73 Q43 55 39 40 Z',satin,'#4182a0');
+ silk('M28 45 Q26 62 20 74 Q24 76 28 75 L31 45 Z','#a9f4f3');
+ silk('M37 45 Q40 61 47 74 L41 75 Q36 60 35 45 Z','#60b5cf');
+ silk('M23 30 Q27 29 32 33 Q37 29 41 30 L39 41 L32 46 L25 41 Z','#62c8dc','#508fa7');
+ silk('M23 31 Q21 34 19 40 L15 46 Q15 49 18 49 Q25 42 26 34 Z','#c9f2f5','#8dbcc8');
+ silk('M41 31 Q43 34 45 40 L49 46 Q49 49 46 49 Q39 42 38 34 Z','#c9f2f5','#8dbcc8');
+ for(const ax of [16,48]){c.fillStyle='#f1bd96';c.beginPath();c.arc(ax,48,2.4,0,Math.PI*2);c.fill()}
+ silk('M25 40 L32 43 L39 40 L39 42 L32 46 L25 42 Z','#e8f9fc');
+ snow(30,63,3.4);snow(39,70,2.6);snow(19,68,2);snow(32,37,2.1);snow(8,71,1.6);snow(53,68,2.1);
+ if(portrait.complete&&portrait.naturalWidth){
+  c.save();c.beginPath();c.ellipse(32,17,17,16.8,0,0,Math.PI*2);c.clip();c.drawImage(portrait,15,.2,34,34);c.restore();
+ }
+}
+portrait.addEventListener('load',()=>{tailorDress();render()});tailorDress();
+let jumpFrame=0,jumpLift=0;
+function landJump(){cancelAnimationFrame(jumpFrame);jumpFrame=0;jumpLift=0}
+function jump(){
+ if(won||currentFood>=0||jumpFrame)return;
+ if(scene==='cloud'){
+  if(flight)return;
+  // Find the next landing on the shortest connected route to the exit.
+  const queue=[[x,-1]],seen=new Set([x]);
+  for(const [point,first] of queue){
+   if(point===landings.length-1){cloudJump(first>=0?first:neighbors[x][0]);return}
+   for(const n of neighbors[point])if(!seen.has(n)){seen.add(n);queue.push([n,first<0?n:first])}
+  }
+  return;
+ }
+ if(scene==='school'&&(activeLesson>=0||['outbound','inbound'].includes(dayPhase)))return;
+ const begin=performance.now();
+ function tick(t){
+  const f=Math.min(1,(t-begin)/460);jumpLift=20*4*f*(1-f);
+  if(f===1)landJump();else jumpFrame=requestAnimationFrame(tick);
+  render();
+ }
+ jumpFrame=requestAnimationFrame(tick);
+}
 function hedge(px,py,col,row){
  const r=(color,a,b,w,h)=>rect(ctx,color,px+a,py+b,w,h);
  const seed=col*23+row*37;
@@ -429,7 +542,7 @@ board.addEventListener('click',e=>{
 });
 const roomFloors=['阁楼','卧室','起居室','门厅'];
 function houseHint(){
- $('#valleyLegend').textContent=roomFloors[(y-4)/3]+' · 一楼左门通往小区，阁楼右侧出口通往花园。';
+ $('#valleyLegend').textContent=roomFloors[(y-4)/3]+' · 一楼左门通往小区，阁楼右侧出口通往上学日。';
 }
 function walkHouse(dx,dy){
  if(dy){
@@ -614,7 +727,45 @@ board.addEventListener('click',e=>{
  if(best>=0)cloudJump(best);
 });
 const dadWidth=960,dadHeight=600,dadStride=8,dadGoal=[680,248];
+const shortcutDoor={x:32,y:528};
+const shortcuts=$('#shortcuts');
+let quickTrip=false;
+const destinations=[
+ ['cloud','☁️','云腾跳台'],['district','🏡','小区地图'],['house','🪜','楼中探险'],
+ ['school','🚌','上学日'],['food','🍎','美食迷宫'],['garden','🌷','花园迷宫'],
+ ['valley','⛵','手绘山谷'],['coins','🪙','金币迷宫'],['night','🏮','打僵尸']
+];
+const shortcutButtons=destinations.map(([target,icon,label])=>{
+ const button=dayButton($('#destinations'),label,()=>{
+  shortcuts.close();
+  quickTrip=true;
+  location.hash=target;
+  switchPage();
+  window.scrollTo(0,0);
+ });
+ const picture=document.createElement('span');
+ picture.textContent=icon;picture.setAttribute('aria-hidden','true');button.prepend(picture);
+ return button;
+});
+function openShortcuts(){
+ stopDadPointer();
+ shortcuts.showModal();
+ shortcutButtons[0].focus();
+}
+$('#closeShortcuts').onclick=()=>shortcuts.close();
+shortcuts.addEventListener('keydown',e=>{
+ e.stopPropagation();
+ if(!Object.hasOwn(directions,e.key))return;
+ e.preventDefault();
+ const index=shortcutButtons.indexOf(document.activeElement);
+ const [dx,dy]=directions[e.key];
+ const next=index<0?0:index+dx+dy*3;
+ if(!e.repeat&&shortcutButtons[next])shortcutButtons[next].focus();
+});
+const mapShortcut=dayButton($('#valleyLegend'),'✦ 选地图',openShortcuts);
+mapShortcut.id='mapShortcut';
 const dadPaths=new Path2D();
+dadPaths.moveTo(...gates.dad[0]);dadPaths.lineTo(shortcutDoor.x,shortcutDoor.y);
 dadPaths.moveTo(88,528);dadPaths.bezierCurveTo(61,447,154,326,219,246);
 dadPaths.bezierCurveTo(285,170,375,226,457,181);
 // A shrinking ellipse winds inward like the pen line on the hand-drawn plan.
@@ -662,7 +813,13 @@ function buildDadMap(){
  function arch(a,b){
   box(a-25,b-19,7,36,'#806d56',2);box(a+18,b-19,7,36,'#806d56',2);box(a-29,b-25,58,10,'#a68260',3);box(a-31,b-28,62,5,'#665b50',2);
  }
- arch(88,527);plaque(89,552,'入口');
+ arch(88,527);
+ // A short spur leads left from the starting arch.
+ box(10,481,44,50,'#594064',20);box(14,485,36,46,'#c5a0df',17);
+ box(19,490,26,40,'#77548f',13);box(7,527,50,6,'#523660',3);
+ c.fillStyle='#ffe49b';c.font='bold 26px system-ui';c.textAlign='center';c.fillText('✦',32,518);
+ c.fillStyle='#65497b';c.font='bold 20px system-ui';c.fillText('‹',62,533);
+ plaque(42,548,'选地图');
  for(const [a,b] of [[496,94],[829,319],[429,496],[587,189],[752,100]]){
   c.save();c.translate(a,b);c.rotate(.24);box(-10,-10,20,20,'#879681',4);box(-8,-9,16,16,'#d6c5a4',3);box(-4,-5,8,8,'#9f96a4',2);c.restore();
  }
@@ -673,8 +830,10 @@ function buildDadMap(){
 }
 function walkDad(dx,dy){
  const a=x+dx*dadStride,b=y+dy*dadStride;
- if(won||a<0||b<0||a>=dadWidth||b>=dadHeight||!dadWalkable[b/dadStride*120+a/dadStride])return false;
+ if(won||shortcuts.open||a<0||b<0||a>=dadWidth||b>=dadHeight||!dadWalkable[b/dadStride*120+a/dadStride])return false;
+ const enterShortcut=x>shortcutDoor.x+dadStride&&a<=shortcutDoor.x+dadStride&&Math.abs(b-shortcutDoor.y)<=16;
  x=a;y=b;steps++;render();
+ if(enterShortcut){openShortcuts();return true}
  useJourneyGate();
  return true;
 }
@@ -691,14 +850,20 @@ function followDadPointer(){
 }
 board.addEventListener('pointerdown',e=>{
  if(scene!=='dad'||won||!e.isPrimary||e.button!==0)return;
- board.setPointerCapture(e.pointerId);stopDadPointer();steerDad(e);followDadPointer();
- if(scene==='dad'&&!won)dadPointerTimer=setInterval(followDadPointer,48);
+ stopDadPointer();steerDad(e);
+ if(Math.abs(dadPointer[0]-shortcutDoor.x)<=29&&dadPointer[1]>=472&&dadPointer[1]<=580){
+  e.preventDefault();openShortcuts();return;
+ }
+ board.setPointerCapture(e.pointerId);followDadPointer();
+ if(scene==='dad'&&!won&&!shortcuts.open)dadPointerTimer=setInterval(followDadPointer,48);
 });
 board.addEventListener('pointermove',e=>{if(dadPointer&&e.isPrimary)steerDad(e)});
 board.addEventListener('lostpointercapture',stopDadPointer);
 window.addEventListener('blur',stopDadPointer);
 function render(){
- if(scene==='dad'){if(!dadArt)buildDadMap();ctx.drawImage(dadArt,0,0)}else
+ if(scene==='school'){paintDay();return}
+ $('#schoolDoor').hidden=scene!=='house'||y!==13;
+ if(scene==='food')drawFoodMaze();else if(scene==='dad'){if(!dadArt)buildDadMap();ctx.drawImage(dadArt,0,0)}else
  if(scene==='cloud')drawCloud();else
  if(scene==='house')drawHouse();else if(scene==='district')drawDistrict();else if(scene==='night')drawNight();else if(scene==='coins')drawCoins();else if(scene==='valley')drawValley();else drawGarden();
  const [cx,feet]=scene==='dad'?[x,y]:scene==='cloud'?(flight??landings[x]):[x*size+24,y*size+42],cy=feet-18;
@@ -706,8 +871,7 @@ function render(){
  if(scene==='dad'){ctx.drawImage(dadArt,664,217,33,36,664,217,33,36)}
  if(scene==='district'){ctx.beginPath();ctx.arc(cx,cy,22,0,2*Math.PI);ctx.fillStyle='#fff9e6';ctx.fill();ctx.strokeStyle='#28796d';ctx.lineWidth=4;ctx.stroke()}
  rect(ctx,'#b79e75',cx-13,cy+15,26,4);
- if(photo){ctx.save();ctx.imageSmoothingEnabled=true;ctx.beginPath();ctx.arc(cx,cy,19,0,2*Math.PI);ctx.clip();ctx.drawImage(photo,cx-19,cy-19,38,38);ctx.restore();ctx.strokeStyle='#fff9e5';ctx.lineWidth=3;ctx.stroke()}
- else{ctx.imageSmoothingEnabled=false;ctx.drawImage(girl,cx-16,cy-18,32,36)}
+ ctx.save();ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';ctx.drawImage(princess,cx-19,feet-46-jumpLift,38,47.5);ctx.restore();
  $('#steps').textContent=String(steps).padStart(3,'0');
 }
 function moveCoins(dx,dy){
@@ -730,13 +894,16 @@ function moveCoins(dx,dy){
  }
 }
 function showWin(){
+ let feast=$('.food-feast');if(!feast){feast=document.createElement('div');feast.className='food-feast';$('#result').after(feast)}
+ feast.replaceChildren();if(scene==='food')foodPlate.forEach(p=>{if(p)feast.append(sticker(p.icon))});
  $('.win-box strong').textContent=scene==='coins'?'宝箱打开啦！':'到啦！';
  $('#result').textContent=scene==='coins'?'你用 '+steps+' 步收集了全部 '+coinTotal+' 枚金币。':'你用 '+steps+' 步找到了红旗。';
  if(scene==='night'){
   $('.win-box strong').textContent=hearts?'庭院亮起来了！':'提灯熄灭了';
   $('#result').textContent=hearts?'你赶走了全部僵尸。':'休息一下，再来守护庭院吧。';
  }
- if(scene==='garden'){$('.win-box strong').textContent='全程通关！';$('#result').textContent='小满穿过最后一扇门，走完了五张地图。'}
+ if(scene==='garden'){$('.win-box strong').textContent='全程通关！';$('#result').textContent='宝心走过七张地图，抵达了花园终点。'}
+ if(scene==='food'){$('.win-box strong').textContent='一起吃野餐啦！';$('#result').textContent='答对 '+foodPlate.filter(p=>p?.correct).length+' 题，得到 '+foodPoints()+' 分。'}
  $('.win').hidden=false;$('#again').focus();
 }
 function startBattle(){
@@ -793,8 +960,10 @@ function battleAction(dx,dy){
  if(!hearts||!zombies.length){won=true;showWin()}
 }
 function move(key){
+ if(scene==='school'){walkCampus(key);return}
  if(won)return;
  const [dx,dy]=directions[key];
+ if(scene==='food'){clearInterval(walkTimer);moveFood(dx,dy);return}
  if(scene==='dad'){stopDadPointer();walkDad(dx,dy);return}
  if(scene==='cloud'){cloudDirection(dx,dy);return}
  if(scene==='house'){walkHouse(dx,dy);return}
@@ -826,6 +995,20 @@ function switchPage(){
  const hash=location.hash.slice(1),next=Object.hasOwn(pages,hash)?hash:'dad';
  if(next===scene)return;
  const previous=scene;if(previous)saves[previous]={x,y,steps,won};scene=next;
+ if(shortcuts.open)shortcuts.close();
+ const returningToDad=quickTrip&&next==='dad';
+ if(next==='dad')quickTrip=false;
+ $('#shortcutReturn').hidden=!quickTrip;
+ landJump();
+ if(previous==='food')closeFoodQuestion();
+ const food=next==='food';document.body.classList.toggle('food-world',food);
+ if(food&&previous)foodOrigin=previous;
+ $('#foodLink').hidden=!['cloud','garden'].includes(next);
+ $('#foodBack').hidden=!food||quickTrip;$('#foodBack').href='#'+foodOrigin;$('#foodBack').textContent='← 返回'+pages[foodOrigin][0];
+ $('#foodTray').hidden=$('#foodScore').hidden=!food;
+ $('#reset').textContent=food?'重玩美食迷宫':'回到起点';
+ document.body.classList.toggle('school-world',next==='school');$('#schoolDay').hidden=next!=='school';
+ if(previous==='school')cancelAnimationFrame(busFrame);
  clearInterval(walkTimer);const district=scene==='district';
  const house=scene==='house';
  const cloud=scene==='cloud';cancelAnimationFrame(flightFrame);flight=null;
@@ -835,29 +1018,32 @@ function switchPage(){
  document.body.classList.toggle('cloud-world',cloud);
  document.body.classList.toggle('district-world',district);
  const stage=journey.indexOf(scene),oldStage=journey.indexOf(previous);
- $('#stageNumber').hidden=stage<0;$('#stageNumber').textContent='第 '+(stage+1)+' / 5 关';
+ $('#stageNumber').hidden=stage<0;$('#stageNumber').textContent='第 '+(stage+1)+' / '+journey.length+' 关';
  const [title,label,intro,entry]=pages[scene];
  ({x,y,steps,won}=saves[scene]??{x:entry[0],y:entry[1],steps:0,won:false});
- if(stage>=0&&(!previous||oldStage>=0)){
+ if(gates[scene]&&(!previous||oldStage>=0)){
   [x,y]=gates[scene][oldStage===stage+1?1:0];won=false;
  }
+ if(returningToDad)[x,y]=gates.dad[0];
  if(scene==='valley'){[x,y]=previous==='coins'?[11,1]:valleyEntry}
  if(scene==='valley'&&previous==='night'){[x,y]=[4,10];opened=true}
  if(scene==='night')startBattle();
  if(scene==='coins'&&coinMap[y][x]==='R')[x,y]=entry;
  $('h1').textContent=document.title=title;
- const destination=stage===4?'全程终点':stage>=0?pages[journey[stage+1]][0]:'';
+ const lastStage=stage===journey.length-1;
+ const destination=lastStage?'全程终点':stage>=0?pages[journey[stage+1]][0]:'';
  $('#intro').textContent=intro;
  $('#journeyLegend').style.display=stage>=0?'flex':'none';
  if(stage>=0){
   $('#entryLabel').textContent=stage?'返回'+pages[journey[stage-1]][0]:'旅程起点';
-  $('#exitLabel').textContent=stage===4?'全程终点':'前往'+destination;
+  $('#exitLabel').textContent=lastStage?'全程终点':'前往'+destination;
  }
  $('.board-panel h2').textContent=label;board.setAttribute('aria-label',title+'。'+intro);
  $('#gardenLegend').style.display=scene==='garden'?'flex':'none';$('#valleyLegend').style.display=scene==='garden'?'none':'flex';
  document.body.classList.toggle('coin-world',scene==='coins');
  $('#coinCount').hidden=scene!=='coins';$('#leaveCoins').hidden=scene!=='coins'&&scene!=='night';$('#pickup').classList.remove('spark');
  $('#again').textContent=scene==='garden'?'从第一关再玩一次':'再玩一次';
+ if(food){$('#leaveCoins').hidden=false;$('#leaveCoins').textContent='穿过出口，前往花园'}else $('#leaveCoins').textContent='返回手绘山谷';
  document.body.classList.toggle('night-world',scene==='night');
  $('#attack').hidden=$('#battleHud').hidden=scene!=='night';$('#pulse').classList.remove('glow');
  if(scene==='night')$('#attack').focus({preventScroll:true});
@@ -869,11 +1055,14 @@ function switchPage(){
  else if(district)$('#valleyLegend').textContent='点击楼栋走到楼前。点击10号楼，可以进屋探索。';
  else if(house)houseHint();
  else if(cloud)$('#valleyLegend').textContent=cloudHint;
- else if(dad)$('#valleyLegend').textContent='用方向键移动，或按住地图沿浅色小路拖动。';
+ else if(dad)$('#valleyLegend').replaceChildren('点紫色门，马上去别的地图。',mapShortcut);
+ if(scene==='school')updateDay();
+ if(food){syncFoodPlate();$('#valleyLegend').textContent=foodHint}
  render();
 }
 window.addEventListener('hashchange',switchPage);
 function reset(){
+ landJump();
  stopDadPointer();
  cancelAnimationFrame(flightFrame);flight=null;
  clearInterval(walkTimer);
@@ -881,37 +1070,30 @@ function reset(){
  if(scene==='house')houseHint();
  if(scene==='valley'){hasKey=false;opened=false;updateValleyHint()}
  if(scene==='night'){startBattle();$('#attack').focus({preventScroll:true})}
+ if(scene==='food'){foodPlate.fill(null);closeFoodQuestion();syncFoodPlate();$('#valleyLegend').textContent=foodHint}
  if(scene==='coins'){collected.clear();$('#coinCount').textContent='金币 0 / '+coinTotal;$('#valleyLegend').textContent='走进左上角的紫色传送门可返回山谷。';$('#pickup').classList.remove('spark')}
  render();
 }
 document.addEventListener('keydown',e=>{if(Object.hasOwn(directions,e.key)&&!e.altKey&&!e.ctrlKey&&!e.metaKey){e.preventDefault();move(e.key)}});
 document.addEventListener('keydown',e=>{
- if(scene==='night'&&!won&&e.code==='Space'&&!e.altKey&&!e.ctrlKey&&!e.metaKey&&!(e.target.closest?.('button')&&e.target.id!=='attack'&&!e.target.hasAttribute('data-dir'))){
-  e.preventDefault();if(!e.repeat)battleAction(0,0);
- }
+ if(e.ctrlKey||e.altKey||e.metaKey||e.target.closest?.('input,textarea,select,[contenteditable=true]'))return;
+ if(e.code==='Space'&&!won&&currentFood<0&&!(scene==='school'&&activeLesson>=0)){
+  e.preventDefault();if(!e.repeat)jump();
+ }else if(scene==='night'&&e.code==='KeyJ'&&!won){e.preventDefault();if(!e.repeat)battleAction(0,0)}
 });
+$('#jumpButton').onclick=jump;
 $('#attack').onclick=()=>battleAction(0,0);
 document.querySelectorAll('[data-dir]').forEach(btn=>btn.onclick=()=>move(btn.dataset.dir));
 $('#reset').onclick=reset;$('#again').onclick=()=>{
  if(scene==='garden'&&won){
   reset();for(const k of Object.keys(saves))delete saves[k];
-  hasKey=false;opened=false;collected.clear();location.hash='dad';switchPage();reset();return;
+  hasKey=false;opened=false;collected.clear();foodPlate.fill(null);bag.clear();finishedLessons.clear();dayPhase='pack';dayNote='';activeLesson=-1;relay=0;location.hash='dad';switchPage();reset();return;
  }
  reset();if(scene!=='night')$('#reset').focus();
 };
 $('#choose').onclick=()=>$('#file').click();
-$('#leaveCoins').onclick=()=>{location.hash='valley'};
+$('#leaveCoins').onclick=()=>{location.hash=scene==='food'?'garden':'valley'};
 let selection=0;
-const defaultAvatar=new Image();
-defaultAvatar.onload=()=>{
- if(selection)return;
- photo=defaultAvatar;$('#portrait').src=defaultAvatar.src;$('#portrait').className='photo';render();
-};
-defaultAvatar.onerror=()=>{
- if(selection)return;
- $('#portrait').src=girl.toDataURL();$('#portrait').className='';
-};
-defaultAvatar.src='avatar.png';
 $('#file').onchange=async e=>{
  const file=e.target.files[0];if(!file)return;
  e.target.value='';const token=++selection,url=URL.createObjectURL(file);
@@ -920,10 +1102,360 @@ $('#file').onchange=async e=>{
   const side=Math.min(img.naturalWidth,img.naturalHeight);
   const crop=document.createElement('canvas');crop.width=crop.height=144;
   crop.getContext('2d').drawImage(img,(img.naturalWidth-side)/2,(img.naturalHeight-side)/2,side,side,0,0,144,144);
-  $('#portrait').src=crop.toDataURL();$('#portrait').className='photo';photo=crop;$('#fileHint').textContent='已换上你的图片';render();
+  portrait.src=crop.toDataURL();$('#fileHint').textContent='已换上你的图片';
  }catch{if(token===selection)$('#fileHint').textContent='无法读取图片，请换一张试试。'}
  finally{URL.revokeObjectURL(url)}
 };
+const dayThings=[
+ ['衣服','👕',13,36],['鞋子','👟',14,76],['口罩','😷',31,39],['水杯','🥤',69,38],
+ ['手套','🧤',87,37],['雨衣','🧥',15,57],['雨伞','☂️',32,68],
+ ['电话手表','⌚',86,56],['文具盒','✏️',70,67],['书包','🎒',49,82]
+];
+const lessons=['教学楼 · 数学课','图书馆 · 找绘本','操场 · 接力跑'];
+const campusDoors=[
+ {x:336,y:416,lesson:0},{x:144,y:328,lesson:1},{x:336,y:312,lesson:2},
+ {x:336,y:432,lesson:0},{x:504,y:448,lesson:2}
+];
+const campusBuildings=[[21,290,113,72],[246,337,179,68],[247,441,178,63],[435,361,77,62]];
+const campusZoom=1.45,campusTop=162;
+let pupilX=184,pupilY=240;
+function campusDoorAt(x,y){
+ return campusDoors.find(d=>Math.hypot(x-d.x,y-d.y)<=10);
+}
+function beginCampusLesson(door){
+ if(activeLesson>=0||finishedLessons.has(door.lesson))return;
+ pupilX=door.x;pupilY=door.y;activeLesson=door.lesson;relay=0;dayNote='';updateDay();
+ $('#dayQuiz button').focus({preventScroll:true});
+}
+function leaveCampusLesson(){
+ activeLesson=-1;dayNote='继续逛逛吧，走到金色入口可以参加活动。';updateDay();
+}
+function walkCampus(key){
+ if(dayPhase!=='campus'||activeLesson>=0)return;
+ const [dx,dy]=directions[key],nx=pupilX+8*dx,ny=pupilY+8*dy;
+ if(nx<16||nx>552||ny<224||ny>504)return;
+ if(campusBuildings.some(([x,y,w,h])=>nx>=x-3&&nx<=x+w+3&&ny>=y-3&&ny<=y+h+3))return;
+ const oldDoor=campusDoorAt(pupilX,pupilY);pupilX=nx;pupilY=ny;
+ const door=campusDoorAt(nx,ny);
+ if(door&&door!==oldDoor&&!finishedLessons.has(door.lesson)){beginCampusLesson(door);return}
+ paintDay();
+}
+document.addEventListener('keydown',e=>{
+ if(scene!=='school'||dayPhase!=='campus'||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.key==='Escape'&&activeLesson>=0){leaveCampusLesson();return}
+ const key={w:'ArrowUp',a:'ArrowLeft',s:'ArrowDown',d:'ArrowRight'}[e.key.toLowerCase()];
+ if(key&&activeLesson<0){e.preventDefault();walkCampus(key)}
+});
+const dayStops={
+ pack:['宝心的家 · 清晨','07:05'],stop:['家门口的校车站','07:25'],outbound:['校车 · 开往学校','07:30'],
+ campus:['科技路小学','08:00'],dismissal:['放学集合点','16:00'],inbound:['校车 · 开往宝心的家','16:10'],
+ doorstep:['家门口的校车站','16:25'],home:['回到宝心的家','16:30']
+};
+let dayPhase='pack',bag=new Set(),finishedLessons=new Set(),activeLesson=-1,relay=0,dayNote='',tripProgress=0,busFrame=0,lastBusTick=0;
+const dayCanvas=$('#dayArt'),pen=dayCanvas.getContext('2d');
+function dayBox(x,y,w,h,color,r=0){pen.fillStyle=color;pen.beginPath();pen.roundRect(x,y,w,h,r);pen.fill()}
+function dayOval(x,y,rx,ry,color){pen.fillStyle=color;pen.beginPath();pen.ellipse(x,y,rx,ry,0,0,Math.PI*2);pen.fill()}
+function dayPoly(points,color){pen.fillStyle=color;pen.beginPath();points.forEach(([x,y],i)=>i?pen.lineTo(x,y):pen.moveTo(x,y));pen.closePath();pen.fill()}
+function dayText(text,x,y,font=18,color='#364f4a'){pen.font='bold '+font+'px system-ui';pen.fillStyle=color;pen.textAlign='center';pen.fillText(text,x,y)}
+function dayAvatar(x,y,r){
+ if(!portrait.complete||!portrait.naturalWidth)return;
+ dayOval(x,y,r+3,r+3,'#fffae7');pen.save();pen.beginPath();pen.arc(x,y,r,0,Math.PI*2);pen.clip();pen.drawImage(portrait,x-r,y-r,2*r,2*r);pen.restore();
+}
+function dayTree(x,y,scale){
+ pen.save();pen.translate(x,y);pen.scale(scale,scale);
+ dayOval(4,2,23,6,'#b0bc91');dayBox(-4,-39,8,39,'#946e50',2);dayOval(0,-43,22,26,'#69947c');dayOval(-8,-47,16,18,'#85ad85');dayOval(-13,-53,7,7,'#a7c394');pen.restore();
+}
+function dayRoom(evening){
+ const wall=evening?'#efd3b6':'#f2e1bd';dayBox(0,0,840,356,wall);
+ for(let i=0;i<840;i+=21)dayBox(i,0,3,350,evening?'#eacaad':'#e9d7b3');
+ dayBox(0,348,840,12,'#a98564');dayBox(0,360,840,160,'#d7b791');
+ for(let j=0;j<4;j++){dayBox(0,365+j*44,840,2,'#c19e7c');for(let i=-1;i<5;i++)dayBox(i*210+(j%2)*90,365+j*44,2,43,'#c7a583')}
+ // Morning light, mountain view and checked curtains.
+ dayBox(294,28,252,205,'#ae8665',12);dayBox(301,34,238,191,'#fcf2d4',9);dayBox(309,42,222,169,evening?'#edb89f':'#b4dce0',5);
+ dayOval(479,81,24,24,evening?'#ffd084':'#fff0a5');
+ dayPoly([[309,171],[368,105],[405,145],[455,116],[531,177],[531,211],[309,211]],'#a8c5ac');
+ dayPoly([[309,187],[368,159],[415,173],[469,144],[531,170],[531,211],[309,211]],'#82a58a');
+ dayBox(416,41,7,171,'#fff2d4');dayBox(308,133,224,6,'#fff2d4');
+ for(const x of [284,513]){dayPoly([[x,25],[x+46,25],[x+35,80],[x+22,142],[x+9,170],[x,162]],'#cd8069');for(let k=0;k<3;k++)dayBox(x+5+k*11,29,3,40,'#dfa08a')}
+ dayBox(279,22,283,7,'#805f4b',3);dayBox(285,220,269,12,'#be946b',4);
+ for(const x of [32,564]){
+  dayBox(x,89,245,266,'#b7946e',9);dayBox(x+8,98,229,245,'#edcea2',6);
+  for(const y of [120,221,321]){dayBox(x+4,y,237,8,'#a9815d',3);dayBox(x+4,y,237,3,'#f2d8af')}
+ }
+ dayBox(35,359,156,68,'#a98263',7);dayBox(40,364,146,54,'#dec09a',5);
+ dayBox(535,368,171,11,'#916c52',4);for(const x of [544,686])dayBox(x,379,9,54,'#a67f5d');
+ dayOval(417,429,168,54,'#b9a07f');dayOval(414,422,169,53,'#9ab4a2');dayOval(414,422,151,44,'#d9e0bb');dayOval(414,421,142,38,'#a8bdaa');
+ pen.drawImage(princess,365,232-jumpLift,110,137.5);
+ if(evening){dayText('欢迎回家',420,422,30,'#36594a');dayText('✦',470,252,26,'#c08a37')}
+}
+function dayBuilding(x,y,w,h,name,roof){
+ dayBox(x+4,y+7,w,h,'#acb893',5);dayBox(x,y,w,h,'#f7e5bd',5);
+ dayPoly([[x-4,y+12],[x+10,y-8],[x+w-8,y-8],[x+w+5,y+12]],roof);
+ for(let i=x+13;i<x+w-16;i+=28){dayBox(i,y+21,18,20,'#917d66',2);dayBox(i+2,y+23,14,16,'#acc9bc',1);dayBox(i+8,y+23,2,16,'#ece7c6')}
+ dayText(name,x+w/2,y+h-9,15);
+}
+function dayBus(x,y,west){
+ pen.save();pen.translate(x,y);if(west)pen.scale(-1,1);
+ dayOval(0,10,59,9,'#898d78');dayBox(-62,-51,121,57,'#96652e',12);dayBox(-60,-54,117,55,'#fac74f',10);
+ dayBox(-56,-49,106,7,'#ffde81',3);
+ for(let i=0;i<4;i++){dayBox(-50+i*24,-40,20,20,'#4c625e',3);dayBox(-48+i*24,-38,16,15,'#c1dcd3',2)}
+ dayBox(46,-36,8,20,'#8db5b0',2);dayBox(-59,-12,115,4,'#ad712e');dayBox(50,-7,9,5,'#fff4a8',2);
+ for(const a of [-37,36]){dayOval(a,3,10,10,'#424942');dayOval(a,3,4,4,'#bac6b3')}
+ pen.restore();dayText('校车',x,y-13,11,'#493d30');
+}
+function dayTown(){
+ const late=['dismissal','inbound','doorstep'].includes(dayPhase);
+ dayBox(0,0,840,520,late?'#edddbd':'#c2ded7');dayOval(750,46,25,25,late?'#ffbe74':'#fff1b6');
+ for(const [x,y] of [[64,45],[341,28],[542,52]]){dayBox(x,y,81,10,'#f6f3db',5);dayBox(x+18,y-10,41,17,'#f6f3db',8)}
+ dayPoly([[0,96],[80,66],[182,94],[305,54],[378,87],[461,62],[550,100],[665,71],[840,105],[840,520],[0,520]],late?'#bac7a4':'#accaae');
+ dayBox(0,119,840,401,'#cfdbb6');dayBox(0,122,840,97,'#f6e6c3');dayBox(0,132,840,73,'#909c98');
+ for(let x=0;x<840;x+=46)dayBox(x,166,24,4,'#f8eacb',2);
+ dayBox(39,110,105,26,'#476b60',5);dayText('科技路',91,129,16,'#fff6d9');
+ dayBox(305,93,25,142,'#bc9f77',4);for(let i=0;i<12;i++)dayBox(307,98+i*11,21,2,'#e3c898');dayBox(301,89,4,148,'#846d56');dayBox(330,89,4,148,'#846d56');dayText('天桥',317,82,14);
+ dayBox(153,208,63,312,'#e8d9b6');dayBox(167,211,33,309,'#aaa995');
+ for(let y=214;y<510;y+=34)dayBox(182,y,3,14,'#eddfba');
+ dayBuilding(21,290,113,72,'图书馆','#7c9e99');
+ dayBuilding(246,337,179,68,'教学楼','#bd8066');dayBuilding(247,441,178,63,'教学楼','#c98b70');
+ dayBuilding(435,361,77,62,'会议室','#8b9a93');
+ function track(x,y,w,h){dayBox(x,y,w,h,'#ba806b',h/2);dayBox(x+5,y+5,w-10,h-10,'#f4d7ad',(h-10)/2);dayBox(x+8,y+8,w-16,h-16,'#c88d78',(h-16)/2);dayBox(x+14,y+14,w-28,h-28,'#a8c29a',(h-28)/2);dayText('操场',x+w/2,y+h/2+6,16)}
+ track(242,245,198,66);track(457,455,105,53);
+ dayBuilding(631,318,149,100,'宝心的家','#bd755d');dayBox(691,344,31,47,'#bfa380',3);
+ dayBox(586,270,33,26,'#547f74',4);dayText('站',603,289,15,'#fff8de');dayBox(601,295,4,29,'#776953');
+ for(const [x,y,s] of [[569,352,1],[795,347,.8],[590,438,.9],[739,474,1],[64,475,1],[480,294,.7],[102,272,.7]])dayTree(x,y,s);
+ const riding=dayPhase==='outbound'||dayPhase==='inbound';
+ let busX=dayPhase==='stop'||dayPhase==='doorstep'?668:174;
+ if(riding)busX=dayPhase==='outbound'?668-494*tripProgress:174+494*tripProgress;
+ dayBus(busX,184,dayPhase!=='inbound'&&dayPhase!=='doorstep');
+ if(riding){dayAvatar(busX-8,152,9)}
+ else if(dayPhase==='campus'){
+  for(const d of campusDoors){
+   const done=finishedLessons.has(d.lesson);
+   dayOval(d.x,d.y,11,6,done?'#52785d':'#966324');dayOval(d.x,d.y-2,9,4,done?'#a6c79d':'#ffdc72');
+  }
+  dayOval(pupilX,pupilY+1,11,3,'#839477');pen.drawImage(princess,pupilX-14,pupilY-34-jumpLift,28,35);
+ }else if(dayPhase==='dismissal')pen.drawImage(princess,173,225-jumpLift,40,50);else pen.drawImage(princess,621,251-jumpLift,40,50);
+}
+function paintDay(){
+ if(dayPhase==='campus'){
+  pen.save();pen.scale(campusZoom,campusZoom);pen.translate(0,-campusTop);dayTown();pen.restore();return;
+ }
+ if(dayPhase==='pack'||dayPhase==='home')dayRoom(dayPhase==='home');else dayTown();
+}
+function dayButton(parent,text,onClick){
+ const button=document.createElement('button');button.type='button';button.textContent=text;button.onclick=onClick;parent.append(button);return button;
+}
+function dayPin(text,icon,x,y,action){
+ const btn=dayButton($('#dayTargets'),text,action);btn.style.left=x+'%';btn.style.top=y+'%';
+ if(icon){const pic=document.createElement('span');pic.className='item-pic';pic.textContent=icon;pic.setAttribute('aria-hidden','true');btn.prepend(pic)}
+ else btn.className='activity';return btn;
+}
+function pickThing(i){
+ if(dayPhase!=='pack'||bag.has(i))return;bag.add(i);
+ const name=dayThings[i][0];dayNote=['衣服','雨衣'].includes(name)?'穿好了'+name+'。':name==='鞋子'?'鞋带系好啦！':name==='电话手表'?'电话手表戴好了。':name==='书包'?'书包准备好了。':name+'准备好了。';
+ if(bag.size===dayThings.length)dayNote='十样东西齐了！背上书包去等校车吧。';updateDay();
+}
+function goDay(phase,note=''){
+ dayPhase=phase;dayNote=note;activeLesson=-1;
+ if(phase==='campus'){pupilX=184;pupilY=240}
+ updateDay();
+}
+function rideDay(phase){
+ tripProgress=0;lastBusTick=0;goDay(phase);
+}
+function animateBus(now){
+ if(scene!=='school'||!['outbound','inbound'].includes(dayPhase))return;
+ if(lastBusTick)tripProgress=Math.min(1,tripProgress+Math.min(100,now-lastBusTick)/3100);
+ lastBusTick=now;paintDay();
+ if(tripProgress===1){goDay(dayPhase==='outbound'?'campus':'doorstep');return}
+ busFrame=requestAnimationFrame(animateBus);
+}
+function lessonAnswer(correct){
+ if(!correct){dayNote='再看一眼，试试另一个答案。';$('#dayMessage').textContent=dayNote;return}
+ if(activeLesson===2&&++relay<3){dayNote='跑过第 '+relay+' 面彩旗！';updateDay();$('#dayQuiz button').focus({preventScroll:true});return}
+ finishedLessons.add(activeLesson);activeLesson=-1;
+ if(finishedLessons.size===3){goDay('dismissal','叮铃铃！放学啦，黄色校车已在校门口等你。');return}
+ dayNote='完成啦！去另一个地点看看。';updateDay();
+}
+function updateDay(){
+ const pack=dayPhase==='pack',campus=dayPhase==='campus',home=dayPhase==='home';
+ $('#dayReplay').hidden=!home;
+ const [place,time]=dayStops[dayPhase];$('#dayPlace').textContent=place;
+ $('#dayTime').textContent=campus?['08:00','10:10','14:30'][finishedLessons.size]:time;
+ const targets=$('#dayTargets'),quiz=$('#dayQuiz'),list=$('#dayList'),action=$('#dayAction');
+ targets.replaceChildren();quiz.replaceChildren();list.replaceChildren();quiz.hidden=true;
+ const packing=pack||dayPhase==='stop'||dayPhase==='outbound';
+ $('#dayListTitle').textContent=packing?'出门清单':home?'今天的足迹':'校园任务';
+ const names=packing?dayThings.map(item=>item[0]):home?['带齐十样用品','乘校车去学校','完成三项校园任务','放学坐车到家']:lessons;
+ names.forEach((name,i)=>{const li=document.createElement('li');li.textContent=name;li.classList.toggle('done',home||(packing?bag:finishedLessons).has(i));list.append(li)});
+ $('#dayCount').textContent=packing?bag.size+' / 10':home?'4 / 4':finishedLessons.size+' / 3';
+ if(pack)dayThings.forEach(([label,icon,x,y],i)=>{if(!bag.has(i))dayPin(label,icon,x,y,()=>pickThing(i))});
+ if(campus){
+  [[336,358],[78,312],[338,263]].forEach(([x,y],i)=>{
+   if(!finishedLessons.has(i)&&activeLesson<0)dayPin(['上数学课','去找绘本','参加接力'][i],'',x*campusZoom/840*100,(y-campusTop)*campusZoom/520*100,()=>beginCampusLesson(campusDoors[i]));
+  });
+  if(activeLesson>=0){
+   quiz.hidden=false;const prompt=document.createElement('strong');prompt.textContent=['3 支铅笔加上 2 支，一共有几支？','书单上写着《月亮的小船》，你要借哪本？','操场接力！依次跑过三面彩旗。'][activeLesson];quiz.append(prompt,document.createElement('br'));
+   const answers=[['4 支','5 支','6 支'],['《森林邮局》','《月亮的小船》','《种子日记》'],['跑向第 '+(relay+1)+' 面旗 ⚑']][activeLesson];
+   answers.forEach((a,i)=>dayButton(quiz,a,()=>lessonAnswer(activeLesson===2||i===1)));
+   dayButton(quiz,'先去别处',leaveCampusLesson);
+  }
+ }
+ const notes={pack:'点房间里的物品，把出门清单逐项打勾。',stop:'书包背好了。黄色校车到了，上车吧！',outbound:'校车正沿科技路开往学校……',campus:'用方向键或 WASD 逛校园。走到教学楼、图书馆或操场旁的金色入口，就能参加活动。',dismissal:'放学了，去校门口坐回家的校车。',inbound:'夕阳照着车窗，小黄校车正送你回家……',doorstep:'到站啦！带好书包，下车进家门。',home:'宝心平安到家！今日的四枚足迹都收集齐啦。'};
+ $('#dayMessage').textContent=dayNote||notes[dayPhase];
+ const actions={pack:['背上书包，出门',()=>{if(bag.size===10)goDay('stop')}],stop:['登上黄色校车',()=>rideDay('outbound')],dismissal:['坐校车回家',()=>rideDay('inbound')],doorstep:['下车，回家啦',()=>goDay('home')],home:['下一关：美食迷宫 →',()=>{location.hash='food';switchPage()}]};
+ const spec=actions[dayPhase];action.hidden=!spec;action.disabled=pack&&bag.size<10;
+ if(spec){action.textContent=spec[0];action.onclick=spec[1]}else action.onclick=null;
+ paintDay();cancelAnimationFrame(busFrame);
+ if(['outbound','inbound'].includes(dayPhase)){lastBusTick=0;busFrame=requestAnimationFrame(animateBus)}
+}
+$('#dayReplay').onclick=()=>{bag.clear();finishedLessons.clear();relay=0;goDay('pack')};
+const foodMap=[
+ '###############','#..1..#....2..#','#.###.#.###.#.#','#...#.....#.#.#','###.#.###.#.#.#',
+ '#3..#..4..#..5#','#.#.#####.###.#','#.#.......#...#','#.#####.#.#.#.#','#...6...#...#E#','###############'
+];
+const foodStops=[
+ {icon:'🥚',name:'鸡蛋',ask:'谁的蛋白质多？',options:[['🥚','鸡蛋'],['🍬','糖果']],why:'鸡蛋里的蛋白质，能帮身体长大。鱼和瘦肉里也有哦！'},
+ {icon:'🫘',name:'豆腐',ask:'谁是黄豆做的，蛋白质也多？',options:[['🫘','豆腐'],['🥔','土豆']],why:'黄豆可以做成豆腐，豆腐里也有蛋白质。'},
+ {icon:'🥦',name:'菜园',ask:'哪盘菜的颜色更多？',options:[['🥦','西兰花和胡萝卜'],['🥒','一盘黄瓜']],why:'黄瓜也很好。换着吃不同颜色的菜，能吃到更多种营养。'},
+ {icon:'🍎',name:'苹果',ask:'课间有点饿，选哪个当点心？',options:[['🍎','苹果'],['🍭','棒棒糖']],why:'苹果适合当点心。棒棒糖很甜，偶尔吃一小份就好。'},
+ {icon:'🌽',name:'小吃',ask:'想少吃点盐，选哪个？',options:[['🌽','清水煮玉米'],['🍟','撒了盐的薯条']],why:'玉米煮熟就很香。加了盐的薯条，少吃一些就好。'},
+ {icon:'💧',name:'水壶',ask:'什么时候喝水好？',options:[['💧','课间喝几口'],['⏰','等很渴才喝']],why:'一天里分几次喝白水。课间喝几口，跑完步也记得喝。'}
+];
+const foodPlate=Array(foodStops.length).fill(null);
+const foodHint='点食物，宝心就会走过去。装满 6 格，再点右下角的野餐桌。';
+let currentFood=-1,foodOrigin='dad',foodBackdrop=null;
+function foodPoints(){return foodPlate.reduce((sum,p)=>sum+(p?(p.correct?10:-3):0),0)}
+// Draw the same food sticker on the map, choice card and picnic plate.
+const foodPictures=new Map();
+function foodPicture(icon){
+ if(foodPictures.has(icon))return foodPictures.get(icon);
+ const img=document.createElement('canvas');img.width=img.height=160;const c=img.getContext('2d');c.scale(2.5,2.5);
+ c.lineCap=c.lineJoin='round';
+ function shape(d,color,edge){const p=new Path2D(d);c.fillStyle=color;c.fill(p);if(edge){c.strokeStyle=edge;c.lineWidth=1.6;c.stroke(p)}}
+ function oval(x,y,rx,ry,color,angle=0){c.fillStyle=color;c.beginPath();c.ellipse(x,y,rx,ry,angle,0,Math.PI*2);c.fill()}
+ function line(d,color,width){c.strokeStyle=color;c.lineWidth=width;c.stroke(new Path2D(d))}
+ function smile(x,y){oval(x-5,y,1.25,1.7,'#584333');oval(x+5,y,1.25,1.7,'#584333');line('M'+(x-2)+' '+(y+3)+' q2 2.8 4 0','#584333',1.2)}
+ oval(32,54,21,4,'#dfcda6');
+ switch(icon){
+ case '🥚':
+  shape('M13 37 Q16 17 28 8 Q35 3 43 15 Q56 35 49 47 Q43 58 28 55 Q11 53 13 37Z','#fff9e6','#bca382');oval(33,38,12,12,'#efb840');oval(30,34,5,3,'#ffdb70');smile(34,39);break;
+ case '🫘':
+  shape('M8 23 L29 13 L55 19 L55 43 L33 54 L9 47Z','#e4c991','#987d56');shape('M9 23 L30 14 L54 19 L33 31Z','#fff2cf');shape('M10 25 L32 32 L32 52 L10 46Z','#f4dfae');smile(21,37);oval(39,23,5,2,'#70a269',-.4);break;
+ case '🥦':
+  shape('M18 25 L28 41 L26 53 L36 54 L34 39 L45 24 L39 24 L32 32 L28 22Z','#92b768','#658c54');
+  for(const [a,b,r] of [[17,24,9],[24,17,11],[36,15,11],[43,23,10],[31,25,10]]){oval(a,b,r,r,'#4c8a55');oval(a-2,b-3,r*.7,r*.55,'#75ab68')}
+  shape('M42 34 Q51 27 56 37 Q56 42 39 55 Q36 55 38 49Z','#ed9147','#ae6840');line('M51 34 Q59 24 58 20 M51 32 L51 23','#609554',3);break;
+ case '🍎':
+  shape('M31 18 C12 6 3 26 12 44 Q20 59 31 52 Q45 60 53 42 C64 20 47 8 33 18Z','#de6255','#a24c41');oval(20,25,4,7,'#f49b82',.6);line('M32 20 Q30 11 34 7','#73543b',3);oval(40,11,8,4,'#699659',-.4);smile(34,34);break;
+ case '🌽':
+  oval(31,32,13,24,'#e8a741',.37);for(let y=15;y<47;y+=7)for(let col=-1;col<=1;col++)oval(34-(y-20)*.35+col*6,y,2.4,2.6,'#ffdd65');
+  shape('M19 54 Q8 43 12 28 Q24 37 24 49 Q32 40 48 38 Q39 56 19 54Z','#70a36a','#518653');break;
+ case '💧':
+  shape('M21 9 L41 9 L41 17 Q48 19 48 27 L48 49 Q47 55 40 55 L23 55 Q16 55 16 49 L16 26 Q16 21 22 17Z','#9edbd7','#598e92');shape('M17 34 Q25 30 34 34 Q40 36 47 32 L47 49 Q47 54 41 54 L23 54 Q17 54 17 48Z','#69bec7');shape('M20 9 Q20 5 24 5 H39 Q43 5 43 9 V13 H20Z','#eeab58','#ba814d');line('M22 24 V33','#e0faf0',3);smile(33,40);break;
+ case '🍬':shape('M3 19 L18 24 L17 37 L4 44 L7 32Z M48 24 L61 18 L58 31 L61 43 L46 39Z','#95b4d9','#738dae');oval(32,31,18,15,'#e890a8');line('M24 20 Q35 26 37 43','#fff0db',4);break;
+ case '🥔':oval(32,33,23,16,'#cfa26e',-.45);for(const [a,b] of [[19,30],[27,40],[41,25],[44,34]])oval(a,b,2.4,1.5,'#a47b51');break;
+ case '🥒':for(const [a,b] of [[42,24],[32,32],[21,41]]){oval(a,b,14,10,'#478253',.3);oval(a,b-2,12,8,'#c1d99d',.3);oval(a-3,b-2,2.3,1.6,'#87b078')}break;
+ case '🍭':line('M35 31 L23 55','#b28e6d',4);oval(36,25,18,18,'#d986aa');line('M35 25 Q39 18 43 24 Q46 38 32 36 Q17 31 26 17 Q35 7 47 17','#ffe5a5',3.5);break;
+ case '🍟':for(let i=0;i<5;i++){c.save();c.translate(15+i*7,31);c.rotate((i-2)*.12);c.fillStyle='#edbb50';c.fillRect(-2,-22+(i%2)*4,6,26);c.restore()}shape('M11 29 Q31 39 53 29 L48 53 Q32 58 16 52Z','#d77259','#ac5848');break;
+ case '⏰':oval(32,33,20,20,'#818aa4');oval(32,33,16,16,'#fff1cf');line('M32 21 V32 L41 38','#65564b',3);oval(15,14,8,4,'#d99e6c',-.6);oval(49,14,8,4,'#d99e6c',.6);break;
+ }
+ foodPictures.set(icon,img);return img;
+}
+function sticker(icon){
+ const c=document.createElement('canvas');c.className='food-sticker';c.width=c.height=160;c.setAttribute('aria-hidden','true');c.getContext('2d').drawImage(foodPicture(icon),0,0);return c;
+}
+function syncFoodPlate(){
+ $('#foodScore').textContent=foodPoints()+' 分';$('#trayCount').textContent='野餐篮 '+foodPlate.filter(Boolean).length+' / '+foodStops.length;
+ const tray=$('#trayIcons');tray.replaceChildren();
+ for(const p of foodPlate){const slot=document.createElement('span');slot.className='plate-slot';if(p)slot.append(sticker(p.icon));tray.append(slot)}
+}
+function drawFoodMaze(){
+ if(!foodBackdrop){
+  const art=document.createElement('canvas');art.width=720;art.height=528;const c=art.getContext('2d');
+  for(let j=0;j<foodMap.length;j++)for(let i=0;i<foodMap[j].length;i++){
+   const a=i*size,b=j*size,t=foodMap[j][i],seed=(i*23+j*41);
+   if(t==='#'){
+    rect(c,'#916446',a,b,48,48);rect(c,'#b78756',a+2,b+30,44,13);rect(c,'#d0a170',a+3,b+34,42,2);
+    rect(c,'#456d50',a+1,b+1,46,31);rect(c,'#61865a',a+3,b+2,42,24);
+    for(let k=0;k<4;k++){const px=a+3+(seed+k*13)%34,py=b+3+(seed+k*7)%16;
+     rect(c,'#94ab6b',px,py,9,4);rect(c,'#759355',px+3,py+4,7,4);
+     if((seed+k)%6===0)rect(c,'#df8d65',px+1,py+5,6,6);
+    }
+   }else{
+    rect(c,(i+j)%2?'#f0dcb9':'#f3e2c2',a,b,48,48);
+    if(foodMap[j-1][i]==='#')rect(c,'#dcc39f',a,b,48,4);
+    rect(c,'#e0c9a4',a+seed%26+2,b+30,7,2);
+   }
+  }
+  // Gingham cloth and wooden legs mark the picnic-table finish.
+  const a=13*size,b=9*size;
+  rect(c,'#91654d',a+7,b+18,6,24);rect(c,'#91654d',a+35,b+18,6,24);
+  rect(c,'#ffecca',a+2,b+8,44,22);
+  for(let n=0;n<5;n++)rect(c,'#d7816a',a+3+n*9,b+8,4,22);
+  rect(c,'#d7816a',a+2,b+23,44,4);
+  c.fillStyle='#664932';c.font='bold 13px system-ui';c.textAlign='center';c.fillText('野餐桌',a+24,b+47);
+  foodBackdrop=art;
+ }
+ ctx.drawImage(foodBackdrop,0,0);
+ for(let j=1;j<10;j++)for(let i=1;i<14;i++){
+  const id=Number(foodMap[j][i])-1;if(!foodStops[id]||foodPlate[id])continue;
+  const cx=i*size+24,cy=j*size+24;ctx.save();ctx.beginPath();ctx.ellipse(cx,cy+6,18,11,0,0,Math.PI*2);ctx.fillStyle='#beaa85';ctx.fill();
+  ctx.beginPath();ctx.ellipse(cx,cy+3,18,12,0,0,Math.PI*2);ctx.fillStyle='#fffae7';ctx.fill();
+  ctx.drawImage(foodPicture(foodStops[id].icon),cx-22,cy-24,44,39);ctx.font='bold 12px system-ui';ctx.textAlign='center';ctx.fillStyle='#583f2e';ctx.fillText(foodStops[id].name,cx,cy+22);ctx.restore();
+ }
+}
+function closeFoodQuestion(){currentFood=-1;$('#foodQuiz').hidden=true}
+function openFoodQuestion(id){
+ clearInterval(walkTimer);
+ currentFood=id;const s=foodStops[id];$('#foodQuiz').hidden=false;
+ $('#foodCategory').textContent=s.icon+' '+s.name;$('#foodPrompt').textContent=s.ask;
+ $('#foodReason').hidden=$('#foodContinue').hidden=true;
+ const choices=$('#foodChoices');choices.replaceChildren();
+ const order=Math.random()<.5?[0,1]:[1,0];
+ for(const k of order){
+  const [icon,label]=s.options[k],btn=dayButton(choices,label,()=>{
+   if(currentFood!==id||foodPlate[id])return;
+   const correct=k===0;foodPlate[id]={correct,icon};choices.replaceChildren();
+   const tasted=sticker(icon);tasted.className='taste';choices.append(tasted);
+   $('#foodPrompt').textContent=correct?'选对啦！＋10 分':'再学一招！−3 分';
+   $('#foodReason').textContent=(correct?'':'下次选「'+s.options[0][1]+'」。')+s.why;
+   $('#foodReason').hidden=$('#foodContinue').hidden=false;$('#foodContinue').focus({preventScroll:true});syncFoodPlate();render();
+  });
+  btn.prepend(sticker(icon));
+ }
+ choices.firstElementChild.focus({preventScroll:true});
+}
+$('#foodContinue').onclick=()=>{
+ closeFoodQuestion();$('#valleyLegend').textContent=foodPlate.every(Boolean)?'餐盘集齐啦！去右下角的野餐桌。':foodHint;
+};
+function moveFood(dx,dy){
+ if(currentFood>=0)return;
+ const tile=foodMap[y+dy]?.[x+dx];if(!tile||tile==='#')return;
+ x+=dx;y+=dy;steps++;render();const id=Number(tile)-1;
+ if(x===1&&y===1){clearInterval(walkTimer);location.hash='school';switchPage();return}
+ if(foodStops[id]&&!foodPlate[id]){openFoodQuestion(id);return}
+ if(tile==='E'){
+  if(foodPlate.every(Boolean)){won=true;showWin()}
+  else $('#valleyLegend').textContent='野餐桌到了！还有 '+foodPlate.filter(p=>!p).length+' 个小站等你探索。';
+ }
+}
+board.addEventListener('click',e=>{
+ if(scene!=='food'||won||currentFood>=0)return;
+ const r=board.getBoundingClientRect(),gx=Math.floor((e.clientX-r.left)*15/r.width),gy=Math.floor((e.clientY-r.top)*11/r.height);
+ if(!foodMap[gy]?.[gx]||foodMap[gy][gx]==='#')return;
+ clearInterval(walkTimer);const queue=[[x,y,[]]],seen=new Set([y*15+x]);
+ for(const [a,b,path] of queue){
+  if(a===gx&&b===gy){
+   if(path.length){let n=0;walkTimer=setInterval(()=>{moveFood(...path[n++]);if(n>=path.length||won||currentFood>=0)clearInterval(walkTimer)},95)}
+   return;
+  }
+  for(const step of Object.values(directions)){
+   const i=a+step[0],j=b+step[1],tile=foodMap[j]?.[i],index=j*15+i;
+   if(!tile||tile==='#'||seen.has(index)||(i===1&&j===1&&(gx!==1||gy!==1)))continue;
+   seen.add(index);queue.push([i,j,[...path,step]]);
+  }
+ }
+});
 switchPage();render();
 </script>
 </html>

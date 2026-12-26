@@ -14592,11 +14592,12 @@
     "thumbnail": "/assets/images/games/dad-maze.jpg",
     "gameType": "local-iframe",
     "gameUrl": "/games/dad-maze/",
-    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261222-avatar#dad",
+    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261226-seven-stages#dad",
     "embedHeight": 850,
     "controls": [
       "Use arrow keys, the on-screen direction pad, or hold and drag along the path.",
-      "Choose 回到起点 to restart the current scene."
+      "Choose 回到起点 to restart the current scene.",
+      "Use the purple map selector to jump to a different scene."
     ],
     "mobileSupported": true,
     "deviceSupportText": "Keyboard, mouse or on-screen direction buttons. The original game interface is in Chinese.",
@@ -14625,7 +14626,7 @@
       },
       {
         "question": "How do I start the full maze journey?",
-        "answer": "Choose 开始游戏 / Start journey on the Maze Game page. It begins at 爸爸迷宫, then connects Cloud Vine Platforms, Neighborhood Map, Building Exploration and Garden Maze in order."
+        "answer": "Choose 开始游戏 / Start journey on the Maze Game page. The route is Dad’s Maze, Cloud Vine Platforms, Neighborhood Map, Building Exploration, Baoxin’s School Day, Baoxin’s Food Maze, then Garden Maze."
       },
       {
         "question": "Does choosing an avatar upload my photo?",
@@ -14651,7 +14652,7 @@
     "thumbnail": "/assets/images/games/cloud-vine-platforms.jpg",
     "gameType": "local-iframe",
     "gameUrl": "/games/cloud-vine-platforms/",
-    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261222-avatar#cloud",
+    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261226-seven-stages#cloud",
     "embedHeight": 850,
     "controls": [
       "Click or tap a glowing landing point, or use the direction controls.",
@@ -14684,7 +14685,7 @@
       },
       {
         "question": "How do I start the full maze journey?",
-        "answer": "Choose 开始游戏 / Start journey on the Maze Game page. It begins at 爸爸迷宫, then connects Cloud Vine Platforms, Neighborhood Map, Building Exploration and Garden Maze in order."
+        "answer": "Choose 开始游戏 / Start journey on the Maze Game page. The route is Dad’s Maze, Cloud Vine Platforms, Neighborhood Map, Building Exploration, Baoxin’s School Day, Baoxin’s Food Maze, then Garden Maze."
       },
       {
         "question": "Does choosing an avatar upload my photo?",
@@ -14710,7 +14711,7 @@
     "thumbnail": "/assets/images/games/neighborhood-map.jpg",
     "gameType": "local-iframe",
     "gameUrl": "/games/neighborhood-map/",
-    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261222-avatar#district",
+    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261226-seven-stages#district",
     "embedHeight": 850,
     "controls": [
       "Use arrow keys or the direction pad; click or tap the map to walk toward a destination.",
@@ -14743,7 +14744,7 @@
       },
       {
         "question": "How do I start the full maze journey?",
-        "answer": "Choose 开始游戏 / Start journey on the Maze Game page. It begins at 爸爸迷宫, then connects Cloud Vine Platforms, Neighborhood Map, Building Exploration and Garden Maze in order."
+        "answer": "Choose 开始游戏 / Start journey on the Maze Game page. The route is Dad’s Maze, Cloud Vine Platforms, Neighborhood Map, Building Exploration, Baoxin’s School Day, Baoxin’s Food Maze, then Garden Maze."
       },
       {
         "question": "Does choosing an avatar upload my photo?",
@@ -14769,7 +14770,7 @@
     "thumbnail": "/assets/images/games/building-exploration.jpg",
     "gameType": "local-iframe",
     "gameUrl": "/games/building-exploration/",
-    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261222-avatar#house",
+    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261226-seven-stages#house",
     "embedHeight": 850,
     "controls": [
       "Use Left and Right to walk; use Up and Down at the central staircase. The direction pad also works.",
@@ -14789,7 +14790,7 @@
     "howToPlay": [
       "Click inside the game to give it keyboard focus, or use its on-screen controls.",
       "Explore each floor and return to the central staircase whenever you need to move up or down.",
-      "Use the scene’s gates to continue the journey, or return to the Maze Game menu to choose another starting scene."
+      "Use the exit or the school shortcut to continue to Baoxin’s School Day."
     ],
     "tips": [
       "Move to the staircase before pressing Up or Down to change floors.",
@@ -14802,11 +14803,120 @@
       },
       {
         "question": "How do I start the full maze journey?",
-        "answer": "Choose 开始游戏 / Start journey on the Maze Game page. It begins at 爸爸迷宫, then connects Cloud Vine Platforms, Neighborhood Map, Building Exploration and Garden Maze in order."
+        "answer": "Choose 开始游戏 / Start journey on the Maze Game page. The route is Dad’s Maze, Cloud Vine Platforms, Neighborhood Map, Building Exploration, Baoxin’s School Day, Baoxin’s Food Maze, then Garden Maze."
       },
       {
         "question": "Does choosing an avatar upload my photo?",
         "answer": "The game reads the selected image in your browser and uses it as the character avatar. Its image-selection code does not upload the file."
+      }
+    ]
+  },
+  {
+    "id": "xiaoman-baoxin-school-day",
+    "slug": "baoxin-school-day",
+    "title": "宝心的上学日",
+    "description": "Pack Baoxin’s schoolbag, ride the yellow bus and complete three campus activities in this interactive school day.",
+    "category": "Maze",
+    "tags": [
+      "maze",
+      "Baoxin",
+      "Baoxin’s School Day",
+      "宝心的上学日",
+      "小满",
+      "迷宫",
+      "school"
+    ],
+    "thumbnail": "/assets/images/games/baoxin-school-day.jpg",
+    "gameType": "local-iframe",
+    "gameUrl": "/games/baoxin-school-day/",
+    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261226-seven-stages#school",
+    "embedHeight": 850,
+    "controls": [
+      "Click or tap items in the room to pack them.",
+      "Use the arrow keys or WASD to explore campus, or tap a lesson marker."
+    ],
+    "mobileSupported": true,
+    "deviceSupportText": "Mouse, touch and keyboard controls. The game interface is in Chinese.",
+    "sourceProvider": "Gameul",
+    "licenseStatus": "user-provided-local",
+    "inLanguage": "zh-CN",
+    "featured": true,
+    "status": "published",
+    "playMode": "SinglePlayer",
+    "seoTitle": "Baoxin’s School Day (宝心的上学日) – Play Online | Gameul",
+    "seoDescription": "Pack Baoxin’s schoolbag, ride the yellow bus and complete three campus activities in this interactive school day.",
+    "about": "Pack Baoxin’s schoolbag, ride the yellow bus and complete three campus activities in this interactive school day. This scene is part of the seven-stage maze journey and can be started on its own.",
+    "howToPlay": [
+      "Find the ten items on the packing list, then head out and board the bus.",
+      "Visit the classroom, library and playground to finish three activities.",
+      "Take the bus home, then choose the next stage to open the Food Maze."
+    ],
+    "tips": [
+      "The checklist shows which objects or campus activities are still missing."
+    ],
+    "faqs": [
+      {
+        "question": "Why is the button to leave for school disabled?",
+        "answer": "Find all ten items in the room to finish packing and enable the button."
+      },
+      {
+        "question": "How do I start the full maze journey?",
+        "answer": "Choose 开始游戏 / Start journey on the Maze Game page. The route is Dad’s Maze, Cloud Vine Platforms, Neighborhood Map, Building Exploration, Baoxin’s School Day, Baoxin’s Food Maze, then Garden Maze."
+      }
+    ]
+  },
+  {
+    "id": "xiaoman-baoxin-food-maze",
+    "slug": "baoxin-food-maze",
+    "title": "宝心的美食迷宫",
+    "description": "Guide Baoxin through six food stations, answer picnic questions and reach the picnic table with a full basket.",
+    "category": "Maze",
+    "tags": [
+      "maze",
+      "Baoxin",
+      "Baoxin’s Food Maze",
+      "宝心的美食迷宫",
+      "小满",
+      "迷宫",
+      "food"
+    ],
+    "thumbnail": "/assets/images/games/baoxin-food-maze.jpg",
+    "gameType": "local-iframe",
+    "gameUrl": "/games/baoxin-food-maze/",
+    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261226-seven-stages#food",
+    "embedHeight": 850,
+    "controls": [
+      "Use the arrow keys or on-screen direction buttons to walk.",
+      "Click or tap a food station to walk toward it, then choose an answer."
+    ],
+    "mobileSupported": true,
+    "deviceSupportText": "Mouse, touch and keyboard controls. The game interface is in Chinese.",
+    "sourceProvider": "Gameul",
+    "licenseStatus": "user-provided-local",
+    "inLanguage": "zh-CN",
+    "featured": true,
+    "status": "published",
+    "playMode": "SinglePlayer",
+    "seoTitle": "Baoxin’s Food Maze (宝心的美食迷宫) – Play Online | Gameul",
+    "seoDescription": "Guide Baoxin through six food stations, answer picnic questions and reach the picnic table with a full basket.",
+    "about": "Guide Baoxin through six food stations, answer picnic questions and reach the picnic table with a full basket. This scene is part of the seven-stage maze journey and can be started on its own.",
+    "howToPlay": [
+      "Visit each of the six food stations in the maze.",
+      "Answer the question at each stop to fill a slot in the picnic basket.",
+      "Reach the picnic table in the lower-right corner and continue to Garden Maze."
+    ],
+    "tips": [
+      "Check the basket counter to see how many stations remain.",
+      "Use 重玩美食迷宫 to reset the maze and questions."
+    ],
+    "faqs": [
+      {
+        "question": "How does the Food Maze score work?",
+        "answer": "A correct answer earns 10 points and an incorrect answer deducts 3. Complete all six stations before visiting the picnic table."
+      },
+      {
+        "question": "How do I start the full maze journey?",
+        "answer": "Choose 开始游戏 / Start journey on the Maze Game page. The route is Dad’s Maze, Cloud Vine Platforms, Neighborhood Map, Building Exploration, Baoxin’s School Day, Baoxin’s Food Maze, then Garden Maze."
       }
     ]
   },
@@ -14828,7 +14938,7 @@
     "thumbnail": "/assets/images/games/garden-maze.jpg",
     "gameType": "local-iframe",
     "gameUrl": "/games/garden-maze/",
-    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261222-avatar#garden",
+    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261226-seven-stages#garden",
     "embedHeight": 850,
     "controls": [
       "Use arrow keys or the on-screen direction buttons to move through the maze.",
@@ -14861,7 +14971,7 @@
       },
       {
         "question": "How do I start the full maze journey?",
-        "answer": "Choose 开始游戏 / Start journey on the Maze Game page. It begins at 爸爸迷宫, then connects Cloud Vine Platforms, Neighborhood Map, Building Exploration and Garden Maze in order."
+        "answer": "Choose 开始游戏 / Start journey on the Maze Game page. The route is Dad’s Maze, Cloud Vine Platforms, Neighborhood Map, Building Exploration, Baoxin’s School Day, Baoxin’s Food Maze, then Garden Maze."
       },
       {
         "question": "Does choosing an avatar upload my photo?",
