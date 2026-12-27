@@ -14498,8 +14498,7 @@
     "howToPlay": [],
     "tips": [],
     "faqs": []
-  }
-,
+  },
   {
     "id": "provider-super-mario-bros",
     "slug": "super-mario-bros",
@@ -14976,6 +14975,1293 @@
       {
         "question": "Does choosing an avatar upload my photo?",
         "answer": "The game reads the selected image in your browser and uses it as the character avatar. Its image-selection code does not upload the file."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-12-mini-battles-2",
+    "slug": "12-mini-battles-2",
+    "title": "12 Mini Battles 2",
+    "category": "2 Player",
+    "description": "Compete at the goal, on the court and behind the wheel in 12 Mini Battles 2. Each player needs just one key.",
+    "tags": [
+      "双人",
+      "two player",
+      "local multiplayer",
+      "party",
+      "双人小游戏"
+    ],
+    "thumbnail": "/assets/images/games/12-mini-battles-2.jpg",
+    "thumbnailSource": "https://poki.com/en/g/12-mini-battles-2",
+    "gameType": "external-link",
+    "gameUrl": "/games/12-mini-battles-2/",
+    "externalUrl": "https://poki.com/en/g/12-mini-battles-2",
+    "controls": [
+      "Player one uses A.",
+      "Player two uses L."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Shared Dreams Studio",
+    "sourcePage": "https://poki.com/en/g/12-mini-battles-2",
+    "sourceCheckedOn": "2026-12-27",
+    "licenseStatus": "external-link",
+    "playMode": "MultiPlayer",
+    "outboundHeading": "Play 12 Mini Battles 2 on Poki",
+    "outboundDescription": "Open 12 Mini Battles 2 in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": false,
+    "status": "published",
+    "seoTitle": "12 Mini Battles 2 – Controls & Tips | Gameul",
+    "seoDescription": "Compete at the goal, on the court and behind the wheel in 12 Mini Battles 2. Each player needs just one key.",
+    "about": "A random event gives both players the same surprise. A tap that made sense in the last sport might send you straight past the ball in the next one.",
+    "howToPlay": [
+      "Take opposite sides of the keyboard.",
+      "Read the objective when the event appears.",
+      "Try a short tap and time your next move around the result."
+    ],
+    "tips": [
+      "In ball games, wait for a rebound before tapping again.",
+      "Swap sides after a set to give both players a turn with their preferred hand."
+    ],
+    "faqs": [
+      {
+        "question": "Can two players use one keyboard?",
+        "answer": "Yes. Put one hand near A and the other near L. Both players use the same screen."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-fish-eat-fish",
+    "slug": "fish-eat-fish",
+    "title": "Fish Eat Fish",
+    "category": "2 Player",
+    "description": "Grow a fish, collect gems and restore a damaged reef in Fish Eat Fish. Share the ocean with up to two friends on one screen.",
+    "tags": [
+      "双人",
+      "two player",
+      "three player",
+      "ocean",
+      "大鱼吃小鱼"
+    ],
+    "thumbnail": "/assets/images/games/fish-eat-fish.jpg",
+    "thumbnailSource": "https://poki.com/en/g/fish-eat-fish",
+    "gameType": "external-link",
+    "gameUrl": "/games/fish-eat-fish/",
+    "externalUrl": "https://poki.com/en/g/fish-eat-fish",
+    "controls": [
+      "Steer the first fish with WASD and the second with the arrows.",
+      "Use UHJK or the mouse for the third fish."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Indiesoft",
+    "sourcePage": "https://poki.com/en/g/fish-eat-fish",
+    "sourceCheckedOn": "2026-12-27",
+    "licenseStatus": "external-link",
+    "playMode": [
+      "SinglePlayer",
+      "MultiPlayer"
+    ],
+    "outboundHeading": "Play Fish Eat Fish on Poki",
+    "outboundDescription": "Open Fish Eat Fish in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Fish Eat Fish – Controls & Tips | Gameul",
+    "seoDescription": "Grow a fish, collect gems and restore a damaged reef in Fish Eat Fish. Share the ocean with up to two friends on one screen.",
+    "about": "A fish that forced you to retreat at the start can become food later. Sea mines stay dangerous at every size.",
+    "howToPlay": [
+      "Choose one, two or three fish.",
+      "Swim toward smaller fish and turn away from larger ones.",
+      "Spend gems in the shop to rebuild the reef."
+    ],
+    "tips": [
+      "Leave room to turn when hunting near an edge.",
+      "In a group, split the screen into hunting areas so everyone can grow."
+    ],
+    "faqs": [
+      {
+        "question": "How do I play with three people?",
+        "answer": "Choose three players and give the third player the mouse to leave the keyboard free for the first two."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-temple-of-boom",
+    "slug": "temple-of-boom",
+    "title": "Temple of Boom",
+    "category": "2 Player",
+    "description": "Explore three temples, survive endless waves or challenge a friend in Temple of Boom. Learn the solo and shared keyboard controls.",
+    "tags": [
+      "双人",
+      "two player",
+      "co-op",
+      "shooter",
+      "神庙对战"
+    ],
+    "thumbnail": "/assets/images/games/temple-of-boom.png",
+    "thumbnailSource": "https://poki.com/en/g/temple-of-boom",
+    "gameType": "external-link",
+    "gameUrl": "/games/temple-of-boom/",
+    "externalUrl": "https://poki.com/en/g/temple-of-boom",
+    "controls": [
+      "Solo uses arrows to move, jump and collect weapons. Fire with Z and switch with X.",
+      "In pairs, player one jumps with W, collects with S and uses C/V to shoot and switch.",
+      "Player two uses the arrows and K/L to shoot and switch."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Colin Lane Games AB",
+    "sourcePage": "https://poki.com/en/g/temple-of-boom",
+    "sourceCheckedOn": "2026-12-27",
+    "licenseStatus": "external-link",
+    "playMode": [
+      "SinglePlayer",
+      "MultiPlayer"
+    ],
+    "outboundHeading": "Play Temple of Boom on Poki",
+    "outboundDescription": "Open Temple of Boom in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": false,
+    "status": "published",
+    "seoTitle": "Temple of Boom – Controls & Tips | Gameul",
+    "seoDescription": "Explore three temples, survive endless waves or challenge a friend in Temple of Boom. Learn the solo and shared keyboard controls.",
+    "about": "The platforms give you several ways out of a fight. A second jump can take you over a crowd or bring you back to a weapon you missed.",
+    "howToPlay": [
+      "Pick campaign, endless survival or a match with a friend.",
+      "Jump between ledges to find a weapon.",
+      "Collect it, then move to a clear firing lane."
+    ],
+    "tips": [
+      "Save your second jump until you know where the next enemy will land.",
+      "In co-op, cover different approaches to the same ledge."
+    ],
+    "faqs": [
+      {
+        "question": "How do I switch weapons in co-op?",
+        "answer": "Use V for the first player and L for the second. The solo switch key is X."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-get-on-top",
+    "slug": "get-on-top",
+    "title": "Get On Top",
+    "category": "2 Player",
+    "description": "Wrestle a friend on one keyboard in Get On Top. Shift your weight, reverse a jump and try to score eleven points first.",
+    "tags": [
+      "双人",
+      "two player",
+      "wrestling",
+      "physics",
+      "双人格斗"
+    ],
+    "thumbnail": "/assets/images/games/get-on-top.png",
+    "thumbnailSource": "https://poki.com/en/g/get-on-top",
+    "gameType": "external-link",
+    "gameUrl": "/games/get-on-top/",
+    "externalUrl": "https://poki.com/en/g/get-on-top",
+    "controls": [
+      "Player one moves with WASD.",
+      "Player two uses the arrow keys."
+    ],
+    "mobileSupported": false,
+    "sourceProvider": "Poki",
+    "developer": "Bennett Foddy",
+    "sourcePage": "https://poki.com/en/g/get-on-top",
+    "sourceCheckedOn": "2026-12-27",
+    "licenseStatus": "external-link",
+    "playMode": "MultiPlayer",
+    "outboundHeading": "Play Get On Top on Poki",
+    "outboundDescription": "Open Get On Top in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": false,
+    "status": "published",
+    "seoTitle": "Get On Top – Controls & Tips | Gameul",
+    "seoDescription": "Wrestle a friend on one keyboard in Get On Top. Shift your weight, reverse a jump and try to score eleven points first.",
+    "about": "Both wrestlers move as a connected pair. Pushing while your opponent jumps can tip you forward, but pulling back as they land can flip the whole pair.",
+    "howToPlay": [
+      "Sit on opposite sides of the keyboard.",
+      "Push, pull and jump to turn the other wrestler over.",
+      "Land their head on the floor to score."
+    ],
+    "tips": [
+      "Try a small pull as the other player starts a big jump.",
+      "Keep your feet low when you already have the upper position."
+    ],
+    "faqs": [
+      {
+        "question": "How do I win a match?",
+        "answer": "Score eleven points before the other wrestler. Each round ends when a head hits the ground."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-cooking-fast",
+    "slug": "cooking-fast",
+    "title": "Cooking Fast",
+    "category": "Cooking",
+    "description": "Run a busy burger and hot dog counter in Cooking Fast. Learn when to start each order and which kitchen upgrade to buy first.",
+    "tags": [
+      "烹饪",
+      "restaurant",
+      "time management",
+      "做饭",
+      "快餐店"
+    ],
+    "thumbnail": "/assets/images/games/cooking-fast.png",
+    "thumbnailSource": "https://poki.com/en/g/cooking-fast",
+    "gameType": "external-link",
+    "gameUrl": "/games/cooking-fast/",
+    "externalUrl": "https://poki.com/en/g/cooking-fast",
+    "controls": [
+      "Click or tap ingredients, cooking stations and finished orders."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Increase Media",
+    "sourcePage": "https://poki.com/en/g/cooking-fast",
+    "sourceCheckedOn": "2026-12-27",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Cooking Fast on Poki",
+    "outboundDescription": "Open Cooking Fast in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Cooking Fast – Controls & Tips | Gameul",
+    "seoDescription": "Run a busy burger and hot dog counter in Cooking Fast. Learn when to start each order and which kitchen upgrade to buy first.",
+    "about": "An order for a drink and a hot dog ties up two stations. Starting the food early gives you time to pour the drink while the pan is busy.",
+    "howToPlay": [
+      "Read the order above each customer.",
+      "Start the food that needs cooking and prepare the sides.",
+      "Serve the complete order and reinvest the earnings."
+    ],
+    "tips": [
+      "Check the oldest ticket before starting another batch.",
+      "If drinks pile up while pans sit empty, upgrade the juice station first."
+    ],
+    "faqs": [
+      {
+        "question": "How do I serve customers faster?",
+        "answer": "Work on drinks during cooking time and add capacity to the station that regularly holds up orders."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-cooking-korean-lesson",
+    "slug": "cooking-korean-lesson",
+    "title": "Cooking Korean Lesson",
+    "category": "Cooking",
+    "description": "Follow a Korean cooking lesson from the first ingredient to the finished plate. Learn the tool prompts and repeat tasks for achievements.",
+    "tags": [
+      "烹饪",
+      "recipe",
+      "kimchi",
+      "做饭",
+      "韩国料理"
+    ],
+    "thumbnail": "/assets/images/games/cooking-korean-lesson.png",
+    "thumbnailSource": "https://poki.com/en/g/cooking-korean-lesson",
+    "gameType": "external-link",
+    "gameUrl": "/games/cooking-korean-lesson/",
+    "externalUrl": "https://poki.com/en/g/cooking-korean-lesson",
+    "controls": [
+      "Click or tap the indicated utensils and ingredients."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Go Panda Games Studio",
+    "sourcePage": "https://poki.com/en/g/cooking-korean-lesson",
+    "sourceCheckedOn": "2026-12-27",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Cooking Korean Lesson on Poki",
+    "outboundDescription": "Open Cooking Korean Lesson in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": false,
+    "status": "published",
+    "seoTitle": "Cooking Korean Lesson – Controls & Tips | Gameul",
+    "seoDescription": "Follow a Korean cooking lesson from the first ingredient to the finished plate. Learn the tool prompts and repeat tasks for achievements.",
+    "about": "The kitchen introduces each tool when you need it. Watch how the prompt changes between preparing ingredients and bringing them together in the dish.",
+    "howToPlay": [
+      "Select the highlighted item.",
+      "Follow the preparation cue for that ingredient.",
+      "Finish the plate and check the achievements."
+    ],
+    "tips": [
+      "Look for the next tool before selecting another ingredient.",
+      "Repeat a familiar step if you are close to an achievement."
+    ],
+    "faqs": [
+      {
+        "question": "How do I unlock cooking achievements?",
+        "answer": "Some tasks count repeated completions. Check your progress after finishing the same kitchen task again."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-yummy-toast",
+    "slug": "yummy-toast",
+    "title": "Yummy Toast",
+    "category": "Cooking",
+    "description": "Clean the pan, prepare toppings and serve breakfast in Yummy Toast. Follow the kitchen prompts from the stove to the first order.",
+    "tags": [
+      "烹饪",
+      "breakfast",
+      "cafe",
+      "吐司",
+      "做饭"
+    ],
+    "thumbnail": "/assets/images/games/yummy-toast.png",
+    "thumbnailSource": "https://poki.com/en/g/yummy-toast",
+    "gameType": "external-link",
+    "gameUrl": "/games/yummy-toast/",
+    "externalUrl": "https://poki.com/en/g/yummy-toast",
+    "controls": [
+      "Select kitchen tools and toppings with a click or tap."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Go Panda Games Studio",
+    "sourcePage": "https://poki.com/en/g/yummy-toast",
+    "sourceCheckedOn": "2026-12-27",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Yummy Toast on Poki",
+    "outboundDescription": "Open Yummy Toast in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": false,
+    "status": "published",
+    "seoTitle": "Yummy Toast – Controls & Tips | Gameul",
+    "seoDescription": "Clean the pan, prepare toppings and serve breakfast in Yummy Toast. Follow the kitchen prompts from the stove to the first order.",
+    "about": "The first challenge is getting a dirty kitchen ready. Once the stove and pan are clean, the focus shifts to preparing bread and matching each customer’s breakfast.",
+    "howToPlay": [
+      "Finish the cleaning prompts.",
+      "Prepare the ingredients and toast the bread.",
+      "Match the requested toppings and hand over the plate."
+    ],
+    "tips": [
+      "Check both the stove and the pan if preparation has not started.",
+      "Compare the last topping with the order before serving."
+    ],
+    "faqs": [
+      {
+        "question": "Why can’t I start making toast?",
+        "answer": "Complete the cleaning sequence first. Watch for a prompt on the pan as well as the stove."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-yummy-taco",
+    "slug": "yummy-taco",
+    "title": "Yummy Taco",
+    "category": "Cooking",
+    "description": "Mix dough, shape tortillas and grill fillings in Yummy Taco. Follow each gesture from the mixing bowl to a finished taco.",
+    "tags": [
+      "烹饪",
+      "tortilla",
+      "recipe",
+      "墨西哥卷饼",
+      "做饭"
+    ],
+    "thumbnail": "/assets/images/games/yummy-taco.png",
+    "thumbnailSource": "https://poki.com/en/g/yummy-taco",
+    "gameType": "external-link",
+    "gameUrl": "/games/yummy-taco/",
+    "externalUrl": "https://poki.com/en/g/yummy-taco",
+    "controls": [
+      "Click or tap to pick up a tool.",
+      "Drag along the arrows with a mouse or finger."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Go Panda Games Studio",
+    "sourcePage": "https://poki.com/en/g/yummy-taco",
+    "sourceCheckedOn": "2026-12-27",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Yummy Taco on Poki",
+    "outboundDescription": "Open Yummy Taco in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": false,
+    "status": "published",
+    "seoTitle": "Yummy Taco – Controls & Tips | Gameul",
+    "seoDescription": "Mix dough, shape tortillas and grill fillings in Yummy Taco. Follow each gesture from the mixing bowl to a finished taco.",
+    "about": "Making the tortilla takes several gestures. The game changes from picking ingredients to tracing shapes as you work the dough into rounds.",
+    "howToPlay": [
+      "Add the indicated ingredients to the bowl.",
+      "Knead, shape and heat the tortilla.",
+      "Cook the filling and add vegetables and seasoning."
+    ],
+    "tips": [
+      "Start each stroke at the tail of its arrow.",
+      "Wait for the next prompt before switching tools."
+    ],
+    "faqs": [
+      {
+        "question": "How do I shape the dough?",
+        "answer": "Hold the mouse button or keep your finger on the screen and trace the curve in the direction shown."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-farm-and-mine",
+    "slug": "farm-and-mine",
+    "title": "Farm and Mine",
+    "category": "Idle",
+    "description": "Turn a plot of crops into a village in Farm and Mine. Plan food, housing and jobs as you expand into fishing and mining.",
+    "tags": [
+      "放置",
+      "farming",
+      "city builder",
+      "clicker",
+      "农场",
+      "挂机"
+    ],
+    "thumbnail": "/assets/images/games/farm-and-mine.jpg",
+    "thumbnailSource": "https://poki.com/en/g/farm-and-mine",
+    "gameType": "external-link",
+    "gameUrl": "/games/farm-and-mine/",
+    "externalUrl": "https://poki.com/en/g/farm-and-mine",
+    "controls": [
+      "Click or tap a work site to direct automatic clicks there."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Airapport",
+    "sourcePage": "https://poki.com/en/g/farm-and-mine",
+    "sourceCheckedOn": "2026-12-27",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Farm and Mine on Poki",
+    "outboundDescription": "Open Farm and Mine in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": false,
+    "status": "published",
+    "seoTitle": "Farm and Mine – Controls & Tips | Gameul",
+    "seoDescription": "Turn a plot of crops into a village in Farm and Mine. Plan food, housing and jobs as you expand into fishing and mining.",
+    "about": "Food supports new villagers, and new villagers can take over jobs that once needed your attention. A larger workforce gives you time to develop another industry.",
+    "howToPlay": [
+      "Start production on the first plot.",
+      "Feed the village and assign new workers.",
+      "Expand housing and add jobs as supplies allow."
+    ],
+    "tips": [
+      "Check food reserves before adding homes.",
+      "Move the automatic clicks to work that has no dedicated worker yet."
+    ],
+    "faqs": [
+      {
+        "question": "What should I focus on first?",
+        "answer": "Start with crops. A steady food supply helps grow the population that will work in other industries."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-idle-mining-empire",
+    "slug": "idle-mining-empire",
+    "title": "Idle Mining Empire",
+    "category": "Idle",
+    "description": "Dig deeper in Idle Mining Empire. Follow coal from the shaft to the surface and spend earnings where production slows down.",
+    "tags": [
+      "放置",
+      "coal",
+      "management",
+      "clicker",
+      "挖矿",
+      "挂机"
+    ],
+    "thumbnail": "/assets/images/games/idle-mining-empire.png",
+    "thumbnailSource": "https://poki.com/en/g/idle-mining-empire",
+    "gameType": "external-link",
+    "gameUrl": "/games/idle-mining-empire/",
+    "externalUrl": "https://poki.com/en/g/idle-mining-empire",
+    "controls": [
+      "Click or tap workers and upgrade controls at each station."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "MarketJS",
+    "sourcePage": "https://poki.com/en/g/idle-mining-empire",
+    "sourceCheckedOn": "2026-12-27",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Idle Mining Empire on Poki",
+    "outboundDescription": "Open Idle Mining Empire in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": false,
+    "status": "published",
+    "seoTitle": "Idle Mining Empire – Controls & Tips | Gameul",
+    "seoDescription": "Dig deeper in Idle Mining Empire. Follow coal from the shaft to the surface and spend earnings where production slows down.",
+    "about": "Digging coal is only part of the job. Material needs a ride to the surface and a way out of storage before the next upgrade pays for itself.",
+    "howToPlay": [
+      "Start the miners and move their loads upward.",
+      "Watch where coal collects between trips.",
+      "Upgrade that part of the route or open another shaft."
+    ],
+    "tips": [
+      "Wait for a full trip before judging a purchase.",
+      "An empty lift may mean the miners need more capacity."
+    ],
+    "faqs": [
+      {
+        "question": "Why is coal piling up underground?",
+        "answer": "Check the lift. If it leaves a queue behind on every trip, improve transport before adding miners."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-idle-lumber-inc",
+    "slug": "idle-lumber-inc",
+    "title": "Idle Lumber Inc",
+    "category": "Idle",
+    "description": "Manage a sawmill in Idle Lumber Inc. Coordinate tree planting, logging crews and machine upgrades to fill more orders.",
+    "tags": [
+      "放置",
+      "factory",
+      "tycoon",
+      "wood",
+      "伐木",
+      "挂机"
+    ],
+    "thumbnail": "/assets/images/games/idle-lumber-inc.jpg",
+    "thumbnailSource": "https://poki.com/en/g/idle-lumber-inc",
+    "gameType": "external-link",
+    "gameUrl": "/games/idle-lumber-inc/",
+    "externalUrl": "https://poki.com/en/g/idle-lumber-inc",
+    "controls": [
+      "Use the mouse to select workers, machines and orders on desktop."
+    ],
+    "mobileSupported": false,
+    "sourceProvider": "Poki",
+    "developer": "NoPowerup",
+    "sourcePage": "https://poki.com/en/g/idle-lumber-inc",
+    "sourceCheckedOn": "2026-12-27",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Idle Lumber Inc on Poki",
+    "outboundDescription": "Open Idle Lumber Inc in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": false,
+    "status": "published",
+    "seoTitle": "Idle Lumber Inc – Controls & Tips | Gameul",
+    "seoDescription": "Manage a sawmill in Idle Lumber Inc. Coordinate tree planting, logging crews and machine upgrades to fill more orders.",
+    "about": "A sawmill can run out of logs even with fast machinery. Planters renew the forest, lumberjacks supply the mill and orders turn the finished stock into cash.",
+    "howToPlay": [
+      "Hire a crew and bring logs to the mill.",
+      "Process wood and fill a customer order.",
+      "Use the proceeds to train staff or upgrade equipment."
+    ],
+    "tips": [
+      "Check the forest before speeding up the saw.",
+      "Run a marketing campaign when finished wood is waiting for buyers."
+    ],
+    "faqs": [
+      {
+        "question": "How do I keep trees available?",
+        "answer": "Hire planters to replace harvested trees and expand into more forest as the mill grows."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-idle-ants",
+    "slug": "idle-ants",
+    "title": "Idle Ants",
+    "category": "Idle",
+    "description": "Watch tiny ants break down huge snacks in Idle Ants. Decide when to recruit another worker and when to increase carrying strength.",
+    "tags": [
+      "放置",
+      "colony",
+      "clicker",
+      "蚂蚁",
+      "挂机"
+    ],
+    "thumbnail": "/assets/images/games/idle-ants.jpg",
+    "thumbnailSource": "https://poki.com/en/g/idle-ants",
+    "gameType": "external-link",
+    "gameUrl": "/games/idle-ants/",
+    "externalUrl": "https://poki.com/en/g/idle-ants",
+    "controls": [
+      "Click, tap or press Space repeatedly to speed up the colony.",
+      "Choose Speed, Workers or Strength below the play area."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Madbox",
+    "sourcePage": "https://poki.com/en/g/idle-ants",
+    "sourceCheckedOn": "2026-12-27",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Idle Ants on Poki",
+    "outboundDescription": "Open Idle Ants in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Idle Ants – Controls & Tips | Gameul",
+    "seoDescription": "Watch tiny ants break down huge snacks in Idle Ants. Decide when to recruit another worker and when to increase carrying strength.",
+    "about": "Every ant makes a round trip from the nest to the food. An upgrade can shorten the trip, add another carrier or increase the size of each piece.",
+    "howToPlay": [
+      "Watch the colony collect its first pieces.",
+      "Spend earnings on one upgrade.",
+      "Clear the object to reveal the next meal."
+    ],
+    "tips": [
+      "Try Speed when the ants spend most of a trip walking.",
+      "Compare one return trip before and after buying Strength."
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between Workers and Strength?",
+        "answer": "Workers adds another ant. Strength lets each ant carry a bigger piece per trip."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-cryzen-io",
+    "slug": "cryzen-io",
+    "title": "Cryzen.io",
+    "category": "Shooting",
+    "description": "Choose Deathmatch or Team Deathmatch in Cryzen.io. Learn the movement keys and how to read a new map before your first match.",
+    "tags": [
+      "射击",
+      "fps",
+      "multiplayer",
+      "deathmatch",
+      "枪战"
+    ],
+    "thumbnail": "/assets/images/games/cryzen-io.jpg",
+    "thumbnailSource": "https://poki.com/en/g/cryzen-io",
+    "gameType": "external-link",
+    "gameUrl": "/games/cryzen-io/",
+    "externalUrl": "https://poki.com/en/g/cryzen-io",
+    "controls": [
+      "Move with WASD or the arrows and jump with Space.",
+      "Aim with the mouse and click to fire."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Vectaria",
+    "sourcePage": "https://poki.com/en/g/cryzen-io",
+    "sourceCheckedOn": "2026-12-27",
+    "licenseStatus": "external-link",
+    "playMode": "MultiPlayer",
+    "outboundHeading": "Play Cryzen.io on Poki",
+    "outboundDescription": "Open Cryzen.io in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Cryzen.io – Controls & Tips | Gameul",
+    "seoDescription": "Choose Deathmatch or Team Deathmatch in Cryzen.io. Learn the movement keys and how to read a new map before your first match.",
+    "about": "The same corridor feels different in each mode. A teammate can cover an entrance in a team round, while a solo player needs a clear way back out.",
+    "howToPlay": [
+      "Choose a match type and a loadout.",
+      "Locate the nearest exit and a second route to the center.",
+      "Watch the scoreboard and adjust your route after each round."
+    ],
+    "tips": [
+      "Learn one small section of a new map at a time.",
+      "Keep the same loadout for a few rounds to judge its range."
+    ],
+    "faqs": [
+      {
+        "question": "Which mode lets me play on a team?",
+        "answer": "Choose Team Deathmatch for a shared score. Regular Deathmatch tracks individual competition."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-repuls-io",
+    "slug": "repuls-io",
+    "title": "Repuls.io",
+    "category": "Shooting",
+    "description": "Join a sci-fi match in Repuls.io. Check the keys for switching weapons, picking up items and using the rifle sight.",
+    "tags": [
+      "射击",
+      "fps",
+      "multiplayer",
+      "sci-fi",
+      "枪战"
+    ],
+    "thumbnail": "/assets/images/games/repuls-io.jpg",
+    "thumbnailSource": "https://poki.com/en/g/repuls-io",
+    "gameType": "external-link",
+    "gameUrl": "/games/repuls-io/",
+    "externalUrl": "https://poki.com/en/g/repuls-io",
+    "controls": [
+      "Move with WASD and jump with Space. Press E to interact.",
+      "Press 1 to swap weapons, 2 for a grenade and R to reload.",
+      "Right-click for the rifle sight and press Q for melee."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Docski",
+    "sourcePage": "https://poki.com/en/g/repuls-io",
+    "sourceCheckedOn": "2026-12-27",
+    "licenseStatus": "external-link",
+    "playMode": "MultiPlayer",
+    "outboundHeading": "Play Repuls.io on Poki",
+    "outboundDescription": "Open Repuls.io in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": false,
+    "status": "published",
+    "seoTitle": "Repuls.io – Controls & Tips | Gameul",
+    "seoDescription": "Join a sci-fi match in Repuls.io. Check the keys for switching weapons, picking up items and using the rifle sight.",
+    "about": "Repuls.io lets you aim while moving. Changing between a close-range weapon and a rifle also changes how much space you want around your character.",
+    "howToPlay": [
+      "Enter a match and try the movement controls.",
+      "Collect equipment and practice switching between weapons.",
+      "Compare the sighted view with the normal camera."
+    ],
+    "tips": [
+      "Learn the item key before chasing pickups.",
+      "Leave the rifle sight when navigating a tight corner to see more of the screen."
+    ],
+    "faqs": [
+      {
+        "question": "How do I pick up gear?",
+        "answer": "Approach the item and press E. Press 1 when you want to change the equipped weapon."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-subway-clash-3d",
+    "slug": "subway-clash-3d",
+    "title": "Subway Clash 3D",
+    "category": "Shooting",
+    "description": "Explore underground passages in Subway Clash 3D. Find the crouch and cursor lock keys and learn how to spot health pickups.",
+    "tags": [
+      "射击",
+      "team",
+      "multiplayer",
+      "tunnels",
+      "枪战"
+    ],
+    "thumbnail": "/assets/images/games/subway-clash-3d.png",
+    "thumbnailSource": "https://poki.com/en/g/subway-clash-3d",
+    "gameType": "external-link",
+    "gameUrl": "/games/subway-clash-3d/",
+    "externalUrl": "https://poki.com/en/g/subway-clash-3d",
+    "controls": [
+      "Use WASD or the arrows to move and the mouse to shoot.",
+      "Space jumps, C crouches and L toggles lock mode."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "OOO Frivei Interaktiv",
+    "sourcePage": "https://poki.com/en/g/subway-clash-3d",
+    "sourceCheckedOn": "2026-12-27",
+    "licenseStatus": "external-link",
+    "playMode": "MultiPlayer",
+    "outboundHeading": "Play Subway Clash 3D on Poki",
+    "outboundDescription": "Open Subway Clash 3D in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": false,
+    "status": "published",
+    "seoTitle": "Subway Clash 3D – Controls & Tips | Gameul",
+    "seoDescription": "Explore underground passages in Subway Clash 3D. Find the crouch and cursor lock keys and learn how to spot health pickups.",
+    "about": "The tunnels connect open platforms with narrow passages. A health boost can make a longer return route worthwhile when your team is regrouping.",
+    "howToPlay": [
+      "Join the squad and follow a tunnel to the platform.",
+      "Look for spare weapons and health on the way.",
+      "Return to teammates after collecting supplies."
+    ],
+    "tips": [
+      "Use platform signs or stairways to remember turns.",
+      "Check your health before passing a pickup."
+    ],
+    "faqs": [
+      {
+        "question": "How do I toggle lock mode?",
+        "answer": "Press L to switch lock mode on or off during desktop play."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-blockpost",
+    "slug": "blockpost",
+    "title": "Blockpost",
+    "category": "Shooting",
+    "description": "Try online matches across block-built arenas in Blockpost. Learn the desktop controls for aiming, jumping and swapping weapons.",
+    "tags": [
+      "射击",
+      "fps",
+      "voxel",
+      "multiplayer",
+      "枪战"
+    ],
+    "thumbnail": "/assets/images/games/blockpost.jpg",
+    "thumbnailSource": "https://poki.com/en/g/blockpost",
+    "gameType": "external-link",
+    "gameUrl": "/games/blockpost/",
+    "externalUrl": "https://poki.com/en/g/blockpost",
+    "controls": [
+      "Move with WASD or the arrows and jump with Space.",
+      "Right-click to aim and left-click to shoot.",
+      "Switch equipment with the number keys."
+    ],
+    "mobileSupported": false,
+    "sourceProvider": "Poki",
+    "developer": "Skullcap Studios",
+    "sourcePage": "https://poki.com/en/g/blockpost",
+    "sourceCheckedOn": "2026-12-27",
+    "licenseStatus": "external-link",
+    "playMode": "MultiPlayer",
+    "outboundHeading": "Play Blockpost on Poki",
+    "outboundDescription": "Open Blockpost in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": false,
+    "status": "published",
+    "seoTitle": "Blockpost – Controls & Tips | Gameul",
+    "seoDescription": "Try online matches across block-built arenas in Blockpost. Learn the desktop controls for aiming, jumping and swapping weapons.",
+    "about": "The block shapes make the edges of cover easy to read. Replaying a familiar arena gives you a way to compare equipment without also learning a new layout.",
+    "howToPlay": [
+      "Select a mode and equip a weapon.",
+      "Join the match and learn the paths between blocks.",
+      "Finish the round to earn coins and review equipment."
+    ],
+    "tips": [
+      "Try the number keys early so you know what each slot holds.",
+      "Change one piece of equipment at a time to compare results."
+    ],
+    "faqs": [
+      {
+        "question": "Can I play Blockpost on a phone?",
+        "answer": "The Poki listing specifies desktop. Use a computer with a keyboard and mouse."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-jumpy-tower",
+    "slug": "jumpy-tower",
+    "title": "Jumpy Tower",
+    "category": "Platform",
+    "description": "Train for taller jumps in Jumpy Tower. Use the treadmill, collect pets and plan a path up stacks of books and giant gifts.",
+    "tags": [
+      "平台跳跃",
+      "obby",
+      "climbing",
+      "pets",
+      "跳塔",
+      "跑酷"
+    ],
+    "thumbnail": "/assets/images/games/jumpy-tower.jpg",
+    "thumbnailSource": "https://poki.com/en/g/jumpy-tower",
+    "gameType": "external-link",
+    "gameUrl": "/games/jumpy-tower/",
+    "externalUrl": "https://poki.com/en/g/jumpy-tower",
+    "controls": [
+      "Move with WASD or arrows, look with the mouse and jump with Space.",
+      "On touchscreens, steer on the left, look on the right and tap the jump control."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "emolingo games",
+    "sourcePage": "https://poki.com/en/g/jumpy-tower",
+    "sourceCheckedOn": "2026-12-27",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Jumpy Tower on Poki",
+    "outboundDescription": "Open Jumpy Tower in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Jumpy Tower – Controls & Tips | Gameul",
+    "seoDescription": "Train for taller jumps in Jumpy Tower. Use the treadmill, collect pets and plan a path up stacks of books and giant gifts.",
+    "about": "When the next object looks too tall, you can change your route or spend time training. Returning to the same jump makes a useful test of each upgrade.",
+    "howToPlay": [
+      "Practice a jump near the base.",
+      "Train on the treadmill to improve your leap.",
+      "Pick an intermediate landing and continue toward the top."
+    ],
+    "tips": [
+      "Turn the camera to see the top surface of the next object.",
+      "Land near the middle to leave space for the next run-up."
+    ],
+    "faqs": [
+      {
+        "question": "How do I jump higher?",
+        "answer": "Train on the treadmill, then retry a ledge you could barely reach to see how your jump has changed."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-going-up-rooftop",
+    "slug": "going-up-rooftop",
+    "title": "Going Up Rooftop",
+    "category": "Platform",
+    "description": "Cross high rooftops in Going Up Rooftop. Adjust the camera, judge the gaps and look for walls that lead to the next roof.",
+    "tags": [
+      "平台跳跃",
+      "city",
+      "parkour",
+      "climbing",
+      "屋顶",
+      "跑酷"
+    ],
+    "thumbnail": "/assets/images/games/going-up-rooftop.jpg",
+    "thumbnailSource": "https://poki.com/en/g/going-up-rooftop",
+    "gameType": "external-link",
+    "gameUrl": "/games/going-up-rooftop/",
+    "externalUrl": "https://poki.com/en/g/going-up-rooftop",
+    "controls": [
+      "Steer with WASD or the arrow keys.",
+      "Use the mouse to turn the camera."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "GeniGames",
+    "sourcePage": "https://poki.com/en/g/going-up-rooftop",
+    "sourceCheckedOn": "2026-12-27",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Going Up Rooftop on Poki",
+    "outboundDescription": "Open Going Up Rooftop in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": false,
+    "status": "published",
+    "seoTitle": "Going Up Rooftop – Controls & Tips | Gameul",
+    "seoDescription": "Cross high rooftops in Going Up Rooftop. Adjust the camera, judge the gaps and look for walls that lead to the next roof.",
+    "about": "Looking straight ahead can hide the edge below your feet. A small change in camera angle helps separate a short hop from a gap that needs a longer approach.",
+    "howToPlay": [
+      "Scan the neighboring buildings for a landing.",
+      "Line up a straight approach and cross the gap.",
+      "Look for a climbable wall or the next ledge."
+    ],
+    "tips": [
+      "Set the view before the approach so you can steer straight.",
+      "After a climb, check your footing before turning."
+    ],
+    "faqs": [
+      {
+        "question": "How do I line up a rooftop jump?",
+        "answer": "Turn the mouse until the landing is centered, then move forward without swinging the camera sideways."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-big-tower-tiny-square",
+    "slug": "big-tower-tiny-square",
+    "title": "Big Tower Tiny Square",
+    "category": "Platform",
+    "description": "Climb past lava and traps in Big Tower Tiny Square. Use wall jumps and checkpoints to reach the pineapple at the summit.",
+    "tags": [
+      "平台跳跃",
+      "precision",
+      "wall jump",
+      "platformer",
+      "高塔",
+      "方块"
+    ],
+    "thumbnail": "/assets/images/games/big-tower-tiny-square.png",
+    "thumbnailSource": "https://poki.com/en/g/big-tower-tiny-square",
+    "gameType": "external-link",
+    "gameUrl": "/games/big-tower-tiny-square/",
+    "externalUrl": "https://poki.com/en/g/big-tower-tiny-square",
+    "controls": [
+      "Move with A/D or the horizontal arrows.",
+      "Use Space or Up to jump and Y to restart."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "EO Interactive",
+    "sourcePage": "https://poki.com/en/g/big-tower-tiny-square",
+    "sourceCheckedOn": "2026-12-27",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Big Tower Tiny Square on Poki",
+    "outboundDescription": "Open Big Tower Tiny Square in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": false,
+    "status": "published",
+    "seoTitle": "Big Tower Tiny Square – Controls & Tips | Gameul",
+    "seoDescription": "Climb past lava and traps in Big Tower Tiny Square. Use wall jumps and checkpoints to reach the pineapple at the summit.",
+    "about": "A small square has to cross a tower of tightly spaced hazards. Checkpoints divide the climb into short sections where timing matters more than raw speed.",
+    "howToPlay": [
+      "Identify the next safe ledge.",
+      "Jump between walls and wait for a gap in moving hazards.",
+      "Reach the checkpoint before attempting the next stretch."
+    ],
+    "tips": [
+      "Watch a full obstacle cycle before jumping.",
+      "Use short direction taps to avoid sliding past a narrow ledge."
+    ],
+    "faqs": [
+      {
+        "question": "What is at the top of the tower?",
+        "answer": "The goal is to rescue a pineapple. Checkpoints along the climb let you practice the harder sections."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-red-ball-4",
+    "slug": "red-ball-4",
+    "title": "Red Ball 4",
+    "category": "Platform",
+    "description": "Roll through 70 levels of Red Ball 4, collect stars and move objects into place. Learn how momentum changes each jump.",
+    "tags": [
+      "平台跳跃",
+      "physics",
+      "platformer",
+      "stars",
+      "红球",
+      "滚球"
+    ],
+    "thumbnail": "/assets/images/games/red-ball-4.png",
+    "thumbnailSource": "https://poki.com/en/g/red-ball-4",
+    "gameType": "external-link",
+    "gameUrl": "/games/red-ball-4/",
+    "externalUrl": "https://poki.com/en/g/red-ball-4",
+    "controls": [
+      "Roll with A/D or Left/Right.",
+      "Jump with W, Up, Space or Enter."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Yohoho Games",
+    "sourcePage": "https://poki.com/en/g/red-ball-4",
+    "sourceCheckedOn": "2026-12-27",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Red Ball 4 on Poki",
+    "outboundDescription": "Open Red Ball 4 in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": false,
+    "status": "published",
+    "seoTitle": "Red Ball 4 – Controls & Tips | Gameul",
+    "seoDescription": "Roll through 70 levels of Red Ball 4, collect stars and move objects into place. Learn how momentum changes each jump.",
+    "about": "The ball keeps moving after a run-up. That extra speed helps push an object across a flat stretch and can also carry you past a small platform.",
+    "howToPlay": [
+      "Roll through the first area and locate the stars.",
+      "Push objects to make a path and jump over hazards.",
+      "Collect every star on the way to the exit for a medal."
+    ],
+    "tips": [
+      "Back up before pushing a heavy object.",
+      "Slow down near a ledge if the next platform is directly below."
+    ],
+    "faqs": [
+      {
+        "question": "How do I earn a gold medal?",
+        "answer": "Collect every star in the level. Look above the main route before heading to the exit."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-ludo-hero",
+    "slug": "ludo-hero",
+    "title": "Ludo Hero",
+    "category": "Board",
+    "description": "Race four tokens home in Ludo Hero. Learn when to move the leading piece and when to bring another token into play.",
+    "tags": [
+      "桌游",
+      "dice",
+      "tokens",
+      "飞行棋",
+      "棋类"
+    ],
+    "thumbnail": "/assets/images/games/ludo-hero.jpg",
+    "thumbnailSource": "https://poki.com/en/g/ludo-hero",
+    "gameType": "external-link",
+    "gameUrl": "/games/ludo-hero/",
+    "externalUrl": "https://poki.com/en/g/ludo-hero",
+    "controls": [
+      "Click or tap the die and select an available token."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "MarketJS",
+    "sourcePage": "https://poki.com/en/g/ludo-hero",
+    "sourceCheckedOn": "2026-12-27",
+    "licenseStatus": "external-link",
+    "playMode": [
+      "SinglePlayer",
+      "MultiPlayer"
+    ],
+    "outboundHeading": "Play Ludo Hero on Poki",
+    "outboundDescription": "Open Ludo Hero in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": false,
+    "status": "published",
+    "seoTitle": "Ludo Hero – Controls & Tips | Gameul",
+    "seoDescription": "Race four tokens home in Ludo Hero. Learn when to move the leading piece and when to bring another token into play.",
+    "about": "A roll can give you several legal moves. A token near home may be tempting, but moving a second piece can give you more choices on a later turn.",
+    "howToPlay": [
+      "Choose a color and roll on your turn.",
+      "Select a legal token to move along the track.",
+      "Guide all four tokens into the home area."
+    ],
+    "tips": [
+      "Count spaces from nearby rivals before committing to a move.",
+      "Check whether a token can finish its route on the current roll."
+    ],
+    "faqs": [
+      {
+        "question": "Does reaching home with one token win?",
+        "answer": "No. You need to bring all four of your tokens home."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-snakes-and-ladders",
+    "slug": "snakes-and-ladders",
+    "title": "Snakes and Ladders",
+    "category": "Board",
+    "description": "Roll the die in Snakes and Ladders and watch your counter race across the board. Find out which end of each shortcut matters.",
+    "tags": [
+      "桌游",
+      "dice",
+      "classic",
+      "蛇梯棋",
+      "棋类"
+    ],
+    "thumbnail": "/assets/images/games/snakes-and-ladders.jpg",
+    "thumbnailSource": "https://poki.com/en/g/snakes-and-ladders",
+    "gameType": "external-link",
+    "gameUrl": "/games/snakes-and-ladders/",
+    "externalUrl": "https://poki.com/en/g/snakes-and-ladders",
+    "controls": [
+      "Click or tap the die when your turn begins."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Codethislab",
+    "sourcePage": "https://poki.com/en/g/snakes-and-ladders",
+    "sourceCheckedOn": "2026-12-27",
+    "licenseStatus": "external-link",
+    "playMode": "MultiPlayer",
+    "outboundHeading": "Play Snakes and Ladders on Poki",
+    "outboundDescription": "Open Snakes and Ladders in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": false,
+    "status": "published",
+    "seoTitle": "Snakes and Ladders – Controls & Tips | Gameul",
+    "seoDescription": "Roll the die in Snakes and Ladders and watch your counter race across the board. Find out which end of each shortcut matters.",
+    "about": "A single roll can erase a long lead. Ladders skip whole rows and snakes can send a counter back toward the start, so the lead can change right before the finish.",
+    "howToPlay": [
+      "Roll the die and follow your counter.",
+      "Climb from a ladder base or slide from a snake’s head.",
+      "Take turns until a counter reaches the finish."
+    ],
+    "tips": [
+      "Trace the numbered path when it reverses at the edge.",
+      "For a shared game, predict the destination before the counter moves."
+    ],
+    "faqs": [
+      {
+        "question": "Do I climb a ladder when I pass it?",
+        "answer": "Your move must end at its base. Passing the square does not trigger the climb."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-master-checkers",
+    "slug": "master-checkers",
+    "title": "Master Checkers",
+    "category": "Board",
+    "description": "Play Master Checkers against a friend or the computer. Plan diagonal jumps and protect a piece on its way to promotion.",
+    "tags": [
+      "桌游",
+      "draughts",
+      "strategy",
+      "西洋跳棋",
+      "棋类"
+    ],
+    "thumbnail": "/assets/images/games/master-checkers.jpg",
+    "thumbnailSource": "https://poki.com/en/g/master-checkers",
+    "gameType": "external-link",
+    "gameUrl": "/games/master-checkers/",
+    "externalUrl": "https://poki.com/en/g/master-checkers",
+    "controls": [
+      "Select a checker and then click or tap its destination."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Codethislab",
+    "sourcePage": "https://poki.com/en/g/master-checkers",
+    "sourceCheckedOn": "2026-12-27",
+    "licenseStatus": "external-link",
+    "playMode": [
+      "SinglePlayer",
+      "MultiPlayer"
+    ],
+    "outboundHeading": "Play Master Checkers on Poki",
+    "outboundDescription": "Open Master Checkers in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": false,
+    "status": "published",
+    "seoTitle": "Master Checkers – Controls & Tips | Gameul",
+    "seoDescription": "Play Master Checkers against a friend or the computer. Plan diagonal jumps and protect a piece on its way to promotion.",
+    "about": "A capture leaves your piece on the far side of a rival. Check the next diagonal before jumping because a waiting opponent may immediately take your landing square.",
+    "howToPlay": [
+      "Choose a computer or local opponent.",
+      "Move diagonally and jump exposed pieces.",
+      "Reach the far row to crown a checker."
+    ],
+    "tips": [
+      "Keep neighboring pieces close enough to defend each other.",
+      "Look for a second jump from the landing square."
+    ],
+    "faqs": [
+      {
+        "question": "How do I crown a checker?",
+        "answer": "Move a checker to the last row on your opponent’s side of the board."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-four-in-a-row",
+    "slug": "four-in-a-row",
+    "title": "Four in a Row",
+    "category": "Board",
+    "description": "Drop red or yellow discs in Four in a Row. Spot diagonal wins, block a rival and set up two chances to finish on your next turn.",
+    "tags": [
+      "桌游",
+      "strategy",
+      "connect four",
+      "四子棋",
+      "棋类"
+    ],
+    "thumbnail": "/assets/images/games/four-in-a-row.jpg",
+    "thumbnailSource": "https://poki.com/en/g/four-in-a-row",
+    "gameType": "external-link",
+    "gameUrl": "/games/four-in-a-row/",
+    "externalUrl": "https://poki.com/en/g/four-in-a-row",
+    "controls": [
+      "Click or tap a column to drop a disc into the lowest open space."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Codethislab",
+    "sourcePage": "https://poki.com/en/g/four-in-a-row",
+    "sourceCheckedOn": "2026-12-27",
+    "licenseStatus": "external-link",
+    "playMode": [
+      "SinglePlayer",
+      "MultiPlayer"
+    ],
+    "outboundHeading": "Play Four in a Row on Poki",
+    "outboundDescription": "Open Four in a Row in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Four in a Row – Controls & Tips | Gameul",
+    "seoDescription": "Drop red or yellow discs in Four in a Row. Spot diagonal wins, block a rival and set up two chances to finish on your next turn.",
+    "about": "Gravity determines which squares are playable. Filling a space can give your opponent the support they need for a winning diagonal directly above it.",
+    "howToPlay": [
+      "Choose a friend or the computer as your opponent.",
+      "Take turns dropping one disc into a column.",
+      "Connect four of your color horizontally, vertically or diagonally."
+    ],
+    "tips": [
+      "Start near the center to keep more directions open.",
+      "Before dropping, check whether the space above your disc would complete a rival line."
+    ],
+    "faqs": [
+      {
+        "question": "Can a diagonal line win?",
+        "answer": "Yes. A continuous diagonal of four matching discs wins in either direction."
       }
     ]
   }

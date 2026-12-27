@@ -105,5 +105,47 @@
     "intro": "Choose one of seven connected maze adventures, including Baoxin’s School Day and Baoxin’s Food Maze. The games play directly on Gameul with a Chinese interface.",
     "guide": "Start at Dad’s Maze or open any scene separately. Cross the cloud platforms, walk through the neighborhood and explore Building 10. Pack a schoolbag and ride the bus, then answer six food questions before reaching Garden Maze. The garden’s purple portal leads to the valley and its bonus challenges.",
     "seoDescription": "Play seven connected browser maze scenes, including Dad’s Maze, Baoxin’s School Day, Baoxin’s Food Maze and Garden Maze. No download required."
+  },
+  {
+    "name": "2 Player",
+    "slug": "two-player-games",
+    "intro": "Share one screen for quick duels, a temple expedition or a trip under the sea.",
+    "guide": "For a quick match, give each player one key in 12 Mini Battles 2. Get On Top needs two sets of movement keys. Pick Temple of Boom to fight side by side or Fish Eat Fish when a third player wants to join.",
+    "seoDescription": "Find local two-player games for one screen. Compare shared keyboard controls for 12 Mini Battles 2, Get On Top, Fish Eat Fish and Temple of Boom."
+  },
+  {
+    "name": "Cooking",
+    "slug": "cooking-games",
+    "intro": "Make tacos from scratch, try a Korean recipe or keep a busy burger counter moving.",
+    "guide": "For a race against the clock, open Cooking Fast and juggle hot food and drinks. Yummy Toast starts with a breakfast station to clean. Try Yummy Taco for dough and fillings, or Cooking Korean Lesson for a guided introduction to unfamiliar ingredients.",
+    "seoDescription": "Choose a cooking game by recipe or pace. Run a fast-food counter, make breakfast toast, shape tortillas or learn Korean dishes with guided steps."
+  },
+  {
+    "name": "Idle",
+    "slug": "idle-games",
+    "intro": "Start small with a single crop, a coal shaft, a sawmill or a colony of hungry ants.",
+    "guide": "Idle Ants makes upgrades easy to compare because you can watch each trip. Idle Mining Empire adds several stops between the mine and the sale. Choose Idle Lumber Inc to balance harvesting and replanting, or Farm and Mine to see a village grow around your fields.",
+    "seoDescription": "Compare idle games about ants, farming, timber and mining. Find upgrade tips, clicker controls and device support before choosing an economy to grow."
+  },
+  {
+    "name": "Shooting",
+    "slug": "shooting-games",
+    "intro": "Choose an online shooter by map style, team format and the controls you prefer.",
+    "guide": "Try Cryzen.io to switch between solo scoring and team matches. Repuls.io has extra keys for items and grenades. Subway Clash 3D keeps the action in tight tunnels, while Blockpost offers a wide selection of maps and weapons on desktop.",
+    "seoDescription": "Explore online shooting games including Cryzen.io, Repuls.io, Subway Clash 3D and Blockpost. Check movement keys, team modes and mobile support."
+  },
+  {
+    "name": "Platform",
+    "slug": "platform-games",
+    "intro": "Climb a tower, cross city roofs or roll through a physics puzzle one jump at a time.",
+    "guide": "Pick Jumpy Tower to build jump power between attempts. Going Up Rooftop asks you to steer the camera across gaps. For a side view, try the wall jumps in Big Tower Tiny Square or roll boxes into position in Red Ball 4.",
+    "seoDescription": "Find browser platform games with tower climbs, rooftop jumps and rolling puzzles. Compare Jumpy Tower, Going Up Rooftop, Big Tower Tiny Square and Red Ball 4."
+  },
+  {
+    "name": "Board",
+    "slug": "board-games",
+    "intro": "Roll dice, jump rival checkers or drop the fourth disc in a row.",
+    "guide": "Snakes and Ladders is easy to share because each turn needs a single roll. Ludo Hero adds a choice of tokens. Choose Master Checkers to plan captures or Four in a Row to practice spotting two threats at once. Both offer a computer opponent.",
+    "seoDescription": "Play classic board games in a browser. Compare dice races in Ludo Hero and Snakes and Ladders with tactical moves in Master Checkers and Four in a Row."
   }
 ]
