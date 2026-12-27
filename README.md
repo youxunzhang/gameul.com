@@ -63,9 +63,10 @@ The seven scenes have individual guide URLs and follow this order: Dad's Maze,
 Cloud Vine Platforms, Neighborhood Map, Building Exploration, Baoxin's School
 Day, Baoxin's Food Maze and Garden Maze.
 
-The eight supplied HTML files are integrated into `assets/games/xiaoman-maze/`.
-`index.html` runs the shared game from 花园迷宫.html. The other seven files
+The nine supplied HTML files are integrated into `assets/games/xiaoman-maze/`.
+`index.html` runs the shared game from 花园迷宫.html. The other eight files
 open their scenes in that player. 开始游戏 and 爸爸迷宫 both select `#dad`.
+宝心的上学日 and 小满的上学日 both select `#school`.
 The player uses the site's `avatar.png` as the default character image and
 supports choosing a replacement from the player's device.
 
