@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-labelledby="name">
+  <title id="name">word scramble</title>
+  <defs>
+    <linearGradient id="sky" x2=".3" y2="1"><stop stop-color="#00b6a4"/><stop offset="1" stop-color="#02396d"/></linearGradient>
+    <linearGradient id="tile" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#def3ff"/></linearGradient>
+    <path id="star" d="M0-27 Q3-3 24 0 Q3 4 0 27 Q-4 4-24 0 Q-3-3 0-27" fill="#ffe788"/>
+  </defs>
+  <rect width="640" height="400" fill="url(#sky)"/>
+  <g fill="none" stroke="#fff" opacity=".12" stroke-width="32">
+    <circle cx="320" cy="191" r="233"/><circle cx="320" cy="191" r="171"/>
+  </g>
+  <use href="#star" x="128" y="112"/><use href="#star" x="512" y="221"/>
+  <use href="#star" transform="translate(192 48) scale(.58)"/><use href="#star" transform="translate(446 58) scale(.65)"/>
+  <g font-family="Arial, sans-serif" font-weight="900" text-anchor="middle" transform="rotate(-7 320 170)">
+    <g transform="translate(210 148) rotate(-10)">
+      <rect x="-52" y="-47" width="104" height="112" rx="20" fill="#142453"/>
+      <rect x="-50" y="-52" width="100" height="105" rx="18" fill="url(#tile)" stroke="#fff" stroke-width="4"/>
+      <text y="28" font-size="80" fill="#142453">M</text>
+    </g>
+    <g transform="translate(320 127) rotate(0)">
+      <rect x="-52" y="-47" width="104" height="112" rx="20" fill="#142453"/>
+      <rect x="-50" y="-52" width="100" height="105" rx="18" fill="#ffcd49" stroke="#fff" stroke-width="4"/>
+      <text y="28" font-size="80" fill="#142453">I</text>
+    </g>
+    <g transform="translate(430 148) rotate(10)">
+      <rect x="-52" y="-47" width="104" height="112" rx="20" fill="#142453"/>
+      <rect x="-50" y="-52" width="100" height="105" rx="18" fill="url(#tile)" stroke="#fff" stroke-width="4"/>
+      <text y="28" font-size="80" fill="#142453">X</text>
+    </g>
+    <text x="320" y="279" font-size="51" fill="#ffde61" stroke="#142453" stroke-width="12" paint-order="stroke">SCRAMBLE</text>
+  </g>
+</svg>

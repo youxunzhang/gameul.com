@@ -603,7 +603,172 @@
     generate();
   }
 
+  function mountLetterPuzzle() {
+    const vowels = game === 'missing-vowels';
+    const bank = [
+      ['OTTER', 'A playful river animal that floats on its back'],
+      ['PARROT', 'A bird that can copy your voice'],
+      ['TURTLE', 'A reptile that carries a shell'],
+      ['KOALA', 'An Australian animal that eats eucalyptus leaves'],
+      ['RABBIT', 'Long ears and a fluffy tail'],
+      ['PENGUIN', 'A bird in a tuxedo that swims instead of flying'],
+      ['GIRAFFE', 'The tallest animal on land'],
+      ['BEAVER', 'A rodent that builds dams'],
+      ['DOLPHIN', 'A marine mammal that whistles and clicks'],
+      ['WALRUS', 'A whiskered swimmer with two long tusks'],
+      ['PIANO', 'An instrument with black and white keys'],
+      ['GUITAR', 'A six-string instrument you can strum'],
+      ['VIOLIN', 'Play it with a bow under your chin'],
+      ['TRUMPET', 'A brass instrument with three valves'],
+      ['FLUTE', 'A wind instrument you hold sideways'],
+      ['DRUM', 'Beat it with sticks to keep time'],
+      ['BELL', 'It rings when its clapper strikes'],
+      ['RADIO', 'Tune it to your favorite station'],
+      ['STAGE', 'The raised floor where a band performs'],
+      ['TICKET', 'Show this to enter a concert'],
+      ['BREAD', 'A loaf you can slice and toast'],
+      ['PEACH', 'A fuzzy fruit with a single stone'],
+      ['MELON', 'A round fruit with a rind and juicy flesh'],
+      ['BANANA', 'A curved fruit with a yellow peel'],
+      ['LEMON', 'A sour citrus fruit with a yellow rind'],
+      ['CARROT', 'An orange root that grows underground'],
+      ['COOKIE', 'A baked treat often filled with chocolate chips'],
+      ['HONEY', 'A sweet food made by bees'],
+      ['WALNUT', 'A nut with a shell and a brain-shaped center'],
+      ['ONION', 'Peeling its layers can make you cry'],
+      ['ISLAND', 'Land surrounded by water'],
+      ['VOLCANO', 'A mountain that can erupt'],
+      ['GLACIER', 'A slow river of ice'],
+      ['DESERT', 'A dry place where rain is rare'],
+      ['FOREST', 'A large area covered in trees'],
+      ['CAVE', 'A natural chamber in rock'],
+      ['CLOUD', 'A mass of tiny water droplets in the sky'],
+      ['THUNDER', 'The sound that follows lightning'],
+      ['RAINBOW', 'An arc of colors after a shower'],
+      ['PLANET', 'A world that orbits a star'],
+      ['COMPASS', 'Its needle points north'],
+      ['ANCHOR', 'Drop this to keep a boat in place'],
+      ['ROCKET', 'A vehicle that launches into space'],
+      ['BRIDGE', 'A structure that carries a road over a river'],
+      ['TUNNEL', 'A passage through a mountain'],
+      ['BASKET', 'A woven container with a handle'],
+      ['CANDLE', 'Wax and a wick for light'],
+      ['PENCIL', 'A writing tool you sharpen'],
+      ['MIRROR', 'Look here to see your reflection'],
+      ['PILLOW', 'Rest your head on this in bed']
+    ];
+    const shuffle = items => {
+      for (let i = items.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [items[i], items[j]] = [items[j], items[i]];
+      }
+      return items;
+    };
+    const rounds = 5;
+    let round = 0;
+    let deck, score, answer, rack, slots, chosen, hinted, done;
+    stage.innerHTML = `
+      <div class="game-ui letter-game">
+        <div class="letter-meta"><span data-round></span><span data-score></span></div>
+        <div class="letter-progress" aria-hidden="true">${'<span></span>'.repeat(rounds)}</div>
+        <h2>${vowels ? 'Fill in the vowels' : 'Unscramble the tiles'}</h2>
+        <p class="letter-clue" data-clue></p>
+        <div class="letter-row" data-answer role="group" aria-label="Your word"></div>
+        <div class="letter-row" data-rack role="group" aria-label="Available letters"></div>
+        <p class="game-message" data-message role="status"></p>
+        <div class="game-controls">
+          <button data-undo>Undo</button><button data-hint>Hint</button>
+          <button class="primary" data-next>Check</button>
+        </div>
+      </div>`;
+    const node = key => stage.querySelector('[data-' + key + ']');
+    const keys = Array.from({ length: vowels ? 5 : 7 }, (_, i) => {
+      const key = document.createElement('button');
+      key.addEventListener('click', () => pick(i));
+      node('rack').append(key);
+      return key;
+    });
+    function draw(message) {
+      node('round').textContent = 'Word ' + (round + 1) + ' of ' + rounds;
+      node('score').textContent = score + ' pts';
+      stage.querySelectorAll('.letter-progress span').forEach((bar, i) => {
+        bar.className = i < round || (i === round && done) ? 'complete' : i === round ? 'current' : '';
+      });
+      const letters = [...answer];
+      slots.forEach((pos, i) => { letters[pos] = rack[chosen[i]] || '_'; });
+      node('answer').innerHTML = letters.map((letter, i) =>
+        `<span class="${slots.includes(i) ? 'slot' : ''}">${letter}</span>`).join('');
+      node('answer').classList.toggle('solved', done);
+      node('answer').setAttribute('aria-label', letters.map(l => l === '_' ? 'blank' : l).join(' '));
+      keys.forEach((key, i) => {
+        key.hidden = i >= rack.length;
+        key.textContent = rack[i] || '';
+        key.disabled = done || chosen.length === slots.length || (!vowels && chosen.includes(i));
+      });
+      node('undo').disabled = done || !chosen.length;
+      node('hint').disabled = done || Boolean(hinted) || chosen.length === slots.length;
+      node('next').textContent = done ? (round === rounds - 1 ? 'Play again' : 'Next word') : 'Check';
+      node('next').disabled = !done && chosen.length < slots.length;
+      node('message').textContent = message || hinted;
+    }
+    function start() {
+      if (!round) {
+        deck = shuffle([...bank]).slice(0, rounds);
+        score = 0;
+      }
+      const [word, clue] = deck[round];
+      answer = word;
+      node('clue').textContent = clue;
+      slots = [...word].map((_, i) => i).filter(i => !vowels || 'AEIOU'.includes(word[i]));
+      rack = vowels ? [...'AEIOU'] : shuffle([...word]);
+      if (!vowels && rack.join('') === word) rack.push(rack.shift());
+      chosen = [];
+      hinted = '';
+      done = false;
+      draw(vowels ? 'Type or tap the missing vowels in order.' : 'Type or tap the letters in order.');
+    }
+    function pick(i) {
+      if (i < 0 || keys[i].disabled) return;
+      chosen.push(i);
+      draw(chosen.length === slots.length ? 'Press Enter or Check.' : '');
+    }
+    node('undo').onclick = () => { chosen.pop(); draw(''); };
+    node('hint').onclick = () => {
+      const i = slots.findIndex((pos, j) => answer[pos] !== rack[chosen[j]]);
+      hinted = 'Letter ' + (slots[i] + 1) + ' is ' + answer[slots[i]] + '.';
+      draw(hinted);
+    };
+    node('next').onclick = () => {
+      if (done) {
+        round = (round + 1) % rounds;
+        start();
+      } else if (slots.every((pos, i) => answer[pos] === rack[chosen[i]])) {
+        done = true;
+        score += hinted ? 5 : 10;
+        draw(round === rounds - 1 ? 'All five solved! Score ' + score + ' / 50.' : 'Correct! +' + (hinted ? 5 : 10) + ' points');
+      } else {
+        chosen = [];
+        draw('Try again or take a hint.');
+      }
+    };
+    document.addEventListener('keydown', event => {
+      if (event.ctrlKey || event.altKey || event.metaKey || event.repeat ||
+          event.target.closest('input, select, textarea, a, [contenteditable]')) return;
+      if (event.key === 'Enter') {
+        if (event.target.matches('button') && event.target !== node('next')) return;
+        node('next').click();
+      } else if (event.key === 'Backspace') node('undo').click();
+      else if (/^[a-z]$/i.test(event.key)) {
+        pick(rack.findIndex((letter, i) => letter === event.key.toUpperCase() && !keys[i].disabled));
+      } else return;
+      event.preventDefault();
+    });
+    start();
+  }
+
   const mounts = {
+    'word-scramble': mountLetterPuzzle,
+    'missing-vowels': mountLetterPuzzle,
     minesweeper: mountMinesweeper,
     'tic-tac-toe': mountTicTacToe,
     'sliding-puzzle': mountSlidingPuzzle,

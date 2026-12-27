@@ -9,9 +9,10 @@
   {
     "name": "Word",
     "slug": "word-games",
-    "intro": "Find hidden words and explore letter-grid challenges with simple browser controls.",
-    "guide": "Word Search asks you to find a list of words hidden in a letter grid. Scan for an unusual first letter, check the possible directions and select the word’s endpoints. It is a useful choice for a quiet break when you prefer observation to fast reactions.",
-    "seoDescription": "Play Word Search in your browser. Learn letter-grid controls and scanning tips, then explore the game without downloading or creating a Gameul account."
+    "intro": "Search a grid, rearrange a rack or fill missing vowels. Three English word puzzles run directly on Gameul.",
+    "guide": "For a quiet game, try [word-search], [word-scramble] or [missing-vowels] here. All three let you pause to think. Prefer a timer? [word-boss] gives you two minutes with six letters. [word-city-crossed] rewards crossword thinking, while [word-slide] asks you to move whole columns.",
+    "seoDescription": "Play Word Search, Word Scramble and Missing Vowels free on Gameul. Compare untimed English spelling puzzles with crosswords and timed word games on Poki.",
+    "seoTitle": "Free Word Games Online – Search, Scramble & Spell | Gameul"
   },
   {
     "name": "Parkour",
@@ -37,16 +38,18 @@
   {
     "name": "Party",
     "slug": "party-games",
-    "intro": "Find party mini games, local multiplayer chases and online hide-and-seek games.",
-    "guide": "Tag and GoBattle 2 let friends compete on one device. Hide and Paint is an online disguise challenge, so it uses a different kind of multiplayer setup. Check the game page to distinguish shared-keyboard play from an online room before inviting a group.",
-    "seoDescription": "Find shared-keyboard mini games and online party games. Compare Tag, GoBattle 2 and Hide and Paint, and check how each multiplayer setup works."
+    "intro": "Find shared-keyboard tournaments, quick chases and online obstacle courses.",
+    "guide": "Four people at one computer can share [stickman-crazy-box] or [tag-2]. For a short chase, [tag] keeps the rules simple. If you prefer a course with other players, try [party-time]. For a quieter game of disguise, explore [hide-and-paint].",
+    "seoDescription": "Find party games for up to four local players, including Tag 2 and Stickman Crazy Box. Compare shared keyboard controls with online obstacle courses.",
+    "seoTitle": "Party Games Online – Local and Multiplayer Picks | Gameul"
   },
   {
     "name": "Dress Up",
     "slug": "dress-up-games",
-    "intro": "Mix outfits and accessories in browser fashion and dress-up games.",
-    "guide": "Ellie and Friends Pre Fall Outfit focuses on combining seasonal clothes and accessories. Vortella’s Dress Up adds timed outfit themes and competing with other players. Choose Ellie for a relaxed styling session or Vortella for a social fashion challenge. Start with a consistent palette, then compare accessories one at a time.",
-    "seoDescription": "Style outfits in Ellie and Friends or compete in Vortella’s Dress Up. Compare fashion themes and mouse or touch controls before opening the game."
+    "intro": "Build a wardrobe, create a custom dress or enter a themed runway challenge.",
+    "guide": "For a custom outfit, combine skirts and straps in [snapstyle-dress-up]. If you prefer picking pieces as you walk, try [fashion-dress-up]. For a slower session, style a royal look in [dress-up-the-lovely-princess] or put together seasonal outfits in [ellie-and-friends-pre-fall-outfit].",
+    "seoDescription": "Design a dress, decorate outfit photos or compete on the runway. Compare free dress up games by theme, styling tools and touch support.",
+    "seoTitle": "Free Dress Up Games – Outfits, Design & Runway | Gameul"
   },
   {
     "name": "Racing",
@@ -94,9 +97,10 @@
   {
     "name": "Strategy",
     "slug": "strategy-games",
-    "intro": "Explore browser strategy projects, tower defense games and tactical experiments.",
-    "guide": "Compare projects such as Cinderwatch, The Last Lantern and Age of Epochs. Check whether the original page provides a playable build, an automatic demonstration or project information, then read its controls before choosing a mode.",
-    "seoDescription": "Browse browser strategy and tower defense projects, including Cinderwatch and The Last Lantern. Find original sources, controls and access information."
+    "intro": "Compare map games, turn-based decisions, base defense and community strategy projects.",
+    "guide": "Use [country-balls-world-war] to manage borders and income. [kingsclash-io] puts you in charge of a moving group. For a fixed base, place units in [stickman-army-the-defenders]. Pick [stickman-army-team-battle] if you want time to think between turns.",
+    "seoDescription": "Find tower defense, map strategy and turn-based games. Compare Country Balls World War, kingsclash.io and two Stickman Army games with controls and tips.",
+    "seoTitle": "Online Strategy Games – Tower Defense & Kingdoms | Gameul"
   },
   {
     "name": "Maze",

@@ -242,7 +242,9 @@
       "words",
       "letters",
       "vocabulary",
-      "casual"
+      "casual",
+      "单词",
+      "找单词"
     ],
     "thumbnail": "/assets/images/games/word-search.svg",
     "gameType": "self-hosted",
@@ -257,8 +259,8 @@
     "licenseStatus": "owned",
     "featured": false,
     "status": "published",
-    "seoTitle": "Play Word Search Online Free | Gameul",
-    "seoDescription": "Play a free Word Search puzzle online. Find hidden words across the letter grid and start a fresh puzzle anytime at Gameul.",
+    "seoTitle": "Free Word Search Online – 10×10 Letter Grid | Gameul",
+    "seoDescription": "Find eight hidden words in a free 10×10 word search. Tap the two ends of each word on your phone or computer and generate a fresh grid whenever you like.",
     "about": "Word Search hides a list of words inside a field of letters. Words may read in either direction and can appear horizontally, vertically or diagonally.",
     "howToPlay": [
       "Choose a word from the list to keep it in mind.",
@@ -274,6 +276,10 @@
       {
         "question": "Can words appear backwards?",
         "answer": "Yes. Hidden words may run in either direction horizontally, vertically or diagonally."
+      },
+      {
+        "question": "How many words are hidden in each grid?",
+        "answer": "Each 10×10 puzzle contains eight target words. Pick New Puzzle to replace the current grid and start again."
       }
     ]
   },
@@ -16262,6 +16268,838 @@
       {
         "question": "Can a diagonal line win?",
         "answer": "Yes. A continuous diagonal of four matching discs wins in either direction."
+      }
+    ]
+  },
+  {
+    "id": "gameul-word-scramble",
+    "slug": "word-scramble",
+    "title": "Word Scramble",
+    "description": "Play five free word scrambles with clues. Rearrange the letter tiles on a phone or keyboard, undo a move or reveal a letter. No timer or sign-up.",
+    "category": "Word",
+    "tags": [
+      "unscramble",
+      "anagram",
+      "letters",
+      "spelling",
+      "单词",
+      "字母重排"
+    ],
+    "thumbnail": "/assets/images/games/word-scramble.svg",
+    "gameType": "self-hosted",
+    "gameUrl": "/games/word-scramble/",
+    "controls": [
+      "Tap a blue tile or type its letter. Each tile can be used once.",
+      "Undo or Backspace takes back your last letter.",
+      "Check your word with Enter or the Check button. Choose Next word to continue."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Gameul",
+    "licenseStatus": "owned",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Word Scramble with Clues – Play Free Online | Gameul",
+    "seoDescription": "Play five free word scrambles with clues. Rearrange the letter tiles on a phone or keyboard, undo a move or reveal a letter. No timer or sign-up.",
+    "about": "Each round gives you an English clue and a rack of mixed letters. For example, the clue “A curved fruit with a yellow peel” turns the tiles A N A B A N into BANANA. The clue decides which spelling counts when several words fit.",
+    "howToPlay": [
+      "Read the clue and count the empty spaces.",
+      "Use every tile to spell the answer. A wrong guess returns all the tiles.",
+      "Solve five words to see your total, then choose Play again for a new set."
+    ],
+    "tips": [
+      "Look for pairs such as TH or a double letter.",
+      "If a hint points to a letter you have already used, undo back to that position."
+    ],
+    "faqs": [
+      {
+        "question": "How does scoring work?",
+        "answer": "Each word earns 10 points, or 5 if you use its hint. Wrong guesses cost no points. A perfect set is 50."
+      },
+      {
+        "question": "Can I play without a time limit?",
+        "answer": "Yes. You can study the clue for as long as you like. Refreshing the page starts a new set."
+      }
+    ]
+  },
+  {
+    "id": "gameul-missing-vowels",
+    "slug": "missing-vowels",
+    "title": "Missing Vowels",
+    "description": "Fill the missing vowels in five English words. Read a clue, keep the consonants in place and type or tap A, E, I, O or U to complete each puzzle.",
+    "category": "Word",
+    "tags": [
+      "vowels",
+      "spelling",
+      "letters",
+      "english",
+      "单词",
+      "补元音"
+    ],
+    "thumbnail": "/assets/images/games/missing-vowels.svg",
+    "gameType": "self-hosted",
+    "gameUrl": "/games/missing-vowels/",
+    "controls": [
+      "Use the five vowel keys or tap their buttons.",
+      "Press Backspace or Undo to remove the last vowel.",
+      "Select Check or press Enter to test a full answer."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Gameul",
+    "licenseStatus": "owned",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Missing Vowels Game – Free English Spelling Puzzles | Gameul",
+    "seoDescription": "Fill the missing vowels in five English words. Read a clue, keep the consonants in place and type or tap A, E, I, O or U to complete each puzzle.",
+    "about": "The consonants stay in place while you supply the vowels. For example, the clue “A sweet food made by bees” gives H _ N _ Y. Add O and E to spell HONEY. Y always stays visible.",
+    "howToPlay": [
+      "Read the clue and look at the letters around each blank.",
+      "Enter only the missing vowels, from left to right.",
+      "Solve all five words. Each correct answer earns 10 points, or 5 after a hint."
+    ],
+    "tips": [
+      "Say the answer aloud before filling in the gaps.",
+      "Watch for silent letters. The last blank in C _ V _ is an E."
+    ],
+    "faqs": [
+      {
+        "question": "Can I use the same vowel more than once?",
+        "answer": "Yes. For B _ N _ N _, tap A three times to complete BANANA."
+      },
+      {
+        "question": "What does the number in a hint mean?",
+        "answer": "It counts every letter from the start of the word, including the consonants already shown."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-word-city-crossed",
+    "slug": "word-city-crossed",
+    "title": "Word City Crossed",
+    "category": "Word",
+    "description": "Connect letters to fill crossword grids in Word City Crossed. Use intersections to spot the next answer and earn coins as you visit new cities.",
+    "tags": [
+      "单词",
+      "crossword",
+      "letters",
+      "填字"
+    ],
+    "thumbnail": "/assets/images/games/word-city-crossed.png",
+    "thumbnailSource": "https://poki.com/en/g/word-city-crossed",
+    "gameType": "external-link",
+    "gameUrl": "/games/word-city-crossed/",
+    "externalUrl": "https://poki.com/en/g/word-city-crossed",
+    "controls": [
+      "Hold a letter and drag across the next letters.",
+      "Release to submit the word."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Unico Studio",
+    "sourcePage": "https://poki.com/en/g/word-city-crossed",
+    "sourceCheckedOn": "2026-12-28",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Word City Crossed on Poki",
+    "outboundDescription": "Open Word City Crossed in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Word City Crossed – Crossword Controls & Coin Tips | Gameul",
+    "seoDescription": "Connect letters to fill crossword grids in Word City Crossed. Use intersections to spot the next answer and earn coins as you visit new cities.",
+    "about": "Every completed word can leave clues in crossing entries. A shared letter can tell you where to place a vowel even before you know the longer word.",
+    "howToPlay": [
+      "Check the lengths of the empty rows.",
+      "Trace a short word from the available letters.",
+      "Use the new intersections to finish the grid."
+    ],
+    "tips": [
+      "Start with an entry that crosses two others.",
+      "Try tracing a different route through the same letters."
+    ],
+    "faqs": [
+      {
+        "question": "How do I move to another city?",
+        "answer": "Complete the crossword puzzles for your current stop to progress along the route."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-word-boss",
+    "slug": "word-boss",
+    "title": "Word Boss",
+    "category": "Word",
+    "description": "Make words from six letters in Word Boss. Race the two-minute clock with keyboard shortcuts, a movable rack and a board of remaining answers.",
+    "tags": [
+      "单词",
+      "anagram",
+      "timed",
+      "拼单词"
+    ],
+    "thumbnail": "/assets/images/games/word-boss.jpg",
+    "thumbnailSource": "https://poki.com/en/g/word-boss",
+    "gameType": "external-link",
+    "gameUrl": "/games/word-boss/",
+    "externalUrl": "https://poki.com/en/g/word-boss",
+    "controls": [
+      "Type letters, tap tiles or drag them to rearrange the rack.",
+      "Backspace or a double tap removes a letter."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Eidosk",
+    "sourcePage": "https://poki.com/en/g/word-boss",
+    "sourceCheckedOn": "2026-12-28",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Word Boss on Poki",
+    "outboundDescription": "Open Word Boss in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": false,
+    "status": "published",
+    "seoTitle": "Word Boss – Six Letters in Two Minutes | Gameul",
+    "seoDescription": "Make words from six letters in Word Boss. Race the two-minute clock with keyboard shortcuts, a movable rack and a board of remaining answers.",
+    "about": "One set of six letters has to supply many answers. The board above the tiles tells you how much is left to find, so you can change tactics as the clock runs down.",
+    "howToPlay": [
+      "Read the rack and submit a familiar short word.",
+      "Build another word around the same pair of letters.",
+      "Shuffle the remaining view if the obvious combinations run out."
+    ],
+    "tips": [
+      "Look for short answers inside longer words.",
+      "Move vowels apart to break up familiar patterns."
+    ],
+    "faqs": [
+      {
+        "question": "Does shuffling replace my letters?",
+        "answer": "Shuffle changes their positions. You still have the same six letters to work with."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-word-slide",
+    "slug": "word-slide",
+    "title": "Word Slide",
+    "category": "Word",
+    "description": "Move columns of letters up and down in Word Slide. Track the tiles that change color and work out how to use the last few letters.",
+    "tags": [
+      "单词",
+      "columns",
+      "letters",
+      "滑动拼词"
+    ],
+    "thumbnail": "/assets/images/games/word-slide.png",
+    "thumbnailSource": "https://poki.com/en/g/word-slide",
+    "gameType": "external-link",
+    "gameUrl": "/games/word-slide/",
+    "externalUrl": "https://poki.com/en/g/word-slide",
+    "controls": [
+      "Swipe a column vertically or drag it with a mouse."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Unico Studio",
+    "sourcePage": "https://poki.com/en/g/word-slide",
+    "sourceCheckedOn": "2026-12-28",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Word Slide on Poki",
+    "outboundDescription": "Open Word Slide in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": false,
+    "status": "published",
+    "seoTitle": "Word Slide – How to Move Columns | Gameul",
+    "seoDescription": "Move columns of letters up and down in Word Slide. Track the tiles that change color and work out how to use the last few letters.",
+    "about": "An alignment can complete a word while leaving one awkward tile unused. Color records your progress even as you move the columns again.",
+    "howToPlay": [
+      "Read across the rows for a possible word.",
+      "Shift one column to complete the spelling.",
+      "Keep making words until every tile has changed color."
+    ],
+    "tips": [
+      "Anchor your next attempt on an unused letter.",
+      "Try changing just the first or last column of a familiar word."
+    ],
+    "faqs": [
+      {
+        "question": "Why does the level continue after a correct word?",
+        "answer": "A single answer may leave tiles unused. Check the colors to find which letters still need to appear in a word."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-hangman",
+    "slug": "hangman",
+    "title": "Hangman",
+    "category": "Word",
+    "description": "Use a topic and a row of blanks to guess a hidden word or phrase in Hangman. Find the answer before the seventh incorrect letter.",
+    "tags": [
+      "单词",
+      "guess the word",
+      "spelling",
+      "猜单词"
+    ],
+    "thumbnail": "/assets/images/games/hangman.jpg",
+    "thumbnailSource": "https://poki.com/en/g/hangman",
+    "gameType": "external-link",
+    "gameUrl": "/games/hangman/",
+    "externalUrl": "https://poki.com/en/g/hangman",
+    "controls": [
+      "Click or tap one letter at a time."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "MarketJS",
+    "sourcePage": "https://poki.com/en/g/hangman",
+    "sourceCheckedOn": "2026-12-28",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Hangman on Poki",
+    "outboundDescription": "Open Hangman in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": false,
+    "status": "published",
+    "seoTitle": "Hangman – Guess the Word Online | Gameul",
+    "seoDescription": "Use a topic and a row of blanks to guess a hidden word or phrase in Hangman. Find the answer before the seventh incorrect letter.",
+    "about": "Topic clues narrow the possible answers. A letter in two positions can tell you more about the word than two unrelated guesses.",
+    "howToPlay": [
+      "Read the topic and count the spaces in each word.",
+      "Select a letter and look for newly revealed positions.",
+      "Use the pattern to complete the phrase before seven misses."
+    ],
+    "tips": [
+      "Try a common vowel early.",
+      "When two answers fit, test a letter that separates them."
+    ],
+    "faqs": [
+      {
+        "question": "What counts as a miss?",
+        "answer": "A letter absent from the answer adds a mark to the drawing. Seven misses end the round."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-snapstyle-dress-up",
+    "slug": "snapstyle-dress-up",
+    "title": "SnapStyle Dress Up",
+    "category": "Dress Up",
+    "description": "Design a dress, style an avatar and frame a photo in SnapStyle Dress Up. Try a timed fashion battle or work on a look at your own pace.",
+    "tags": [
+      "换装",
+      "fashion",
+      "avatar",
+      "设计裙子"
+    ],
+    "thumbnail": "/assets/images/games/snapstyle-dress-up.jpg",
+    "thumbnailSource": "https://poki.com/en/g/snapstyle-dress-up",
+    "gameType": "external-link",
+    "gameUrl": "/games/snapstyle-dress-up/",
+    "externalUrl": "https://poki.com/en/g/snapstyle-dress-up",
+    "controls": [
+      "Click or tap clothes and accessories to try them on.",
+      "Choose the camera to capture a finished outfit."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "PlayCap",
+    "sourcePage": "https://poki.com/en/g/snapstyle-dress-up",
+    "sourceCheckedOn": "2026-12-28",
+    "licenseStatus": "external-link",
+    "playMode": [
+      "SinglePlayer",
+      "MultiPlayer"
+    ],
+    "outboundHeading": "Play SnapStyle Dress Up on Poki",
+    "outboundDescription": "Open SnapStyle Dress Up in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "SnapStyle Dress Up – Dressmaker & Photo Guide | Gameul",
+    "seoDescription": "Design a dress, style an avatar and frame a photo in SnapStyle Dress Up. Try a timed fashion battle or work on a look at your own pace.",
+    "about": "Dressmaker lets you combine parts of a dress before returning to the main wardrobe. Separate character slots give you space to experiment without changing a favorite look.",
+    "howToPlay": [
+      "Pick a character slot and hairstyle.",
+      "Combine a skirt and straps in Dressmaker and save the dress.",
+      "Try it on, add accessories and choose a photo background."
+    ],
+    "tips": [
+      "Use a second slot to compare two versions of a look.",
+      "For a timed theme, choose the largest piece first."
+    ],
+    "faqs": [
+      {
+        "question": "How do I save an outfit picture?",
+        "answer": "Open the photo view, add a background or frame and use the camera button to download the picture."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-fashion-dress-up",
+    "slug": "fashion-dress-up",
+    "title": "Fashion Dress up",
+    "category": "Dress Up",
+    "description": "Build a themed outfit on the runway in Fashion Dress Up. Pick each piece as you walk and see how the judges score the finished look.",
+    "tags": [
+      "换装",
+      "runway",
+      "style",
+      "时装秀"
+    ],
+    "thumbnail": "/assets/images/games/fashion-dress-up.png",
+    "thumbnailSource": "https://poki.com/en/g/fashion-dress-up",
+    "gameType": "external-link",
+    "gameUrl": "/games/fashion-dress-up/",
+    "externalUrl": "https://poki.com/en/g/fashion-dress-up",
+    "controls": [
+      "Click or tap one of the offered items as you walk."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "WeLoPlay",
+    "sourcePage": "https://poki.com/en/g/fashion-dress-up",
+    "sourceCheckedOn": "2026-12-28",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Fashion Dress up on Poki",
+    "outboundDescription": "Open Fashion Dress up in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": false,
+    "status": "published",
+    "seoTitle": "Fashion Dress up – Runway Tips | Gameul",
+    "seoDescription": "Build a themed outfit on the runway in Fashion Dress Up. Pick each piece as you walk and see how the judges score the finished look.",
+    "about": "The runway gives you a sequence of decisions. Early choices set a direction for the pieces still to come, from shoes to hats and accessories.",
+    "howToPlay": [
+      "Read the theme before the walk begins.",
+      "Choose clothes and accessories that fit the theme.",
+      "Compare the final scores and try another combination."
+    ],
+    "tips": [
+      "Pick one main color and repeat it in a small accessory.",
+      "Use the last few choices to make the theme clearer."
+    ],
+    "faqs": [
+      {
+        "question": "How do I choose between two similar pieces?",
+        "answer": "Look back at the theme and the clothes already on the model. Pick the item that ties those choices together."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-dress-up-the-lovely-princess",
+    "slug": "dress-up-the-lovely-princess",
+    "title": "Dress Up The Lovely Princess",
+    "category": "Dress Up",
+    "description": "Choose a gown, hairstyle and tiara in Dress Up The Lovely Princess. Try different combinations for a royal ball on a phone or computer.",
+    "tags": [
+      "换装",
+      "princess",
+      "royal",
+      "公主换装"
+    ],
+    "thumbnail": "/assets/images/games/dress-up-the-lovely-princess.png",
+    "thumbnailSource": "https://poki.com/en/g/dress-up-the-lovely-princess",
+    "gameType": "external-link",
+    "gameUrl": "/games/dress-up-the-lovely-princess/",
+    "externalUrl": "https://poki.com/en/g/dress-up-the-lovely-princess",
+    "controls": [
+      "Tap a wardrobe choice or click it with a mouse."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Playtouch",
+    "sourcePage": "https://poki.com/en/g/dress-up-the-lovely-princess",
+    "sourceCheckedOn": "2026-12-28",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Dress Up The Lovely Princess on Poki",
+    "outboundDescription": "Open Dress Up The Lovely Princess in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": false,
+    "status": "published",
+    "seoTitle": "Dress Up The Lovely Princess – Gowns & Styling | Gameul",
+    "seoDescription": "Choose a gown, hairstyle and tiara in Dress Up The Lovely Princess. Try different combinations for a royal ball on a phone or computer.",
+    "about": "The gown sets the outline of the outfit. A new hairstyle can leave more room for a tiara or change which part of the dress stands out.",
+    "howToPlay": [
+      "Start with a gown for the ball.",
+      "Try a hairstyle that leaves the neckline visible.",
+      "Compare headpieces against the finished outfit."
+    ],
+    "tips": [
+      "Keep the same dress while comparing hairstyles.",
+      "Match one small detail of the crown to the gown."
+    ],
+    "faqs": [
+      {
+        "question": "Can I play on a tablet?",
+        "answer": "Yes. Tap the wardrobe options to change the royal outfit on a tablet."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-stickman-crazy-box",
+    "slug": "stickman-crazy-box",
+    "title": "Stickman Crazy Box",
+    "category": "Party",
+    "description": "Share 20 mini games with up to four players in Stickman Crazy Box. Find all four keyboard layouts and choose a quick game or tournament.",
+    "tags": [
+      "派对",
+      "4 player",
+      "local multiplayer",
+      "火柴人",
+      "四人"
+    ],
+    "thumbnail": "/assets/images/games/stickman-crazy-box.png",
+    "thumbnailSource": "https://poki.com/en/g/stickman-crazy-box",
+    "gameType": "external-link",
+    "gameUrl": "/games/stickman-crazy-box/",
+    "externalUrl": "https://poki.com/en/g/stickman-crazy-box",
+    "controls": [
+      "Players one and two use WASD and the arrow keys.",
+      "Player three uses IJKL. Player four uses TFGH."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Art Industries",
+    "sourcePage": "https://poki.com/en/g/stickman-crazy-box",
+    "sourceCheckedOn": "2026-12-28",
+    "licenseStatus": "external-link",
+    "playMode": [
+      "SinglePlayer",
+      "MultiPlayer"
+    ],
+    "outboundHeading": "Play Stickman Crazy Box on Poki",
+    "outboundDescription": "Open Stickman Crazy Box in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Stickman Crazy Box – Four-Player Keyboard Controls | Gameul",
+    "seoDescription": "Share 20 mini games with up to four players in Stickman Crazy Box. Find all four keyboard layouts and choose a quick game or tournament.",
+    "about": "A single keyboard can fit four competitors. Quick games let everyone learn their keys before the group commits to a tournament.",
+    "howToPlay": [
+      "Select a quick match or tournament.",
+      "Give each player a group of keys.",
+      "Check the objective whenever the event changes."
+    ],
+    "tips": [
+      "Seat players in keyboard order, starting with WASD on the left.",
+      "Practice moving together before the first tournament."
+    ],
+    "faqs": [
+      {
+        "question": "Can four people play locally?",
+        "answer": "Yes. All four players can use separate movement keys on one keyboard."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-tag-2",
+    "slug": "tag-2",
+    "title": "Tag 2",
+    "category": "Party",
+    "description": "Pass the bomb before the countdown ends in Tag 2. Chase friends through portals, bounce away from danger and try the Zombie mode.",
+    "tags": [
+      "派对",
+      "4 player",
+      "local multiplayer",
+      "chase",
+      "抓人",
+      "四人"
+    ],
+    "thumbnail": "/assets/images/games/tag-2.png",
+    "thumbnailSource": "https://poki.com/en/g/tag-2",
+    "gameType": "external-link",
+    "gameUrl": "/games/tag-2/",
+    "externalUrl": "https://poki.com/en/g/tag-2",
+    "controls": [
+      "Use A and D to move and W to jump.",
+      "For a local group, check the assigned keys on the player screen."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "WeLoPlay",
+    "sourcePage": "https://poki.com/en/g/tag-2",
+    "sourceCheckedOn": "2026-12-28",
+    "licenseStatus": "external-link",
+    "playMode": "MultiPlayer",
+    "outboundHeading": "Play Tag 2 on Poki",
+    "outboundDescription": "Open Tag 2 in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Tag 2 – Local Controls & Bomb Rules | Gameul",
+    "seoDescription": "Pass the bomb before the countdown ends in Tag 2. Chase friends through portals, bounce away from danger and try the Zombie mode.",
+    "about": "The last few seconds matter most. A portal can take you away from a pursuer, but it can also leave you next to the player carrying the bomb.",
+    "howToPlay": [
+      "Choose a local group or join online play.",
+      "Chase a rival to pass the bomb, then get clear.",
+      "Avoid holding it at the buzzer to stay in the match."
+    ],
+    "tips": [
+      "Learn where each portal exits before the countdown gets low.",
+      "Change direction after landing on a bounce pad."
+    ],
+    "faqs": [
+      {
+        "question": "How many people can play Tag 2 together?",
+        "answer": "The local mode supports up to four people. You can also enter online play on your own."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-party-time",
+    "slug": "party-time",
+    "title": "Party Time",
+    "category": "Party",
+    "description": "Pick from eight obstacle modes in Party Time. Practice camera movement, jump past other players and try courses with size changes.",
+    "tags": [
+      "派对",
+      "obby",
+      "multiplayer",
+      "跑酷派对"
+    ],
+    "thumbnail": "/assets/images/games/party-time.png",
+    "thumbnailSource": "https://poki.com/en/g/party-time",
+    "gameType": "external-link",
+    "gameUrl": "/games/party-time/",
+    "externalUrl": "https://poki.com/en/g/party-time",
+    "controls": [
+      "Move with WASD or the arrow keys and jump with Space.",
+      "Move the mouse to look around and click to select a course."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Peeps*",
+    "sourcePage": "https://poki.com/en/g/party-time",
+    "sourceCheckedOn": "2026-12-28",
+    "licenseStatus": "external-link",
+    "playMode": "MultiPlayer",
+    "outboundHeading": "Play Party Time on Poki",
+    "outboundDescription": "Open Party Time in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Party Time – Multiplayer Obby Guide | Gameul",
+    "seoDescription": "Pick from eight obstacle modes in Party Time. Practice camera movement, jump past other players and try courses with size changes.",
+    "about": "Some courses focus on landing a jump. Others bring players close enough to interfere with each other, so the safest route can change while you run.",
+    "howToPlay": [
+      "Select a course from the lobby.",
+      "Turn the camera toward the next landing.",
+      "Follow the course rules to reach the goal."
+    ],
+    "tips": [
+      "Let a crowd move through a narrow spot first.",
+      "Recheck the landing distance after changing size."
+    ],
+    "faqs": [
+      {
+        "question": "Where should a new player start?",
+        "answer": "Choose an easier course to learn movement and camera control before trying modes where other players can knock you aside."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-country-balls-world-war",
+    "slug": "country-balls-world-war",
+    "title": "Country Balls World War",
+    "category": "Strategy",
+    "description": "Choose a country in Country Balls World War. Connect neighboring territories and decide when to invest treasure in income or defense.",
+    "tags": [
+      "策略",
+      "map",
+      "territory",
+      "国家球"
+    ],
+    "thumbnail": "/assets/images/games/country-balls-world-war.png",
+    "thumbnailSource": "https://poki.com/en/g/country-balls-world-war",
+    "gameType": "external-link",
+    "gameUrl": "/games/country-balls-world-war/",
+    "externalUrl": "https://poki.com/en/g/country-balls-world-war",
+    "controls": [
+      "Drag a country ball onto a neighboring territory with a finger or mouse."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Mad Pixel Games LTD",
+    "sourcePage": "https://poki.com/en/g/country-balls-world-war",
+    "sourceCheckedOn": "2026-12-28",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Country Balls World War on Poki",
+    "outboundDescription": "Open Country Balls World War in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "Country Balls World War – Map & Upgrade Tips | Gameul",
+    "seoDescription": "Choose a country in Country Balls World War. Connect neighboring territories and decide when to invest treasure in income or defense.",
+    "about": "Every new territory adds treasure and changes the shape of your border. A narrow chain of holdings can take more work to protect than a compact region.",
+    "howToPlay": [
+      "Choose a starting country and inspect its neighbors.",
+      "Drag to contest a nearby territory.",
+      "Spend the reward on your economy or existing states."
+    ],
+    "tips": [
+      "Compare the length of your border before expanding.",
+      "Buy an income upgrade early enough to benefit from several turns."
+    ],
+    "faqs": [
+      {
+        "question": "What can I do with captured treasure?",
+        "answer": "Use it to upgrade a state or improve the economy so you have more to spend later."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-kingsclash-io",
+    "slug": "kingsclash-io",
+    "title": "kingsclash.io",
+    "category": "Strategy",
+    "description": "Gather followers in kingsclash.io, lead them back to your castle and complete missions for speed boosts and other temporary powers.",
+    "tags": [
+      "策略",
+      "castle",
+      "kingdom",
+      "城堡"
+    ],
+    "thumbnail": "/assets/images/games/kingsclash-io.jpg",
+    "thumbnailSource": "https://poki.com/en/g/kingsclash-io",
+    "gameType": "external-link",
+    "gameUrl": "/games/kingsclash-io/",
+    "externalUrl": "https://poki.com/en/g/kingsclash-io",
+    "controls": [
+      "Move with WASD, the arrow keys or the on-screen joystick."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "OSA Studio",
+    "sourcePage": "https://poki.com/en/g/kingsclash-io",
+    "sourceCheckedOn": "2026-12-28",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play kingsclash.io on Poki",
+    "outboundDescription": "Open kingsclash.io in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": true,
+    "status": "published",
+    "seoTitle": "kingsclash.io – Followers & Castle Upgrades | Gameul",
+    "seoDescription": "Gather followers in kingsclash.io, lead them back to your castle and complete missions for speed boosts and other temporary powers.",
+    "about": "Your group grows as you move through the map. Returning to the castle turns followers into progress at home, but it takes time away from finding new recruits.",
+    "howToPlay": [
+      "Walk near unclaimed followers to gather them.",
+      "Lead the group back to your castle.",
+      "Complete missions and try a longer recruiting loop."
+    ],
+    "tips": [
+      "Start with a small circle around the castle.",
+      "Use a speed boost when the trip home is long."
+    ],
+    "faqs": [
+      {
+        "question": "Why should I return to the castle?",
+        "answer": "Dropping off followers at home lets you upgrade the castle and start another recruiting trip."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-stickman-army-the-defenders",
+    "slug": "stickman-army-the-defenders",
+    "title": "Stickman Army: The Defenders",
+    "category": "Strategy",
+    "description": "Place defenders and request extra supplies in Stickman Army: The Defenders. Learn to cover gaps as waves approach the base.",
+    "tags": [
+      "策略",
+      "tower defense",
+      "base defense",
+      "塔防",
+      "火柴人"
+    ],
+    "thumbnail": "/assets/images/games/stickman-army-the-defenders.jpg",
+    "thumbnailSource": "https://poki.com/en/g/stickman-army-the-defenders",
+    "gameType": "external-link",
+    "gameUrl": "/games/stickman-army-the-defenders/",
+    "externalUrl": "https://poki.com/en/g/stickman-army-the-defenders",
+    "controls": [
+      "Click or tap the placement and supply controls."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Playtouch",
+    "sourcePage": "https://poki.com/en/g/stickman-army-the-defenders",
+    "sourceCheckedOn": "2026-12-28",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Stickman Army: The Defenders on Poki",
+    "outboundDescription": "Open Stickman Army: The Defenders in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": false,
+    "status": "published",
+    "seoTitle": "Stickman Army: The Defenders – Base Defense Tips | Gameul",
+    "seoDescription": "Place defenders and request extra supplies in Stickman Army: The Defenders. Learn to cover gaps as waves approach the base.",
+    "about": "The position of a defender matters throughout the wave. A crowded section may already be safe while another route has nobody to hold it.",
+    "howToPlay": [
+      "Check which route is under pressure.",
+      "Select a defender and place it along that route.",
+      "Request supplies and adjust your line for the next wave."
+    ],
+    "tips": [
+      "Look across every lane before spending the last supply.",
+      "Watch where enemies slip through and reinforce that point."
+    ],
+    "faqs": [
+      {
+        "question": "How can I get more supplies?",
+        "answer": "Use the air support option when available to request a supply delivery."
+      }
+    ]
+  },
+  {
+    "id": "external-poki-stickman-army-team-battle",
+    "slug": "stickman-army-team-battle",
+    "title": "Stickman Army: Team Battle",
+    "category": "Strategy",
+    "description": "Choose between reinforcements, upgrades and special tools in Stickman Army: Team Battle. Start and stop the spinner on each turn.",
+    "tags": [
+      "策略",
+      "turn based",
+      "spinner",
+      "回合制",
+      "火柴人"
+    ],
+    "thumbnail": "/assets/images/games/stickman-army-team-battle.png",
+    "thumbnailSource": "https://poki.com/en/g/stickman-army-team-battle",
+    "gameType": "external-link",
+    "gameUrl": "/games/stickman-army-team-battle/",
+    "externalUrl": "https://poki.com/en/g/stickman-army-team-battle",
+    "controls": [
+      "Select an action with a click or tap.",
+      "Press the red button once to spin and again to stop."
+    ],
+    "mobileSupported": true,
+    "sourceProvider": "Poki",
+    "developer": "Playtouch",
+    "sourcePage": "https://poki.com/en/g/stickman-army-team-battle",
+    "sourceCheckedOn": "2026-12-28",
+    "licenseStatus": "external-link",
+    "playMode": "SinglePlayer",
+    "outboundHeading": "Play Stickman Army: Team Battle on Poki",
+    "outboundDescription": "Open Stickman Army: Team Battle in a new tab on Poki.",
+    "outboundCta": "Play on Poki",
+    "featured": false,
+    "status": "published",
+    "seoTitle": "Stickman Army: Team Battle – Spinner Guide | Gameul",
+    "seoDescription": "Choose between reinforcements, upgrades and special tools in Stickman Army: Team Battle. Start and stop the spinner on each turn.",
+    "about": "You choose the type of help your squad needs before the wheel determines the result. A poor spin can change what makes sense on your next turn.",
+    "howToPlay": [
+      "Compare the two teams.",
+      "Choose extra units, a skill improvement or a special tool.",
+      "Spin, stop and check how the result changes the fight."
+    ],
+    "tips": [
+      "Review your squad after every spin.",
+      "When your team is already large, try improving the units you have."
+    ],
+    "faqs": [
+      {
+        "question": "How do I stop the spinner?",
+        "answer": "Use the same red button twice. The first press starts the wheel and the second stops it."
       }
     ]
   }

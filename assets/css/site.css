@@ -765,6 +765,50 @@ a {
 }
 
 /* Game-specific components */
+.game-stage:has(.letter-game) {
+  grid-template-columns: minmax(0, 1fr);
+  background: radial-gradient(ellipse at top, #e0f7ed, #f9fbff 78%);
+  padding-inline: clamp(0.5rem, 2vw, 1.5rem);
+}
+.letter-game { max-width: 480px; color: #18394b; }
+.letter-meta, .letter-progress, .letter-row {
+  display: flex;
+  justify-content: space-between;
+  gap: clamp(4px, 1vw, 8px);
+}
+.letter-meta { font-size: 0.925rem; font-weight: 750; }
+.letter-progress { margin: 0.5rem 0 1.6rem; }
+.letter-progress span { flex: 1; height: 6px; border-radius: 4px; background: #cfdfdc; }
+.letter-progress .current { background: #eea638; }
+.letter-progress .complete { background: #148356; }
+.letter-game h2 { font-size: clamp(1.25rem, 4vw, 1.8rem); margin: 0; }
+.letter-clue { margin: 0.5rem auto 1rem; min-height: 3em; }
+.letter-row { justify-content: center; margin-bottom: 1.4rem; }
+.letter-row > * {
+  flex: 0 1 54px;
+  min-width: 0;
+  padding: 0;
+  height: clamp(44px, 12vw, 58px);
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 10px;
+  background: #dee9f2;
+  font-weight: 850;
+  font-size: clamp(1.2rem, 5vw, 1.65rem);
+}
+.letter-row .slot { background: white; border: 2px dashed #87a6be; }
+.letter-row.solved .slot { background: #d9fae9; border: 2px solid #158454; }
+.letter-row button {
+  background: #2559ab;
+  color: white;
+  box-shadow: 0 4px #153a75;
+  cursor: pointer;
+}
+.letter-row button:enabled:hover { background: #173d89; }
+.letter-game button:disabled { opacity: 0.45; cursor: default; box-shadow: none; }
+.letter-game button:focus-visible { outline: 3px solid #ec9220; outline-offset: 3px; }
+.letter-game .game-controls button { padding-inline: 0.65rem; }
 .mines-grid {
   --cols: 9;
   width: min(92vw, 620px);

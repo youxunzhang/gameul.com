@@ -202,7 +202,6 @@ const itemListSchema = {
 
 const featured = games.filter(game => game.featured);
 const puzzleGames = games.filter(game => game.category === 'Puzzle');
-const wordGames = games.filter(game => game.category === 'Word');
 const parkourGames = games.filter(game => game.category === 'Parkour');
 const mazeGames = games.filter(game => game.category === 'Maze');
 const gameBySlug = slug => games.find(game => game.slug === slug);
@@ -218,7 +217,7 @@ const popularSourceNote = `<p class="collection-source">Selected from <a href="$
 
 write('index.html', documentPage({
   title: 'Free Online Games – Play Instantly | Gameul',
-  description: 'Find free online puzzle, parkour, racing and sports games. Compare controls and device support, then play a Gameul original or open the named provider.',
+  description: 'Play free word games, puzzles and mazes on Gameul. Browse parkour, strategy and party games by device, see the controls and find where to play.',
   canonical: '/', current: 'home', schemas: [websiteSchema, homeListSchema], bodyClass: 'home-page',
   body: `
   <div class="home-layout">
@@ -229,7 +228,7 @@ write('index.html', documentPage({
       </header>
 
       ${categoryLinks([...new Set([...newGames.map(game => game.category), ...activeCategories.map(category => category.name)])])}
-      ${newGames.length ? `<section class="independent-section" aria-labelledby="independent-title"><header class="section-header"><div><h2 id="independent-title">${escapeHtml(collections.newPicks.title)}</h2><p>Climb a tower, run a kitchen or share a game with a friend.</p></div><a class="button secondary" href="/games.html#categories">All ${activeCategories.length} categories →</a></header><div class="home-collection home-collection-independent">${newGames.map((game, index) => portalCard(game, index < 2 ? 'is-eager' : '')).join('')}</div></section>` : ''}
+      ${newGames.length ? `<section class="independent-section" aria-labelledby="independent-title"><header class="section-header"><div><h2 id="independent-title">${escapeHtml(collections.newPicks.title)}</h2><p>Solve a word puzzle here, share a keyboard with friends or design a runway look.</p></div><a class="button secondary" href="/games.html#categories">All ${activeCategories.length} categories →</a></header><div class="home-collection home-collection-independent">${newGames.map((game, index) => portalCard(game, index < 2 ? 'is-eager' : '')).join('')}</div></section>` : ''}
       <section class="independent-section" aria-labelledby="maze-collection-title"><header class="section-header"><div><h2 id="maze-collection-title">Maze Game · 小满的迷宫之旅</h2><p>${mazeGames.length} connected scenes, including a school day and a food maze.</p></div><a class="button secondary" href="/categories/maze-games/">Choose a maze →</a></header><div class="home-collection home-collection-independent">${mazeGames.map(game => portalCard(game)).join('')}</div></section>
       <section class="home-collection home-collection-popular" id="popular-online-games" aria-labelledby="popular-collection-title">
         <a class="collection-lead collection-popular" href="/categories/popular-games/">
@@ -304,6 +303,11 @@ write('games.html', documentPage({
 function categoryPage(category) {
   const mazeStart = category.name === 'Maze' ? `<section class="content-card maze-journey-intro"><h2>开始游戏 · Start the complete journey</h2><p>Begin at Dad’s Maze and follow the route through ${mazeGames.length} connected stages, or choose a starting scene below.</p><a class="button" href="/games/dad-maze/#play-game">开始游戏 / Start journey →</a><p>${mazeGames.map(game => escapeHtml(game.title)).join(' → ')}</p></section>` : '';
   const categoryGames = games.filter(game => game.category === category.name);
+  const guide = escapeHtml(category.guide).replace(/\[([a-z0-9-]+)\]/g, (_, slug) => {
+    const member = categoryGames.find(game => game.slug === slug);
+    if (!member) throw new Error(`Unknown game in ${category.name} guide: ${slug}`);
+    return `<a href="${member.gameUrl}">${escapeHtml(member.title)}</a>`;
+  });
   const canonical = categoryUrl(category.name);
   const title = categoryTitle(category.name);
   const description = category.seoDescription || category.intro;
@@ -312,13 +316,13 @@ function categoryPage(category) {
     itemListElement: categoryGames.map((game, index) => ({ '@type': 'ListItem', position: index + 1, name: game.title, url: siteUrl + game.gameUrl }))
   };
   return documentPage({
-    title: title + ' – Free Online Browser Games | Gameul', description, canonical,
-    current: category.name.toLowerCase(), image: categoryGames[0].thumbnail,
+    title: category.seoTitle || title + ' – Free Online Browser Games | Gameul', description, canonical,
+    current: category.name.toLowerCase(), image: (categoryGames.find(game => game.indexable !== false) || categoryGames[0]).thumbnail,
     schemas: [listSchema, breadcrumb([['Home', '/'], [title, canonical]]), {
       '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description, url: siteUrl + canonical,
       isPartOf: { '@type': 'WebSite', name: 'Gameul', url: siteUrl + '/' }
     }],
-    body: `<div class="container"><header class="page-hero"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / ${escapeHtml(title)}</nav><p class="eyebrow">Game category</p><h1>${category.name === "3D Experiences" ? escapeHtml(title) : "Free Online " + escapeHtml(title)}</h1><p>${escapeHtml(category.intro)} ${category.name === 'Maze' ? 'Choose a scene below to play directly in your browser.' : 'Choose a game for its controls and play options. Gameul originals play here; provider links open on the named platform.'}</p></header>${mazeStart}<section class="section compact" aria-labelledby="category-games"><div class="section-header"><div><h2 id="category-games">Choose a game</h2><p>${categoryGames.length} ${category.name.toLowerCase()} ${categoryGames.length === 1 ? 'game' : 'games'} to explore.</p></div></div><div class="game-grid">${categoryGames.map(card).join('')}</div></section><section class="section compact"><div class="content-card"><h2>Choosing ${/^[aeiou]/i.test(category.name) ? "an" : "a"} ${category.name.toLowerCase()} game</h2><p>${escapeHtml(category.guide)}</p><h3>Where do these games run?</h3><p>${category.name === 'Maze' ? 'Play each scene here with the keyboard, mouse or on-screen controls shown in its guide.' : 'Each game page identifies its provider and device support. Some titles run on Gameul, while the named source play button opens its page in a new tab.'}</p></div></section><section class="section compact"><h2>Explore more game categories</h2>${categoryLinks()}</section></div>`
+    body: `<div class="container"><header class="page-hero"><nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / ${escapeHtml(title)}</nav><p class="eyebrow">Game category</p><h1>${category.name === "3D Experiences" ? escapeHtml(title) : "Free Online " + escapeHtml(title)}</h1><p>${escapeHtml(category.intro)} ${category.name === 'Maze' ? 'Choose a scene below to play directly in your browser.' : 'Choose a game for its controls and play options. Gameul originals play here; provider links open on the named platform.'}</p></header>${mazeStart}<section class="section compact" aria-labelledby="category-games"><div class="section-header"><div><h2 id="category-games">Choose a game</h2><p>${categoryGames.length} ${category.name.toLowerCase()} ${categoryGames.length === 1 ? 'game' : 'games'} to explore.</p></div></div><div class="game-grid">${categoryGames.map(card).join('')}</div></section><section class="section compact"><div class="content-card"><h2>Choosing ${/^[aeiou]/i.test(category.name) ? "an" : "a"} ${category.name.toLowerCase()} game</h2><p>${guide}</p><h3>Where do these games run?</h3><p>${category.name === 'Maze' ? 'Play each scene here with the keyboard, mouse or on-screen controls shown in its guide.' : 'Each game page identifies its provider and device support. Some titles run on Gameul, while the named source play button opens its page in a new tab.'}</p></div></section><section class="section compact"><h2>Explore more game categories</h2>${categoryLinks()}</section></div>`
   });
 }
 

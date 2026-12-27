@@ -1,6 +1,30 @@
 # Gameul SEO implementation brief
 
-Updated: December 22, 2026
+## December 28, 2026 release
+
+The English catalogue now has 335 entries in 21 categories. The sitemap
+contains 269 eligible URLs. The 16 additions include two Gameul word games
+and 14 guides with play links to Poki. The source URL and check date for
+each external listing are in `data/games.json`.
+
+These are editorial priorities for Google Search. The earlier Search Console
+screenshots identify landing pages but provide no query rows or volume data.
+
+| Priority | Candidate queries | Player goal and page decision | Evidence |
+| --- | --- | --- | --- |
+| P0 | free word games online, untimed word games | Refresh [Word Games](/categories/word-games/) to compare the three on-site puzzles with four external games. | The category received a click in the supplied report and previously offered one choice. |
+| P0 | free word search, 10x10 word search | Keep [Word Search](/games/word-search/) at its existing address. Explain grid size, eight targets and touch controls. | Click in the supplied report and verified game rules. |
+| P0 | word scramble with clues, unscramble letters game | New [Word Scramble](/games/word-scramble/) for players who want an anagram puzzle with no timer. | Distinct task using every tile once. |
+| P0 | missing vowels game, fill in the vowels | New [Missing Vowels](/games/missing-vowels/) for English spelling practice. | Fixed consonants and reusable vowel keys. |
+| P1 | four player keyboard games, party games online | Refresh [Party Games](/categories/party-games/) with shared-device and online choices. | Verified keyboard groups in Stickman Crazy Box and local play in Tag 2. |
+| P1 | design a dress game, runway dress up games | Refresh [Dress Up Games](/categories/dress-up-games/) with links to the dress editor and runway game. | Two existing listings before this release. |
+| P1 | tower defense browser games, turn based strategy | Refresh [Strategy Games](/categories/strategy-games/) with play guides alongside community projects. | Previously only community listings. |
+
+After deployment, compare equal 28-day windows for these URLs in Search
+Console. Separate page impressions and clicks from indexing status. Check
+the exclusion reason for each affected URL before changing its canonical.
+
+## Earlier implementation notes from December 22, 2026
 
 Super Mario Bros now has a dedicated `/games/super-mario-bros/` page with a
 click-to-load provider player, original controls, FAQ and source attribution.

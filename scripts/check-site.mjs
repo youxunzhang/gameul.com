@@ -196,7 +196,14 @@ for (const url of sitemapUrls) {
   if (!url.startsWith('https://gameul.com/') || !publicFiles.includes(file) || noindexFiles.has(file)) failures.push(`Sitemap contains non-canonical, noindex or non-public URL: ${url}`);
 }
 for (const category of categories) {
-  const html = fs.readFileSync(path.join(root, `categories/${category.slug}/index.html`), 'utf8');
+  const categoryFile = `categories/${category.slug}/index.html`;
+  if (!pageLinks.get('index.html')?.includes(categoryFile)) failures.push(`${category.slug}: missing homepage category link`);
+  const html = fs.readFileSync(path.join(root, categoryFile), 'utf8');
+  if (category.seoTitle && !html.includes(`<title>${escapeHtml(category.seoTitle)}</title>`)) failures.push(`${category.slug}: wrong category title`);
+  for (const [, slug] of category.guide.matchAll(/\[([a-z0-9-]+)\]/g)) {
+    const linked = games.find(game => game.slug === slug && game.category === category.name && game.status === 'published');
+    if (!linked || !html.includes(`<a href="${linked.gameUrl}">${escapeHtml(linked.title)}</a>`)) failures.push(`${category.slug}: missing guide link for ${slug}`);
+  }
   for (const game of games.filter(game => game.status === 'published' && game.category === category.name)) {
     if (!html.includes(`href="${game.gameUrl}"`)) failures.push(`${category.slug}: missing member ${game.slug}`);
   }
