@@ -733,11 +733,16 @@ let quickTrip=false;
 const destinations=[
  ['cloud','☁️','云腾跳台'],['district','🏡','小区地图'],['house','🪜','楼中探险'],
  ['school','🚌','上学日'],['food','🍎','美食迷宫'],['garden','🌷','花园迷宫'],
- ['valley','⛵','手绘山谷'],['coins','🪙','金币迷宫'],['night','🏮','打僵尸']
+ ['valley','⛵','手绘山谷'],['coins','🪙','金币迷宫'],['night','🏮','打僵尸'],
+ ['/games/arithmetic-island/','🧮','算术弯弯岛'],['/games/multiplication-spiral-valley/','🍭','乘法螺旋谷'],['/games/my-little-room/','🛋️','我的小房间']
 ];
 const shortcutButtons=destinations.map(([target,icon,label])=>{
  const button=dayButton($('#destinations'),label,()=>{
   shortcuts.close();
+  if(target.startsWith('/games/')){
+   window.top.location.href=target+'#play-game';
+   return;
+  }
   quickTrip=true;
   location.hash=target;
   switchPage();

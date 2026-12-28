@@ -14580,6 +14580,193 @@
     ]
   },
   {
+    "id": "xiaoman-arithmetic-island",
+    "slug": "arithmetic-island",
+    "title": "算术弯弯岛",
+    "description": "Guide a rabbit across Arithmetic Island. Solve three addition or subtraction problems within 20 to open the star gates and reach the rainbow.",
+    "category": "Maze",
+    "tags": [
+      "maze",
+      "Xiaoman",
+      "Arithmetic Island",
+      "算术弯弯岛",
+      "迷宫",
+      "小满",
+      "math",
+      "addition",
+      "subtraction",
+      "加减法",
+      "算术",
+      "数学",
+      "小兔"
+    ],
+    "thumbnail": "/assets/images/games/arithmetic-island.jpg",
+    "gameType": "local-iframe",
+    "mazeExtra": true,
+    "gameUrl": "/games/arithmetic-island/",
+    "embedUrl": "/assets/games/xiaoman-maze/arithmetic-island.html",
+    "embedHeight": 850,
+    "controls": [
+      "Move with the arrow keys, WASD or the on-screen arrows.",
+      "Hold on the path with your mouse or finger to guide the rabbit.",
+      "Choose an answer at each gate. Use 重新探险 to restart."
+    ],
+    "mobileSupported": true,
+    "deviceSupportText": "Keyboard, mouse and touch controls. The game interface is in Chinese.",
+    "sourceProvider": "Gameul",
+    "licenseStatus": "user-provided-local",
+    "inLanguage": "zh-CN",
+    "featured": true,
+    "status": "published",
+    "playMode": "SinglePlayer",
+    "seoTitle": "Arithmetic Island (算术弯弯岛) – Play Online | Gameul",
+    "seoDescription": "Guide a rabbit across Arithmetic Island. Solve three addition or subtraction problems within 20 to open the star gates and reach the rainbow.",
+    "about": "算术弯弯岛 combines a winding garden path with three short number puzzles. A star lights up each time you open a gate. All three must be lit before the rainbow becomes the finish.",
+    "howToPlay": [
+      "Start at the bottom and travel straight up to the first gate.",
+      "Choose one of three answers. Turn left at the long crossing and follow the bend to the upper path.",
+      "Open the last gate and follow the path to the rainbow at the top right."
+    ],
+    "tips": [
+      "The branch on the right is a detour. Return to the central path if the gate count stops at one.",
+      "For subtraction, count up from the smaller number to the larger one."
+    ],
+    "faqs": [
+      {
+        "question": "What happens if I choose the wrong number?",
+        "answer": "The gate stays closed and you can try again. Stars you already earned stay lit."
+      },
+      {
+        "question": "Do I need to finish the main maze first?",
+        "answer": "No. Start here or choose 算术弯弯岛 from the map menu in Dad’s Maze."
+      }
+    ]
+  },
+  {
+    "id": "xiaoman-multiplication-spiral-valley",
+    "slug": "multiplication-spiral-valley",
+    "title": "乘法螺旋谷",
+    "description": "Practice multiplication from 1 to 10 in 乘法螺旋谷. Help a rabbit navigate the spiral paths, solve three star gates and find the rainbow exit.",
+    "category": "Maze",
+    "tags": [
+      "maze",
+      "Xiaoman",
+      "Multiplication Spiral Valley",
+      "乘法螺旋谷",
+      "迷宫",
+      "小满",
+      "math",
+      "times tables",
+      "multiply",
+      "乘法",
+      "数学",
+      "小兔"
+    ],
+    "thumbnail": "/assets/images/games/multiplication-spiral-valley.jpg",
+    "gameType": "local-iframe",
+    "mazeExtra": true,
+    "gameUrl": "/games/multiplication-spiral-valley/",
+    "embedUrl": "/assets/games/xiaoman-maze/multiplication-spiral-valley.html",
+    "embedHeight": 850,
+    "controls": [
+      "Move with the arrow keys, WASD or the on-screen arrows.",
+      "Hold on the path with your mouse or finger to guide the rabbit.",
+      "Choose an answer at each gate. Use 重新探险 to restart."
+    ],
+    "mobileSupported": true,
+    "deviceSupportText": "Keyboard, mouse and touch controls. The game interface is in Chinese.",
+    "sourceProvider": "Gameul",
+    "licenseStatus": "user-provided-local",
+    "inLanguage": "zh-CN",
+    "featured": true,
+    "status": "published",
+    "playMode": "SinglePlayer",
+    "seoTitle": "Multiplication Spiral Valley (乘法螺旋谷) – Play Online | Gameul",
+    "seoDescription": "Practice multiplication from 1 to 10 in 乘法螺旋谷. Help a rabbit navigate the spiral paths, solve three star gates and find the rainbow exit.",
+    "about": "The first gate in Multiplication Spiral Valley asks for 10 × 10. The other two use random factors from 1 through 10. Several paths curl into dead ends, so the numbered gates are useful landmarks.",
+    "howToPlay": [
+      "Follow the path up from the lower left to the first star.",
+      "Continue up the central path to gate two and curve toward the top right.",
+      "Follow the bend down through gate three and turn left toward the rainbow."
+    ],
+    "tips": [
+      "The small spirals on the left lead back to the main route.",
+      "For a hard product, split one factor into two groups and add the results."
+    ],
+    "faqs": [
+      {
+        "question": "Why is the rainbow still locked?",
+        "answer": "Check the star counter. Visit each purple gate and choose the correct product before returning to the rainbow."
+      },
+      {
+        "question": "Can I replay the multiplication questions?",
+        "answer": "Yes. Choose 再玩一次 after reaching the exit. The first gate stays at 10 × 10 and the next two draw new questions."
+      }
+    ]
+  },
+  {
+    "id": "xiaoman-my-little-room",
+    "slug": "my-little-room",
+    "title": "我的小房间",
+    "description": "Decorate My Little Room with furniture, plants and toys. Change the wall and floor colors, arrange up to 24 items and save the design in your browser.",
+    "category": "Maze",
+    "tags": [
+      "maze",
+      "Xiaoman",
+      "My Little Room",
+      "我的小房间",
+      "迷宫",
+      "小满",
+      "room decoration",
+      "furniture",
+      "design",
+      "房间",
+      "装扮",
+      "布置"
+    ],
+    "thumbnail": "/assets/images/games/my-little-room.jpg",
+    "gameType": "local-iframe",
+    "mazeExtra": true,
+    "gameUrl": "/games/my-little-room/",
+    "embedUrl": "/assets/games/xiaoman-maze/my-little-room.html",
+    "embedHeight": 850,
+    "controls": [
+      "Choose 家具 for furniture or 小装饰 for decorations.",
+      "Drag a piece with a mouse or finger. Use the arrows to fine-tune its position.",
+      "Select 保存我的布置 to save your design."
+    ],
+    "mobileSupported": true,
+    "deviceSupportText": "Keyboard, mouse and touch controls. The game interface is in Chinese.",
+    "sourceProvider": "Gameul",
+    "licenseStatus": "user-provided-local",
+    "inLanguage": "zh-CN",
+    "featured": true,
+    "status": "published",
+    "playMode": "SinglePlayer",
+    "seoTitle": "My Little Room (我的小房间) – Play Online | Gameul",
+    "seoDescription": "Decorate My Little Room with furniture, plants and toys. Change the wall and floor colors, arrange up to 24 items and save the design in your browser.",
+    "about": "我的小房间 is a decorating activity in Xiaoman’s maze collection. There is no race to an exit. Choose a bed or desk, adjust its style and build a room around it.",
+    "howToPlay": [
+      "Select an existing piece or add one from the catalog.",
+      "Try a color and style, then move the piece into place.",
+      "Pick colors for the walls and floor. Save before returning to Dad’s Maze."
+    ],
+    "tips": [
+      "Use 移到最前 to bring a hidden item forward.",
+      "If the counter reaches 24, remove a piece before adding another."
+    ],
+    "faqs": [
+      {
+        "question": "Where is my room saved?",
+        "answer": "The layout stays in local storage in this browser on this device. Clearing site data removes the saved design."
+      },
+      {
+        "question": "How do I return to the starting layout?",
+        "answer": "Choose 恢复初始房间 and confirm. Save the reset layout only if you want to replace the previous design."
+      }
+    ]
+  },
+  {
     "id": "xiaoman-dad-maze",
     "slug": "dad-maze",
     "title": "爸爸迷宫",
@@ -14597,7 +14784,7 @@
     "thumbnail": "/assets/images/games/dad-maze.jpg",
     "gameType": "local-iframe",
     "gameUrl": "/games/dad-maze/",
-    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261226-seven-stages#dad",
+    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261228-maps#dad",
     "embedHeight": 850,
     "controls": [
       "Use arrow keys, the on-screen direction pad, or hold and drag along the path.",
@@ -14657,7 +14844,7 @@
     "thumbnail": "/assets/images/games/cloud-vine-platforms.jpg",
     "gameType": "local-iframe",
     "gameUrl": "/games/cloud-vine-platforms/",
-    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261226-seven-stages#cloud",
+    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261228-maps#cloud",
     "embedHeight": 850,
     "controls": [
       "Click or tap a glowing landing point, or use the direction controls.",
@@ -14716,7 +14903,7 @@
     "thumbnail": "/assets/images/games/neighborhood-map.jpg",
     "gameType": "local-iframe",
     "gameUrl": "/games/neighborhood-map/",
-    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261226-seven-stages#district",
+    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261228-maps#district",
     "embedHeight": 850,
     "controls": [
       "Use arrow keys or the direction pad; click or tap the map to walk toward a destination.",
@@ -14775,7 +14962,7 @@
     "thumbnail": "/assets/images/games/building-exploration.jpg",
     "gameType": "local-iframe",
     "gameUrl": "/games/building-exploration/",
-    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261226-seven-stages#house",
+    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261228-maps#house",
     "embedHeight": 850,
     "controls": [
       "Use Left and Right to walk; use Up and Down at the central staircase. The direction pad also works.",
@@ -14834,7 +15021,7 @@
     "thumbnail": "/assets/images/games/baoxin-school-day.jpg",
     "gameType": "local-iframe",
     "gameUrl": "/games/baoxin-school-day/",
-    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261226-seven-stages#school",
+    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261228-maps#school",
     "embedHeight": 850,
     "controls": [
       "Click or tap items in the room to pack them.",
@@ -14888,7 +15075,7 @@
     "thumbnail": "/assets/images/games/baoxin-food-maze.jpg",
     "gameType": "local-iframe",
     "gameUrl": "/games/baoxin-food-maze/",
-    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261226-seven-stages#food",
+    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261228-maps#food",
     "embedHeight": 850,
     "controls": [
       "Use the arrow keys or on-screen direction buttons to walk.",
@@ -14943,7 +15130,7 @@
     "thumbnail": "/assets/images/games/garden-maze.jpg",
     "gameType": "local-iframe",
     "gameUrl": "/games/garden-maze/",
-    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261226-seven-stages#garden",
+    "embedUrl": "/assets/games/xiaoman-maze/index.html?v=20261228-maps#garden",
     "embedHeight": 850,
     "controls": [
       "Use arrow keys or the on-screen direction buttons to move through the maze.",

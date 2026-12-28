@@ -204,6 +204,7 @@ const featured = games.filter(game => game.featured);
 const puzzleGames = games.filter(game => game.category === 'Puzzle');
 const parkourGames = games.filter(game => game.category === 'Parkour');
 const mazeGames = games.filter(game => game.category === 'Maze');
+const mazeJourney = mazeGames.filter(game => !game.mazeExtra);
 const gameBySlug = slug => games.find(game => game.slug === slug);
 const puzzleShowcase = ['minesweeper', 'sudoku', 'sliding-puzzle', 'memory-match'].map(gameBySlug).filter(Boolean);
 const bloxdShowcase = ['bloxd-survival', 'bloxd-one-block', 'bloxd-bedwars', 'bloxd-skyblock'].map(gameBySlug).filter(Boolean);
@@ -229,7 +230,7 @@ write('index.html', documentPage({
 
       ${categoryLinks([...new Set([...newGames.map(game => game.category), ...activeCategories.map(category => category.name)])])}
       ${newGames.length ? `<section class="independent-section" aria-labelledby="independent-title"><header class="section-header"><div><h2 id="independent-title">${escapeHtml(collections.newPicks.title)}</h2><p>Solve a word puzzle here, share a keyboard with friends or design a runway look.</p></div><a class="button secondary" href="/games.html#categories">All ${activeCategories.length} categories →</a></header><div class="home-collection home-collection-independent">${newGames.map((game, index) => portalCard(game, index < 2 ? 'is-eager' : '')).join('')}</div></section>` : ''}
-      <section class="independent-section" aria-labelledby="maze-collection-title"><header class="section-header"><div><h2 id="maze-collection-title">Maze Game · 小满的迷宫之旅</h2><p>${mazeGames.length} connected scenes, including a school day and a food maze.</p></div><a class="button secondary" href="/categories/maze-games/">Choose a maze →</a></header><div class="home-collection home-collection-independent">${mazeGames.map(game => portalCard(game)).join('')}</div></section>
+      <section class="independent-section" aria-labelledby="maze-collection-title"><header class="section-header"><div><h2 id="maze-collection-title">Maze Game · 小满的迷宫之旅</h2><p>${mazeJourney.length} connected stages, two math mazes and a room to decorate.</p></div><a class="button secondary" href="/categories/maze-games/">Explore all ${mazeGames.length} games →</a></header><div class="home-collection home-collection-independent">${mazeGames.map(game => portalCard(game)).join('')}</div></section>
       <section class="home-collection home-collection-popular" id="popular-online-games" aria-labelledby="popular-collection-title">
         <a class="collection-lead collection-popular" href="/categories/popular-games/">
           <div><span>${popularGames.length} picks · Ready for your next break</span><h2 id="popular-collection-title">Popular Online Games</h2><strong>Explore all ${popularGames.length} games</strong></div>
@@ -301,7 +302,7 @@ write('games.html', documentPage({
 }));
 
 function categoryPage(category) {
-  const mazeStart = category.name === 'Maze' ? `<section class="content-card maze-journey-intro"><h2>开始游戏 · Start the complete journey</h2><p>Begin at Dad’s Maze and follow the route through ${mazeGames.length} connected stages, or choose a starting scene below.</p><a class="button" href="/games/dad-maze/#play-game">开始游戏 / Start journey →</a><p>${mazeGames.map(game => escapeHtml(game.title)).join(' → ')}</p></section>` : '';
+  const mazeStart = category.name === 'Maze' ? `<section class="content-card maze-journey-intro"><h2>开始游戏 · Start the complete journey</h2><p>Follow the ${mazeJourney.length} main stages in order, or choose a separate activity below.</p><a class="button" href="/games/dad-maze/#play-game">开始游戏 / Start journey →</a><p>${mazeJourney.map(game => escapeHtml(game.title)).join(' → ')}</p></section>` : '';
   const categoryGames = games.filter(game => game.category === category.name);
   const guide = escapeHtml(category.guide).replace(/\[([a-z0-9-]+)\]/g, (_, slug) => {
     const member = categoryGames.find(game => game.slug === slug);

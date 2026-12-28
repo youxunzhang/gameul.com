@@ -62,7 +62,9 @@ for (const game of games) {
   if (game.gameType === 'local-iframe') {
     const url = new URL(game.embedUrl, 'https://gameul.com');
     const file = path.join(root, url.pathname.slice(1));
-    if (url.origin !== 'https://gameul.com' || url.pathname !== '/assets/games/xiaoman-maze/index.html' || !mazeJourney.includes(url.hash.slice(1))) failures.push(`${game.slug}: invalid local maze scene`);
+    const validJourneyScene = url.pathname === '/assets/games/xiaoman-maze/index.html' && mazeJourney.includes(url.hash.slice(1));
+    const validMazeExtra = game.mazeExtra === true && /^\/assets\/games\/xiaoman-maze\/[a-z0-9-]+\.html$/.test(url.pathname);
+    if (url.origin !== 'https://gameul.com' || (!validJourneyScene && !validMazeExtra)) failures.push(`${game.slug}: invalid local maze scene`);
     if (!fs.existsSync(file)) failures.push(`${game.slug}: missing local maze source`);
     const page = fs.readFileSync(path.join(root, game.gameUrl.slice(1), 'index.html'), 'utf8');
     if (!page.includes('data-local-player') || !page.includes('/assets/js/local-game.js') || page.includes('/assets/js/game-runtime.js')) failures.push(`${game.slug}: local maze must use its supplied game engine`);
@@ -219,7 +221,7 @@ for (const script of ['scripts/build.mjs','scripts/check-site.mjs','scripts/impo
 }
 
 const mazeGames = games.filter(game => game.category === 'Maze');
-const mazeScenes = mazeGames.filter(game => game.gameType === 'local-iframe').map(game => new URL(game.embedUrl, 'https://gameul.com').hash.slice(1));
+const mazeScenes = mazeGames.filter(game => game.gameType === 'local-iframe' && !game.mazeExtra).map(game => new URL(game.embedUrl, 'https://gameul.com').hash.slice(1));
 if (mazeScenes.join(',') !== mazeJourney.join(',')) failures.push('Maze collection must list each supplied scene in journey order');
 const mazeMenu = fs.readFileSync(path.join(root, 'categories/maze-games/index.html'), 'utf8');
 if (!mazeMenu.includes('开始游戏 / Start journey') || !mazeMenu.includes('href="/games/dad-maze/#play-game"')) failures.push('Maze menu must preserve the supplied start-journey entry');

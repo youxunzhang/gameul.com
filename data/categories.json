@@ -106,9 +106,10 @@
     "name": "Maze",
     "slug": "maze-games",
     "title": "Maze Games",
-    "intro": "Choose one of seven connected maze adventures, including Baoxin’s School Day and Baoxin’s Food Maze. The games play directly on Gameul with a Chinese interface.",
-    "guide": "Start at Dad’s Maze or open any scene separately. Cross the cloud platforms, walk through the neighborhood and explore Building 10. Pack a schoolbag and ride the bus, then answer six food questions before reaching Garden Maze. The garden’s purple portal leads to the valley and its bonus challenges.",
-    "seoDescription": "Play seven connected browser maze scenes, including Dad’s Maze, Baoxin’s School Day, Baoxin’s Food Maze and Garden Maze. No download required."
+    "intro": "Follow Xiaoman through seven connected stages, solve two rabbit math mazes or decorate a room. All ten games have a Chinese interface.",
+    "guide": "For a number puzzle, try addition and subtraction in [arithmetic-island] or practice times tables in [multiplication-spiral-valley]. Open [my-little-room] to arrange furniture and save a design. For the full seven-stage journey, start with [dad-maze] and follow the gates to [garden-maze].",
+    "seoTitle": "Maze Games – Xiaoman’s Journey & Math Mazes | Gameul",
+    "seoDescription": "Play Xiaoman’s seven-stage maze journey, Arithmetic Island, Multiplication Spiral Valley and My Little Room directly in your browser."
   },
   {
     "name": "2 Player",
