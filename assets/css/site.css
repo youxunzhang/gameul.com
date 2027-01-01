@@ -544,6 +544,44 @@ a {
   color: var(--ink-650);
 }
 
+.game-share {
+  margin: 0 0 1.2rem;
+  padding: 0.8rem 1rem;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem 1rem;
+  background: #f5f7ff;
+  border: 1px solid #dce3ff;
+  border-radius: var(--radius-md);
+}
+
+.game-share-label {
+  color: var(--ink-700);
+  font-weight: 800;
+}
+
+.game-share-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.game-share-actions .button {
+  min-height: 40px;
+  padding: 0.55rem 0.85rem;
+}
+
+.game-share-status {
+  min-height: 1.35rem;
+  color: var(--success);
+  font-size: 0.88rem;
+}
+
+.game-share-status[data-state="error"] {
+  color: #b42318;
+}
+
 .game-badge {
   padding: 0.42rem 0.7rem;
   color: var(--success);
@@ -1126,6 +1164,7 @@ a {
   .footer-bottom { flex-direction: column; }
   .game-toolbar { align-items: flex-start; flex-direction: column; }
   .game-stage { padding: 0.8rem; min-height: 380px; }
+  .game-share { align-items: flex-start; flex-direction: column; }
   .word-list { grid-template-columns: repeat(2, 1fr); }
 }
 

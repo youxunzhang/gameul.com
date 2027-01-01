@@ -170,4 +170,81 @@
   } else if (fullscreenButton) {
     fullscreenButton.hidden = true;
   }
+
+  const shareBoxes = Array.from(document.querySelectorAll('[data-share-box]'));
+  if (shareBoxes.length) {
+    const canonicalUrl = document.querySelector('link[rel="canonical"]')?.href || window.location.href;
+    const fallbackCopy = async value => {
+      if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(value);
+        return;
+      }
+      const textarea = document.createElement('textarea');
+      textarea.value = value;
+      textarea.setAttribute('readonly', '');
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      const copied = document.execCommand('copy');
+      textarea.remove();
+      if (!copied) throw new Error('Copy command was not available.');
+    };
+
+    const setShareStatus = (box, message, state = '') => {
+      const status = box.querySelector('[data-share-status]');
+      if (!status) return;
+      status.textContent = message;
+      if (state) status.dataset.state = state;
+      else status.removeAttribute('data-state');
+      window.clearTimeout(status._clearTimer);
+      if (message) status._clearTimer = window.setTimeout(() => {
+        status.textContent = '';
+        status.removeAttribute('data-state');
+      }, 4500);
+    };
+
+    const recordShare = method => {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', 'share', {
+          method,
+          content_type: 'game',
+          item_id: window.location.pathname
+        });
+      }
+    };
+
+    shareBoxes.forEach(box => {
+      const shareButton = box.querySelector('[data-share-button]');
+      const copyButton = box.querySelector('[data-copy-link]');
+      const title = shareButton?.dataset.shareTitle || document.title;
+      const shareText = `Play ${title} free on Gameul.`;
+
+      const copyLink = async () => {
+        try {
+          await fallbackCopy(canonicalUrl);
+          setShareStatus(box, 'Link copied. You can paste it anywhere.', 'success');
+          recordShare('copy_link');
+        } catch (error) {
+          setShareStatus(box, 'Copy was blocked. Select the address bar and copy the link.', 'error');
+          console.warn('Could not copy the game link.', error);
+        }
+      };
+
+      if (copyButton) copyButton.addEventListener('click', copyLink);
+      if (shareButton) shareButton.addEventListener('click', async () => {
+        if (typeof navigator.share === 'function') {
+          try {
+            await navigator.share({ title, text: shareText, url: canonicalUrl });
+            setShareStatus(box, 'Shared successfully.', 'success');
+            recordShare('native_share');
+            return;
+          } catch (error) {
+            if (error?.name === 'AbortError') return;
+          }
+        }
+        await copyLink();
+      });
+    });
+  }
 })();
